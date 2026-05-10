@@ -1,0 +1,20 @@
+name: charnes1978_ccr
+description: |
+  Foundational input-oriented CCR replication from Charnes, Cooper &
+  Rhodes (1978) "Measuring the efficiency of decision making units"
+  European Journal of Operational Research 2, 429-444.
+
+  Tiny 6-DMU example with 2 inputs (capital, labour) and 1 output.
+
+data:
+  source: builtin
+  name: charnes1978
+roles:
+  dmu: DMU
+  inputs:  [x1_capital, x2_labour]
+  outputs: [y1_output]
+model:
+  name: ccr
+  orientation: input
+output:
+  path: results/charnes1978_ccr.csv

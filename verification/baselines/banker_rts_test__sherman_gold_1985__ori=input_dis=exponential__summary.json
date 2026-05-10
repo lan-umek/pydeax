@@ -1,0 +1,30 @@
+{
+  "config_hash": "6be24aaafb2ac2abe25bc056c9ba693fbd511bad370b09b659fa17422b60cb3a",
+  "data_hash": "9ef1e7298f5f8a31882f45461529317b6bd7b4d1285c166fd606f8af1a11762d",
+  "dataset": "sherman_gold_1985",
+  "model_spec": {
+    "distribution": "exponential",
+    "name": "banker_rts_test",
+    "orientation": "input"
+  },
+  "raw": {
+    "H0": "CRS",
+    "H1": "VRS",
+    "df_den": 28,
+    "df_num": 28,
+    "mean_eff_crs": 0.9815183671428571,
+    "mean_eff_vrs": 0.9994776642857143,
+    "n": 14,
+    "p_value": 2.0097961765787145e-15,
+    "reject_at_5pct": true,
+    "statistic": 35.382671238478125,
+    "test": "Banker (1996) RTS F-test (exponential)"
+  },
+  "summary": {
+    "model": "banker_rts_test",
+    "n_dmus": 14,
+    "n_inputs": 4,
+    "n_outputs": 4
+  },
+  "version": "0.1.0"
+}

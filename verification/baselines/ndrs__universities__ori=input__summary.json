@@ -1,0 +1,20 @@
+{
+  "config_hash": "e5c3aae0c9b07b623c0620a2100b5a80ef533a85e9d4e5dab7cd2b10025bec3f",
+  "data_hash": "835d675921d164af6c26fea4f76766ac6668dc99fada17026f62435e0aa4b873",
+  "dataset": "universities",
+  "model_spec": {
+    "name": "ndrs",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 0.99628894375,
+    "min_efficiency": 0.97663172,
+    "model": "ndrs",
+    "n_dmus": 16,
+    "n_efficient": 11,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

@@ -1,0 +1,21 @@
+name: banker1984_bcc
+description: |
+  Replicate Banker, Charnes & Cooper (1984) "Some models for estimating
+  technical and scale inefficiencies in data envelopment analysis"
+  Management Science 30, 1078-1092.
+
+  Uses the BCC (VRS) input-oriented model on the toy 1-input/1-output
+  example with 10 DMUs that exhibits clear scale variation.
+
+data:
+  source: builtin
+  name: banker1984
+roles:
+  dmu: DMU
+  inputs:  [x]
+  outputs: [y]
+model:
+  name: bcc
+  orientation: input
+output:
+  path: results/banker1984_bcc.csv

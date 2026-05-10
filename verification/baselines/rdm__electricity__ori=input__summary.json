@@ -1,0 +1,20 @@
+{
+  "config_hash": "3be3774267b12afa8c7c1a1db778c67b77760bb29445f30f7eddc80eac3dc35f",
+  "data_hash": "efca6a31bd89a8d83629747921de917242bea945a611329522560fec7e0ed117",
+  "dataset": "electricity",
+  "model_spec": {
+    "name": "rdm",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 0.9999999999989736,
+    "mean_efficiency": 0.996739823032171,
+    "min_efficiency": 0.989266931,
+    "model": "rdm",
+    "n_dmus": 15,
+    "n_efficient": 7,
+    "n_inputs": 3,
+    "n_outputs": 2
+  },
+  "version": "0.1.0"
+}

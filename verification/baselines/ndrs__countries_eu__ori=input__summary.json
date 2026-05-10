@@ -1,0 +1,20 @@
+{
+  "config_hash": "871a1dc6abc0853dfa48ac098ab2c840926d2614b4fdac7e47a5d144b30eee06",
+  "data_hash": "38b5f8d7c60cf1f9db1d8aaa83c48a0574412f7e242be1088726b71343c22d37",
+  "dataset": "countries_eu",
+  "model_spec": {
+    "name": "ndrs",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 0.9581698314814815,
+    "min_efficiency": 0.81131668,
+    "model": "ndrs",
+    "n_dmus": 27,
+    "n_efficient": 10,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

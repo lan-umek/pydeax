@@ -1,0 +1,19 @@
+{
+  "config_hash": "2e2c4d73d41aa141190dbf90ef96313a2ef32baa837728960a421ebbbc72d1f5",
+  "data_hash": "cdc82d48261b50b0aa7dc759acd3629fd35e9f061ac54ce1b44431489273f24c",
+  "dataset": "charnes1981",
+  "model_spec": {
+    "name": "ddf"
+  },
+  "summary": {
+    "max_efficiency": 0.030643209,
+    "mean_efficiency": 0.006602200925,
+    "min_efficiency": 0.0,
+    "model": "ddf",
+    "n_dmus": 12,
+    "n_efficient": 0,
+    "n_inputs": 5,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

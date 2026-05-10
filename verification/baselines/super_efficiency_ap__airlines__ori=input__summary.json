@@ -1,0 +1,20 @@
+{
+  "config_hash": "002e5fecf9fce18971241b200bfe281d5859dd92504d523e9b24d5cc33a553c6",
+  "data_hash": "1f4ed90d526f54af6cfe4f2ab7fac0a363f5cafa8a673abe17cdd10a8865794c",
+  "dataset": "airlines",
+  "model_spec": {
+    "name": "super_efficiency_ap",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 1.0517702,
+    "mean_efficiency": 0.990916236,
+    "min_efficiency": 0.97340645,
+    "model": "super_efficiency_ap",
+    "n_dmus": 15,
+    "n_efficient": 3,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

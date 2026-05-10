@@ -1,0 +1,20 @@
+{
+  "config_hash": "b61e5e537f32d408e27abd34c2de876021df0595dac57001ee5b559c9f007127",
+  "data_hash": "161664225a5d38a5be439fa2fff536237204314ff03ad103e991423637010c4f",
+  "dataset": "hospitals",
+  "model_spec": {
+    "name": "russell",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 0.8803840959375,
+    "min_efficiency": 0.703764285,
+    "model": "russell",
+    "n_dmus": 16,
+    "n_efficient": 4,
+    "n_inputs": 2,
+    "n_outputs": 2
+  },
+  "version": "0.1.0"
+}

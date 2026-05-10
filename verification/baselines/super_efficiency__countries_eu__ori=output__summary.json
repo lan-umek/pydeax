@@ -1,0 +1,20 @@
+{
+  "config_hash": "f60c937de45eaa3785afbdddfab05d5b5209dab46365fe9972052d3a21f427e8",
+  "data_hash": "38b5f8d7c60cf1f9db1d8aaa83c48a0574412f7e242be1088726b71343c22d37",
+  "dataset": "countries_eu",
+  "model_spec": {
+    "name": "super_efficiency",
+    "orientation": "output"
+  },
+  "summary": {
+    "max_efficiency": 1.7251371,
+    "mean_efficiency": 1.187642805185185,
+    "min_efficiency": 0.62922119,
+    "model": "super_efficiency",
+    "n_dmus": 27,
+    "n_efficient": 21,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

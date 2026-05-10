@@ -1,0 +1,15 @@
+name: banks_sbm_vrs
+description: SBM-VRS on the 12-bank example dataset.
+data:
+  source: builtin
+  name: banks
+roles:
+  dmu: DMU
+  inputs:  [x_deposits, x_labour]
+  outputs: [y_revenue]
+model:
+  name: sbm
+  orientation: non-oriented
+  rts: vrs
+output:
+  path: results/banks_sbm_vrs.csv

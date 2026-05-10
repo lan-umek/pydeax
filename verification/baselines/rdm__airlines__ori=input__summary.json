@@ -1,0 +1,20 @@
+{
+  "config_hash": "3adc94c3c3bff15c3cbeb71d60367da4bd29538b49f5b74122b989ed9c2b4daf",
+  "data_hash": "1f4ed90d526f54af6cfe4f2ab7fac0a363f5cafa8a673abe17cdd10a8865794c",
+  "dataset": "airlines",
+  "model_spec": {
+    "name": "rdm",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 0.9999999999995272,
+    "mean_efficiency": 0.9943005889018541,
+    "min_efficiency": 0.978644047,
+    "model": "rdm",
+    "n_dmus": 15,
+    "n_efficient": 5,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

@@ -1,0 +1,22 @@
+{
+  "config_hash": "3ed59228d49f3cb04e3535f95e747d161d74f3fb99f0264a39aa164b2da053d9",
+  "data_hash": "efca6a31bd89a8d83629747921de917242bea945a611329522560fec7e0ed117",
+  "dataset": "electricity",
+  "model_spec": {
+    "alpha": 0.5,
+    "name": "fuzzy_alpha_cut",
+    "orientation": "input",
+    "uncertainty_pct": 5
+  },
+  "summary": {
+    "max_efficiency": 0.9595676550000001,
+    "mean_efficiency": 0.9502665713333331,
+    "min_efficiency": 0.94139527,
+    "model": "fuzzy_alpha_cut",
+    "n_dmus": 15,
+    "n_efficient": 0,
+    "n_inputs": 3,
+    "n_outputs": 2
+  },
+  "version": "0.1.0"
+}

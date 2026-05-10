@@ -1,0 +1,9 @@
+#!/bin/bash
+set -e
+
+# Install pydeax itself in editable mode from the repo root (Binder
+# clones the repo into the working directory at build time).
+pip install -e .[api,report]
+
+echo "pydeax installed in editable mode"
+python -m pydeax version

@@ -1,0 +1,30 @@
+{
+  "config_hash": "85e5280f7cfc4d95ff8f3f67b1a00ef393bf633a4ca50d3773e0b4ed0ba3b4f6",
+  "data_hash": "835d675921d164af6c26fea4f76766ac6668dc99fada17026f62435e0aa4b873",
+  "dataset": "universities",
+  "model_spec": {
+    "distribution": "half-normal",
+    "name": "banker_rts_test",
+    "orientation": "input"
+  },
+  "raw": {
+    "H0": "CRS",
+    "H1": "VRS",
+    "df_den": 16,
+    "df_num": 16,
+    "mean_eff_crs": 0.98676531375,
+    "mean_eff_vrs": 0.9962893475,
+    "n": 16,
+    "p_value": 2.5384948579821774e-05,
+    "reject_at_5pct": true,
+    "statistic": 9.390593028538573,
+    "test": "Banker (1996) RTS F-test (half-normal)"
+  },
+  "summary": {
+    "model": "banker_rts_test",
+    "n_dmus": 16,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

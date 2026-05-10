@@ -1,0 +1,31 @@
+{
+  "config_hash": "f452d8039ffb12e5cfad14ddd4fc1162a18c4db275f35a6d725c34e84844a4db",
+  "data_hash": "835d675921d164af6c26fea4f76766ac6668dc99fada17026f62435e0aa4b873",
+  "dataset": "universities",
+  "model_spec": {
+    "V_input": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0
+      ]
+    ],
+    "V_output": null,
+    "name": "cone_ratio_ccr",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 1.000000025,
+    "mean_efficiency": 0.986741645451375,
+    "min_efficiency": 0.93670829,
+    "model": "cone_ratio_ccr",
+    "n_dmus": 16,
+    "n_efficient": 8,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

@@ -1,0 +1,21 @@
+{
+  "config_hash": "dc3e6cf64d552a49ddec642ed3df12daf5081195e3c1e5491e4db58ebc7d3db9",
+  "data_hash": "efca6a31bd89a8d83629747921de917242bea945a611329522560fec7e0ed117",
+  "dataset": "electricity",
+  "model_spec": {
+    "alpha": 0.95,
+    "name": "order_alpha",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 1.1066666666666667,
+    "mean_efficiency": 1.0370530840619012,
+    "min_efficiency": 1.0,
+    "model": "order_alpha",
+    "n_dmus": 15,
+    "n_efficient": 15,
+    "n_inputs": 3,
+    "n_outputs": 2
+  },
+  "version": "0.1.0"
+}

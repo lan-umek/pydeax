@@ -1,0 +1,20 @@
+{
+  "config_hash": "c53a9a6e7ec3676a400271cbd4b9e72e11d3d2fd87e6d957c068e3ba9b98a204",
+  "data_hash": "6a770ceefda7cd9cbf47d7d24b0910c0477ac3391fe757d30e43d021a88807ce",
+  "dataset": "banks",
+  "model_spec": {
+    "name": "nirs",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 0.9256723233333334,
+    "min_efficiency": 0.82731554,
+    "model": "nirs",
+    "n_dmus": 12,
+    "n_efficient": 2,
+    "n_inputs": 2,
+    "n_outputs": 1
+  },
+  "version": "0.1.0"
+}

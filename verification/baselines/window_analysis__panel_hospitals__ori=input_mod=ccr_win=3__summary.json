@@ -1,0 +1,22 @@
+{
+  "config_hash": "d2d6e0e67fefd1145cccec3855b9dbd9bb176b5c3aba8d51a9e54855a2192003",
+  "data_hash": "7b9ad052dc7ebf25744c199d280cdf9b24044c1aef11530e6b777a7a01392409",
+  "dataset": "panel_hospitals",
+  "model_spec": {
+    "model": "ccr",
+    "name": "window_analysis",
+    "orientation": "input",
+    "window": 3
+  },
+  "summary": {
+    "max_efficiency": 0.9821677633333333,
+    "mean_efficiency": 0.8762539347222223,
+    "min_efficiency": 0.7274560416666667,
+    "model": "window_analysis",
+    "n_dmus": 48,
+    "n_efficient": 0,
+    "n_inputs": 2,
+    "n_outputs": 2
+  },
+  "version": "0.1.0"
+}

@@ -1,0 +1,22 @@
+{
+  "config_hash": "3175fc393f6b2e65c7fdea7206b990d2e1526ce3abcd1d996829c2a3b5c76f57",
+  "data_hash": "7b9ad052dc7ebf25744c199d280cdf9b24044c1aef11530e6b777a7a01392409",
+  "dataset": "panel_hospitals",
+  "model_spec": {
+    "model": "bcc",
+    "name": "window_analysis",
+    "orientation": "input",
+    "window": 3
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 0.9336250023611111,
+    "min_efficiency": 0.7743880816666667,
+    "model": "window_analysis",
+    "n_dmus": 48,
+    "n_efficient": 1,
+    "n_inputs": 2,
+    "n_outputs": 2
+  },
+  "version": "0.1.0"
+}

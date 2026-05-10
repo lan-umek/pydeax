@@ -1,0 +1,20 @@
+{
+  "config_hash": "fa311cc63c0291e25dde76c64a0f3009d09d81cb91dea4d47fd2caf191e53470",
+  "data_hash": "efca6a31bd89a8d83629747921de917242bea945a611329522560fec7e0ed117",
+  "dataset": "electricity",
+  "model_spec": {
+    "name": "bcc",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 0.9963928946666668,
+    "min_efficiency": 0.98890136,
+    "model": "bcc",
+    "n_dmus": 15,
+    "n_efficient": 7,
+    "n_inputs": 3,
+    "n_outputs": 2
+  },
+  "version": "0.1.0"
+}

@@ -1,0 +1,20 @@
+{
+  "config_hash": "84d790b905e9d08a3d410e51fe18e7e1513aa1b8880b440f9c9ed8abe58e465d",
+  "data_hash": "835d675921d164af6c26fea4f76766ac6668dc99fada17026f62435e0aa4b873",
+  "dataset": "universities",
+  "model_spec": {
+    "name": "super_efficiency",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 1.0493827,
+    "mean_efficiency": 0.99222573875,
+    "min_efficiency": 0.93673876,
+    "model": "super_efficiency",
+    "n_dmus": 16,
+    "n_efficient": 8,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

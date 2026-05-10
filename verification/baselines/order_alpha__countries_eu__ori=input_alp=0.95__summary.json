@@ -1,0 +1,21 @@
+{
+  "config_hash": "37b630f1cddf10cf4458b30fd2e5e9bdfeeddce22b2bba8dcbd2f125663998df",
+  "data_hash": "38b5f8d7c60cf1f9db1d8aaa83c48a0574412f7e242be1088726b71343c22d37",
+  "dataset": "countries_eu",
+  "model_spec": {
+    "alpha": 0.95,
+    "name": "order_alpha",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 1.414893617021277,
+    "mean_efficiency": 1.0352566269886099,
+    "min_efficiency": 0.9179748822605965,
+    "model": "order_alpha",
+    "n_dmus": 27,
+    "n_efficient": 20,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

@@ -1,0 +1,22 @@
+{
+  "config_hash": "fb07a414939bd3d95c39ab9b6abf2ac1345076733d17bad4ba28f60f81ce91be",
+  "data_hash": "38b5f8d7c60cf1f9db1d8aaa83c48a0574412f7e242be1088726b71343c22d37",
+  "dataset": "countries_eu",
+  "model_spec": {
+    "B": 200,
+    "name": "simar_wilson_bootstrap",
+    "orientation": "input",
+    "random_state": 0
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 0.8438445962962962,
+    "min_efficiency": 0.57966407,
+    "model": "simar_wilson_bootstrap",
+    "n_dmus": 27,
+    "n_efficient": 6,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

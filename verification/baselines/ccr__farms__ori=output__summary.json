@@ -1,0 +1,20 @@
+{
+  "config_hash": "79290f69808f00e237140337be932b268b951b6bda4dc4d7f9c1a0a97c374edb",
+  "data_hash": "85b9dc8151badb8a947ead77c248fe8d0ac6a72210186bae62d12ee8e344c90a",
+  "dataset": "farms",
+  "model_spec": {
+    "name": "ccr",
+    "orientation": "output"
+  },
+  "summary": {
+    "max_efficiency": 1.0521543,
+    "mean_efficiency": 1.0163065125,
+    "min_efficiency": 1.0,
+    "model": "ccr",
+    "n_dmus": 16,
+    "n_efficient": 16,
+    "n_inputs": 4,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

@@ -1,0 +1,20 @@
+{
+  "config_hash": "6baa4dfa0e3de9d171429f85b4c61dbc899d9d7160598709ded490243dcb103c",
+  "data_hash": "c86de1666f89ab0b1419459434b707a9d85bdb7bf73b19f97fa938602a1b5b51",
+  "dataset": "banker1984",
+  "model_spec": {
+    "name": "rdm",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 0.9999999999989523,
+    "mean_efficiency": 0.8025427349991471,
+    "min_efficiency": 0.46153846,
+    "model": "rdm",
+    "n_dmus": 10,
+    "n_efficient": 4,
+    "n_inputs": 1,
+    "n_outputs": 1
+  },
+  "version": "0.1.0"
+}

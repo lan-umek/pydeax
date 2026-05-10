@@ -1,0 +1,20 @@
+{
+  "config_hash": "7aaacf0cc7aa7654d96fd066f391db0ac35fe8364c5b8e41169dc2d29ed3219c",
+  "data_hash": "cdc82d48261b50b0aa7dc759acd3629fd35e9f061ac54ce1b44431489273f24c",
+  "dataset": "charnes1981",
+  "model_spec": {
+    "name": "fdh",
+    "orientation": "output"
+  },
+  "summary": {
+    "max_efficiency": 1.0369515011547343,
+    "mean_efficiency": 1.0030792917628946,
+    "min_efficiency": 1.0,
+    "model": "fdh",
+    "n_dmus": 12,
+    "n_efficient": 12,
+    "n_inputs": 5,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

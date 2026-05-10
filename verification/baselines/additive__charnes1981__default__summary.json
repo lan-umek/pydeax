@@ -1,0 +1,19 @@
+{
+  "config_hash": "d0e83fc356e40768ea76bf2044ef85ae4db9584d1d8b42d72927b0c68bc060e9",
+  "data_hash": "cdc82d48261b50b0aa7dc759acd3629fd35e9f061ac54ce1b44431489273f24c",
+  "dataset": "charnes1981",
+  "model_spec": {
+    "name": "additive"
+  },
+  "summary": {
+    "max_efficiency": 92.50395349000001,
+    "mean_efficiency": 15.42283602831796,
+    "min_efficiency": 2.5276681800000003e-12,
+    "model": "additive",
+    "n_dmus": 12,
+    "n_efficient": 4,
+    "n_inputs": 5,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

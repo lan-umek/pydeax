@@ -1,0 +1,20 @@
+{
+  "config_hash": "25298e6be92548c3a71a250ba692288549b31e44bbeaec34c21e892e8b62f572",
+  "data_hash": "cdc82d48261b50b0aa7dc759acd3629fd35e9f061ac54ce1b44431489273f24c",
+  "dataset": "charnes1981",
+  "model_spec": {
+    "name": "nirs",
+    "orientation": "output"
+  },
+  "summary": {
+    "max_efficiency": 1.0515703,
+    "mean_efficiency": 1.01245835,
+    "min_efficiency": 1.0,
+    "model": "nirs",
+    "n_dmus": 12,
+    "n_efficient": 12,
+    "n_inputs": 5,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

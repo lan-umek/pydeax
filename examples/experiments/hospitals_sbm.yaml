@@ -1,0 +1,21 @@
+name: hospitals SBM-VRS
+description: |
+  Slacks-based measure of hospital efficiency under VRS.
+
+data:
+  source: builtin
+  name: hospitals
+
+roles:
+  dmu: DMU
+  inputs:  [x_doctors, x_beds]
+  outputs: [y_outpatients, y_inpatients]
+
+model:
+  name: sbm
+  orientation: input
+  rts: vrs
+
+output:
+  path: results/hospitals_sbm.csv
+  format: csv

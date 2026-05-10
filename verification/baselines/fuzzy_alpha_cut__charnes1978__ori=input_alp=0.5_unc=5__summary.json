@@ -1,0 +1,22 @@
+{
+  "config_hash": "6a8a1efa3cba70c88a2c83fe4716017e2bee28b87d9820dc4aa8711806d06a4b",
+  "data_hash": "6a4d1760733c1e018c9000f5bb8220d382af17841b0f81ef7148dce3df2e1244",
+  "dataset": "charnes1978",
+  "model_spec": {
+    "alpha": 0.5,
+    "name": "fuzzy_alpha_cut",
+    "orientation": "input",
+    "uncertainty_pct": 5
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 0.9080973341666666,
+    "min_efficiency": 0.6347407899999999,
+    "model": "fuzzy_alpha_cut",
+    "n_dmus": 6,
+    "n_efficient": 3,
+    "n_inputs": 2,
+    "n_outputs": 1
+  },
+  "version": "0.1.0"
+}

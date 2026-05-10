@@ -1,0 +1,31 @@
+{
+  "config_hash": "dec9b21ff7ab6d5969dd2c5351a3f1c920c4797d5508e7e35bd5520f00799078",
+  "data_hash": "38b5f8d7c60cf1f9db1d8aaa83c48a0574412f7e242be1088726b71343c22d37",
+  "dataset": "countries_eu",
+  "model_spec": {
+    "V_input": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0
+      ]
+    ],
+    "V_output": null,
+    "name": "cone_ratio_ccr",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 1.00000002098,
+    "mean_efficiency": 0.8438055503951111,
+    "min_efficiency": 0.57962632406,
+    "model": "cone_ratio_ccr",
+    "n_dmus": 27,
+    "n_efficient": 6,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

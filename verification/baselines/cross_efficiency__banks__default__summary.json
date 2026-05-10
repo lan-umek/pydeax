@@ -1,0 +1,19 @@
+{
+  "config_hash": "974f354baedf3620099351dec827547f05b77f7a79d39be1c216101567b27259",
+  "data_hash": "6a770ceefda7cd9cbf47d7d24b0910c0477ac3391fe757d30e43d021a88807ce",
+  "dataset": "banks",
+  "model_spec": {
+    "name": "cross_efficiency"
+  },
+  "summary": {
+    "max_efficiency": 0.9999999931564343,
+    "mean_efficiency": 0.9118089342394086,
+    "min_efficiency": 0.802407100486947,
+    "model": "cross_efficiency",
+    "n_dmus": 12,
+    "n_efficient": 1,
+    "n_inputs": 2,
+    "n_outputs": 1
+  },
+  "version": "0.1.0"
+}

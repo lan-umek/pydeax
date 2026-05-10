@@ -1,0 +1,19 @@
+{
+  "config_hash": "afb8150e984a02f0220a69b870cf6b7b05efd14d18510f7b401062cef907f78f",
+  "data_hash": "bb05a47c73dd8e5e9f7bf0178aac3c19658621ead138b597b65e072b034397ec",
+  "dataset": "insurance",
+  "model_spec": {
+    "name": "additive"
+  },
+  "summary": {
+    "max_efficiency": 43.56818245,
+    "mean_efficiency": 18.7224590064294,
+    "min_efficiency": 7.402740999999984e-11,
+    "model": "additive",
+    "n_dmus": 16,
+    "n_efficient": 12,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

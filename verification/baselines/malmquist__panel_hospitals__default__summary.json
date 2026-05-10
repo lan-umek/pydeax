@@ -1,0 +1,15 @@
+{
+  "config_hash": "dc259c1f3258d7750f36f8dc028590b3c84779a7549815ad61d9b0f56fd30e81",
+  "data_hash": "7b9ad052dc7ebf25744c199d280cdf9b24044c1aef11530e6b777a7a01392409",
+  "dataset": "panel_hospitals",
+  "model_spec": {
+    "name": "malmquist"
+  },
+  "summary": {
+    "model": "malmquist",
+    "n_dmus": 48,
+    "n_inputs": 2,
+    "n_outputs": 2
+  },
+  "version": "0.1.0"
+}

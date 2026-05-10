@@ -1,0 +1,20 @@
+{
+  "config_hash": "cdf8dc5adcc8057da04cc334f11be37dcaf98da7f2ee95cf8b52cb4d977d476f",
+  "data_hash": "6a770ceefda7cd9cbf47d7d24b0910c0477ac3391fe757d30e43d021a88807ce",
+  "dataset": "banks",
+  "model_spec": {
+    "name": "super_efficiency_ap",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 1.0483871,
+    "mean_efficiency": 0.9253846266666667,
+    "min_efficiency": 0.82731554,
+    "model": "super_efficiency_ap",
+    "n_dmus": 12,
+    "n_efficient": 1,
+    "n_inputs": 2,
+    "n_outputs": 1
+  },
+  "version": "0.1.0"
+}

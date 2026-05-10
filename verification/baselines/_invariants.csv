@@ -1,0 +1,421 @@
+dataset,invariant,name,ok,detail,max_violation
+charnes1978,inv_ccr_le_bcc,CCR<=BCC (input),True,max(CCR-BCC)=0.000e+00,0.0
+charnes1978,inv_ccr_le_bcc,BCC<=CCR (output),True,max(BCC-CCR)=0.000e+00,0.0
+charnes1978,inv_nirs_ndrs_envelope,CCR<=NIRS (input),True,max diff=0.000e+00,0.0
+charnes1978,inv_nirs_ndrs_envelope,NIRS<=BCC (input),True,max diff=0.000e+00,0.0
+charnes1978,inv_nirs_ndrs_envelope,CCR<=NDRS (input),True,max diff=0.000e+00,0.0
+charnes1978,inv_nirs_ndrs_envelope,NDRS<=BCC (input),True,max diff=0.000e+00,0.0
+charnes1978,inv_fdh_ge_dea,BCC<=FDH (input),True,max(BCC-FDH)=0.000e+00,0.0
+charnes1978,inv_super_eff_unit_threshold,super_eff(CCR)>=1 on efficient DMUs,True,violators=0,0.0
+charnes1978,inv_super_ap_unit_threshold,super_eff_ap>=1 on efficient DMUs,True,violators=0,0.0
+charnes1978,inv_efficiency_in_unit,"CCR input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+charnes1978,inv_efficiency_in_unit,CCR output-eff >=1,True,viol=0.000e+00,0.0
+charnes1978,inv_efficiency_in_unit,"BCC input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+charnes1978,inv_efficiency_in_unit,BCC output-eff >=1,True,viol=0.000e+00,0.0
+charnes1978,inv_efficiency_in_unit,"NIRS input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+charnes1978,inv_efficiency_in_unit,NIRS output-eff >=1,True,viol=0.000e+00,0.0
+charnes1978,inv_efficiency_in_unit,"NDRS input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+charnes1978,inv_efficiency_in_unit,NDRS output-eff >=1,True,viol=0.000e+00,0.0
+charnes1978,inv_permutation_invariance,CCR permutation invariance,True,max diff after sort=0.000e+00,0.0
+charnes1978,inv_permutation_invariance,BCC permutation invariance,True,max diff after sort=0.000e+00,0.0
+charnes1978,inv_permutation_invariance,SBM permutation invariance,True,max diff after sort=0.000e+00,0.0
+charnes1978,inv_scale_invariance_ccr,CCR scale-invariance (X*=0.5),True,max rel diff=0.000e+00,0.0
+charnes1978,inv_scale_invariance_ccr,CCR scale-invariance (X*=2.0),True,max rel diff=0.000e+00,0.0
+charnes1978,inv_scale_invariance_ccr,CCR scale-invariance (X*=100.0),True,max rel diff=0.000e+00,0.0
+charnes1978,inv_sbm_le_ccr,SBM<=CCR (input),True,max(SBM-CCR)=0.000e+00,0.0
+charnes1978,inv_russell_le_ccr,Russell<=CCR (crs),True,max diff=0.000e+00,0.0
+charnes1978,inv_cross_efficiency_diagonal,cross_eff diagonal == CCR,True,no matrix returned (skipped),0.0
+charnes1978,inv_csw_in_unit,"csw_aggregate eff in (0,1]",True,max(eff-1)=0.000e+00 (tol=1e-06),0.0
+charnes1978,inv_csw_in_unit,"csw_max_min eff in (0,1]",True,max(eff-1)=0.000e+00 (tol=0.01),0.0
+charnes1978,inv_csw_in_unit,"csw_compromise eff in (0,1]",True,max(eff-1)=0.000e+00 (tol=0.01),0.0
+charnes1978,inv_orderm_le_one_or_close,order-m(m=200) >~ FDH (input),True,max(FDH-order_m)=0.000e+00,0.0
+charnes1978,inv_orderalpha_monotone_in_alpha,order-alpha decreases with alpha (input),True,max(eff(0.95)-eff(0.5))=0.000e+00,0.0
+charnes1978,inv_banker_pvalue_in_unit,"banker_rts_test p in [0,1] (exponential)",True,p=0.5000,0.0
+charnes1978,inv_banker_pvalue_in_unit,"banker_rts_test p in [0,1] (half-normal)",True,p=0.5000,0.0
+charnes1978,inv_additive_zero_slack_iff_efficient,additive slack==0 iff efficient,True,slacks not exposed (skipped),0.0
+charnes1978,inv_super_sbm_ge_sbm,super-SBM(input)>=1 on SBM-efficient,True,violators=0,0.0
+banker1984,inv_ccr_le_bcc,CCR<=BCC (input),True,max(CCR-BCC)=0.000e+00,0.0
+banker1984,inv_ccr_le_bcc,BCC<=CCR (output),True,max(BCC-CCR)=0.000e+00,0.0
+banker1984,inv_nirs_ndrs_envelope,CCR<=NIRS (input),True,max diff=0.000e+00,0.0
+banker1984,inv_nirs_ndrs_envelope,NIRS<=BCC (input),True,max diff=0.000e+00,0.0
+banker1984,inv_nirs_ndrs_envelope,CCR<=NDRS (input),True,max diff=0.000e+00,0.0
+banker1984,inv_nirs_ndrs_envelope,NDRS<=BCC (input),True,max diff=0.000e+00,0.0
+banker1984,inv_fdh_ge_dea,BCC<=FDH (input),True,max(BCC-FDH)=0.000e+00,0.0
+banker1984,inv_super_eff_unit_threshold,super_eff(CCR)>=1 on efficient DMUs,True,violators=0,0.0
+banker1984,inv_super_ap_unit_threshold,super_eff_ap>=1 on efficient DMUs,True,violators=0,0.0
+banker1984,inv_efficiency_in_unit,"CCR input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+banker1984,inv_efficiency_in_unit,CCR output-eff >=1,True,viol=0.000e+00,0.0
+banker1984,inv_efficiency_in_unit,"BCC input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+banker1984,inv_efficiency_in_unit,BCC output-eff >=1,True,viol=0.000e+00,0.0
+banker1984,inv_efficiency_in_unit,"NIRS input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+banker1984,inv_efficiency_in_unit,NIRS output-eff >=1,True,viol=0.000e+00,0.0
+banker1984,inv_efficiency_in_unit,"NDRS input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+banker1984,inv_efficiency_in_unit,NDRS output-eff >=1,True,viol=0.000e+00,0.0
+banker1984,inv_permutation_invariance,CCR permutation invariance,True,max diff after sort=0.000e+00,0.0
+banker1984,inv_permutation_invariance,BCC permutation invariance,True,max diff after sort=0.000e+00,0.0
+banker1984,inv_permutation_invariance,SBM permutation invariance,True,max diff after sort=0.000e+00,0.0
+banker1984,inv_scale_invariance_ccr,CCR scale-invariance (X*=0.5),True,max rel diff=0.000e+00,0.0
+banker1984,inv_scale_invariance_ccr,CCR scale-invariance (X*=2.0),True,max rel diff=0.000e+00,0.0
+banker1984,inv_scale_invariance_ccr,CCR scale-invariance (X*=100.0),True,max rel diff=0.000e+00,0.0
+banker1984,inv_sbm_le_ccr,SBM<=CCR (input),True,max(SBM-CCR)=3.333e-09,3.333333387089965e-09
+banker1984,inv_russell_le_ccr,Russell<=CCR (crs),True,max diff=0.000e+00,0.0
+banker1984,inv_cross_efficiency_diagonal,cross_eff diagonal == CCR,True,no matrix returned (skipped),0.0
+banker1984,inv_csw_in_unit,"csw_aggregate eff in (0,1]",True,max(eff-1)=0.000e+00 (tol=1e-06),0.0
+banker1984,inv_csw_in_unit,"csw_max_min eff in (0,1]",True,max(eff-1)=0.000e+00 (tol=0.01),0.0
+banker1984,inv_csw_in_unit,"csw_compromise eff in (0,1]",True,max(eff-1)=0.000e+00 (tol=0.01),0.0
+banker1984,inv_orderm_le_one_or_close,order-m(m=200) >~ FDH (input),True,max(FDH-order_m)=0.000e+00,0.0
+banker1984,inv_orderalpha_monotone_in_alpha,order-alpha decreases with alpha (input),True,max(eff(0.95)-eff(0.5))=0.000e+00,0.0
+banker1984,inv_banker_pvalue_in_unit,"banker_rts_test p in [0,1] (exponential)",True,p=0.1425,0.0
+banker1984,inv_banker_pvalue_in_unit,"banker_rts_test p in [0,1] (half-normal)",True,p=0.2210,0.0
+banker1984,inv_additive_zero_slack_iff_efficient,additive slack==0 iff efficient,True,slacks not exposed (skipped),0.0
+banker1984,inv_super_sbm_ge_sbm,super-SBM(input)>=1 on SBM-efficient,True,violators=0,0.0
+banks,inv_ccr_le_bcc,CCR<=BCC (input),True,max(CCR-BCC)=0.000e+00,0.0
+banks,inv_ccr_le_bcc,BCC<=CCR (output),True,max(BCC-CCR)=0.000e+00,0.0
+banks,inv_nirs_ndrs_envelope,CCR<=NIRS (input),True,max diff=0.000e+00,0.0
+banks,inv_nirs_ndrs_envelope,NIRS<=BCC (input),True,max diff=0.000e+00,0.0
+banks,inv_nirs_ndrs_envelope,CCR<=NDRS (input),True,max diff=0.000e+00,0.0
+banks,inv_nirs_ndrs_envelope,NDRS<=BCC (input),True,max diff=0.000e+00,0.0
+banks,inv_fdh_ge_dea,BCC<=FDH (input),True,max(BCC-FDH)=4.898e-09,4.8979592603970445e-09
+banks,inv_super_eff_unit_threshold,super_eff(CCR)>=1 on efficient DMUs,True,violators=0,0.0
+banks,inv_super_ap_unit_threshold,super_eff_ap>=1 on efficient DMUs,True,violators=0,0.0
+banks,inv_efficiency_in_unit,"CCR input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+banks,inv_efficiency_in_unit,CCR output-eff >=1,True,viol=0.000e+00,0.0
+banks,inv_efficiency_in_unit,"BCC input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+banks,inv_efficiency_in_unit,BCC output-eff >=1,True,viol=0.000e+00,0.0
+banks,inv_efficiency_in_unit,"NIRS input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+banks,inv_efficiency_in_unit,NIRS output-eff >=1,True,viol=0.000e+00,0.0
+banks,inv_efficiency_in_unit,"NDRS input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+banks,inv_efficiency_in_unit,NDRS output-eff >=1,True,viol=0.000e+00,0.0
+banks,inv_permutation_invariance,CCR permutation invariance,True,max diff after sort=0.000e+00,0.0
+banks,inv_permutation_invariance,BCC permutation invariance,True,max diff after sort=0.000e+00,0.0
+banks,inv_permutation_invariance,SBM permutation invariance,True,max diff after sort=0.000e+00,0.0
+banks,inv_scale_invariance_ccr,CCR scale-invariance (X*=0.5),True,max rel diff=0.000e+00,0.0
+banks,inv_scale_invariance_ccr,CCR scale-invariance (X*=2.0),True,max rel diff=0.000e+00,0.0
+banks,inv_scale_invariance_ccr,CCR scale-invariance (X*=100.0),True,max rel diff=0.000e+00,0.0
+banks,inv_sbm_le_ccr,SBM<=CCR (input),True,max(SBM-CCR)=0.000e+00,0.0
+banks,inv_russell_le_ccr,Russell<=CCR (crs),True,max diff=0.000e+00,0.0
+banks,inv_cross_efficiency_diagonal,cross_eff diagonal == CCR,True,no matrix returned (skipped),0.0
+banks,inv_csw_in_unit,"csw_aggregate eff in (0,1]",True,max(eff-1)=0.000e+00 (tol=1e-06),0.0
+banks,inv_csw_in_unit,"csw_max_min eff in (0,1]",True,max(eff-1)=0.000e+00 (tol=0.01),0.0
+banks,inv_csw_in_unit,"csw_compromise eff in (0,1]",True,max(eff-1)=0.000e+00 (tol=0.01),0.0
+banks,inv_orderm_le_one_or_close,order-m(m=200) >~ FDH (input),True,max(FDH-order_m)=0.000e+00,0.0
+banks,inv_orderalpha_monotone_in_alpha,order-alpha decreases with alpha (input),True,max(eff(0.95)-eff(0.5))=0.000e+00,0.0
+banks,inv_banker_pvalue_in_unit,"banker_rts_test p in [0,1] (exponential)",True,p=0.0087,0.0
+banks,inv_banker_pvalue_in_unit,"banker_rts_test p in [0,1] (half-normal)",True,p=0.0019,0.0
+banks,inv_additive_zero_slack_iff_efficient,additive slack==0 iff efficient,True,slacks not exposed (skipped),0.0
+banks,inv_super_sbm_ge_sbm,super-SBM(input)>=1 on SBM-efficient,True,violators=0,0.0
+charnes1981,inv_ccr_le_bcc,CCR<=BCC (input),True,max(CCR-BCC)=0.000e+00,0.0
+charnes1981,inv_ccr_le_bcc,BCC<=CCR (output),True,max(BCC-CCR)=0.000e+00,0.0
+charnes1981,inv_nirs_ndrs_envelope,CCR<=NIRS (input),True,max diff=0.000e+00,0.0
+charnes1981,inv_nirs_ndrs_envelope,NIRS<=BCC (input),True,max diff=0.000e+00,0.0
+charnes1981,inv_nirs_ndrs_envelope,CCR<=NDRS (input),True,max diff=0.000e+00,0.0
+charnes1981,inv_nirs_ndrs_envelope,NDRS<=BCC (input),True,max diff=0.000e+00,0.0
+charnes1981,inv_fdh_ge_dea,BCC<=FDH (input),True,max(BCC-FDH)=0.000e+00,0.0
+charnes1981,inv_super_eff_unit_threshold,super_eff(CCR)>=1 on efficient DMUs,True,violators=0,0.0
+charnes1981,inv_super_ap_unit_threshold,super_eff_ap>=1 on efficient DMUs,True,violators=0,0.0
+charnes1981,inv_efficiency_in_unit,"CCR input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+charnes1981,inv_efficiency_in_unit,CCR output-eff >=1,True,viol=0.000e+00,0.0
+charnes1981,inv_efficiency_in_unit,"BCC input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+charnes1981,inv_efficiency_in_unit,BCC output-eff >=1,True,viol=0.000e+00,0.0
+charnes1981,inv_efficiency_in_unit,"NIRS input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+charnes1981,inv_efficiency_in_unit,NIRS output-eff >=1,True,viol=0.000e+00,0.0
+charnes1981,inv_efficiency_in_unit,"NDRS input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+charnes1981,inv_efficiency_in_unit,NDRS output-eff >=1,True,viol=0.000e+00,0.0
+charnes1981,inv_permutation_invariance,CCR permutation invariance,True,max diff after sort=0.000e+00,0.0
+charnes1981,inv_permutation_invariance,BCC permutation invariance,True,max diff after sort=0.000e+00,0.0
+charnes1981,inv_permutation_invariance,SBM permutation invariance,True,max diff after sort=0.000e+00,0.0
+charnes1981,inv_scale_invariance_ccr,CCR scale-invariance (X*=0.5),True,max rel diff=0.000e+00,0.0
+charnes1981,inv_scale_invariance_ccr,CCR scale-invariance (X*=2.0),True,max rel diff=0.000e+00,0.0
+charnes1981,inv_scale_invariance_ccr,CCR scale-invariance (X*=100.0),True,max rel diff=3.840e-03,0.0038404999999999
+charnes1981,inv_sbm_le_ccr,SBM<=CCR (input),True,max(SBM-CCR)=0.000e+00,0.0
+charnes1981,inv_russell_le_ccr,Russell<=CCR (crs),True,max diff=0.000e+00,0.0
+charnes1981,inv_cross_efficiency_diagonal,cross_eff diagonal == CCR,True,no matrix returned (skipped),0.0
+charnes1981,inv_csw_in_unit,"csw_aggregate eff in (0,1]",True,max(eff-1)=0.000e+00 (tol=1e-06),0.0
+charnes1981,inv_csw_in_unit,"csw_max_min eff in (0,1]",True,max(eff-1)=0.000e+00 (tol=0.01),0.0
+charnes1981,inv_csw_in_unit,"csw_compromise eff in (0,1]",True,max(eff-1)=0.000e+00 (tol=0.01),0.0
+charnes1981,inv_orderm_le_one_or_close,order-m(m=200) >~ FDH (input),True,max(FDH-order_m)=0.000e+00,0.0
+charnes1981,inv_orderalpha_monotone_in_alpha,order-alpha decreases with alpha (input),True,max(eff(0.95)-eff(0.5))=0.000e+00,0.0
+charnes1981,inv_banker_pvalue_in_unit,"banker_rts_test p in [0,1] (exponential)",True,p=0.0022,0.0
+charnes1981,inv_banker_pvalue_in_unit,"banker_rts_test p in [0,1] (half-normal)",True,p=0.0027,0.0
+charnes1981,inv_additive_zero_slack_iff_efficient,additive slack==0 iff efficient,True,slacks not exposed (skipped),0.0
+charnes1981,inv_super_sbm_ge_sbm,super-SBM(input)>=1 on SBM-efficient,True,violators=0,0.0
+hospitals,inv_ccr_le_bcc,CCR<=BCC (input),True,max(CCR-BCC)=0.000e+00,0.0
+hospitals,inv_ccr_le_bcc,BCC<=CCR (output),True,max(BCC-CCR)=0.000e+00,0.0
+hospitals,inv_nirs_ndrs_envelope,CCR<=NIRS (input),True,max diff=0.000e+00,0.0
+hospitals,inv_nirs_ndrs_envelope,NIRS<=BCC (input),True,max diff=0.000e+00,0.0
+hospitals,inv_nirs_ndrs_envelope,CCR<=NDRS (input),True,max diff=0.000e+00,0.0
+hospitals,inv_nirs_ndrs_envelope,NDRS<=BCC (input),True,max diff=0.000e+00,0.0
+hospitals,inv_fdh_ge_dea,BCC<=FDH (input),True,max(BCC-FDH)=0.000e+00,0.0
+hospitals,inv_super_eff_unit_threshold,super_eff(CCR)>=1 on efficient DMUs,True,violators=0,0.0
+hospitals,inv_super_ap_unit_threshold,super_eff_ap>=1 on efficient DMUs,True,violators=0,0.0
+hospitals,inv_efficiency_in_unit,"CCR input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+hospitals,inv_efficiency_in_unit,CCR output-eff >=1,True,viol=0.000e+00,0.0
+hospitals,inv_efficiency_in_unit,"BCC input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+hospitals,inv_efficiency_in_unit,BCC output-eff >=1,True,viol=0.000e+00,0.0
+hospitals,inv_efficiency_in_unit,"NIRS input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+hospitals,inv_efficiency_in_unit,NIRS output-eff >=1,True,viol=0.000e+00,0.0
+hospitals,inv_efficiency_in_unit,"NDRS input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+hospitals,inv_efficiency_in_unit,NDRS output-eff >=1,True,viol=0.000e+00,0.0
+hospitals,inv_permutation_invariance,CCR permutation invariance,True,max diff after sort=0.000e+00,0.0
+hospitals,inv_permutation_invariance,BCC permutation invariance,True,max diff after sort=0.000e+00,0.0
+hospitals,inv_permutation_invariance,SBM permutation invariance,True,max diff after sort=0.000e+00,0.0
+hospitals,inv_scale_invariance_ccr,CCR scale-invariance (X*=0.5),True,max rel diff=0.000e+00,0.0
+hospitals,inv_scale_invariance_ccr,CCR scale-invariance (X*=2.0),True,max rel diff=0.000e+00,0.0
+hospitals,inv_scale_invariance_ccr,CCR scale-invariance (X*=100.0),True,max rel diff=0.000e+00,0.0
+hospitals,inv_sbm_le_ccr,SBM<=CCR (input),True,max(SBM-CCR)=0.000e+00,0.0
+hospitals,inv_russell_le_ccr,Russell<=CCR (crs),True,max diff=0.000e+00,0.0
+hospitals,inv_cross_efficiency_diagonal,cross_eff diagonal == CCR,True,no matrix returned (skipped),0.0
+hospitals,inv_csw_in_unit,"csw_aggregate eff in (0,1]",True,max(eff-1)=0.000e+00 (tol=1e-06),0.0
+hospitals,inv_csw_in_unit,"csw_max_min eff in (0,1]",True,max(eff-1)=0.000e+00 (tol=0.01),0.0
+hospitals,inv_csw_in_unit,"csw_compromise eff in (0,1]",True,max(eff-1)=0.000e+00 (tol=0.01),0.0
+hospitals,inv_orderm_le_one_or_close,order-m(m=200) >~ FDH (input),True,max(FDH-order_m)=0.000e+00,0.0
+hospitals,inv_orderalpha_monotone_in_alpha,order-alpha decreases with alpha (input),True,max(eff(0.95)-eff(0.5))=0.000e+00,0.0
+hospitals,inv_banker_pvalue_in_unit,"banker_rts_test p in [0,1] (exponential)",True,p=0.1971,0.0
+hospitals,inv_banker_pvalue_in_unit,"banker_rts_test p in [0,1] (half-normal)",True,p=0.2332,0.0
+hospitals,inv_additive_zero_slack_iff_efficient,additive slack==0 iff efficient,True,slacks not exposed (skipped),0.0
+hospitals,inv_super_sbm_ge_sbm,super-SBM(input)>=1 on SBM-efficient,True,violators=0,0.0
+airlines,inv_ccr_le_bcc,CCR<=BCC (input),True,max(CCR-BCC)=0.000e+00,0.0
+airlines,inv_ccr_le_bcc,BCC<=CCR (output),True,max(BCC-CCR)=0.000e+00,0.0
+airlines,inv_nirs_ndrs_envelope,CCR<=NIRS (input),True,max diff=0.000e+00,0.0
+airlines,inv_nirs_ndrs_envelope,NIRS<=BCC (input),True,max diff=0.000e+00,0.0
+airlines,inv_nirs_ndrs_envelope,CCR<=NDRS (input),True,max diff=0.000e+00,0.0
+airlines,inv_nirs_ndrs_envelope,NDRS<=BCC (input),True,max diff=0.000e+00,0.0
+airlines,inv_fdh_ge_dea,BCC<=FDH (input),True,max(BCC-FDH)=0.000e+00,0.0
+airlines,inv_super_eff_unit_threshold,super_eff(CCR)>=1 on efficient DMUs,True,violators=0,0.0
+airlines,inv_super_ap_unit_threshold,super_eff_ap>=1 on efficient DMUs,True,violators=0,0.0
+airlines,inv_efficiency_in_unit,"CCR input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+airlines,inv_efficiency_in_unit,CCR output-eff >=1,True,viol=0.000e+00,0.0
+airlines,inv_efficiency_in_unit,"BCC input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+airlines,inv_efficiency_in_unit,BCC output-eff >=1,True,viol=0.000e+00,0.0
+airlines,inv_efficiency_in_unit,"NIRS input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+airlines,inv_efficiency_in_unit,NIRS output-eff >=1,True,viol=0.000e+00,0.0
+airlines,inv_efficiency_in_unit,"NDRS input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+airlines,inv_efficiency_in_unit,NDRS output-eff >=1,True,viol=0.000e+00,0.0
+airlines,inv_permutation_invariance,CCR permutation invariance,True,max diff after sort=0.000e+00,0.0
+airlines,inv_permutation_invariance,BCC permutation invariance,True,max diff after sort=0.000e+00,0.0
+airlines,inv_permutation_invariance,SBM permutation invariance,True,max diff after sort=0.000e+00,0.0
+airlines,inv_scale_invariance_ccr,CCR scale-invariance (X*=0.5),True,max rel diff=0.000e+00,0.0
+airlines,inv_scale_invariance_ccr,CCR scale-invariance (X*=2.0),True,max rel diff=0.000e+00,0.0
+airlines,inv_scale_invariance_ccr,CCR scale-invariance (X*=100.0),True,max rel diff=7.245e-03,0.0072450313063543
+airlines,inv_sbm_le_ccr,SBM<=CCR (input),True,max(SBM-CCR)=0.000e+00,0.0
+airlines,inv_russell_le_ccr,Russell<=CCR (crs),True,max diff=0.000e+00,0.0
+airlines,inv_cross_efficiency_diagonal,cross_eff diagonal == CCR,True,no matrix returned (skipped),0.0
+airlines,inv_csw_in_unit,"csw_aggregate eff in (0,1]",True,max(eff-1)=0.000e+00 (tol=1e-06),0.0
+airlines,inv_csw_in_unit,"csw_max_min eff in (0,1]",True,max(eff-1)=0.000e+00 (tol=0.01),0.0
+airlines,inv_csw_in_unit,"csw_compromise eff in (0,1]",True,max(eff-1)=0.000e+00 (tol=0.01),0.0
+airlines,inv_orderm_le_one_or_close,order-m(m=200) >~ FDH (input),True,max(FDH-order_m)=0.000e+00,0.0
+airlines,inv_orderalpha_monotone_in_alpha,order-alpha decreases with alpha (input),True,max(eff(0.95)-eff(0.5))=0.000e+00,0.0
+airlines,inv_banker_pvalue_in_unit,"banker_rts_test p in [0,1] (exponential)",True,p=0.1707,0.0
+airlines,inv_banker_pvalue_in_unit,"banker_rts_test p in [0,1] (half-normal)",True,p=0.1832,0.0
+airlines,inv_additive_zero_slack_iff_efficient,additive slack==0 iff efficient,True,slacks not exposed (skipped),0.0
+airlines,inv_super_sbm_ge_sbm,super-SBM(input)>=1 on SBM-efficient,True,violators=0,0.0
+insurance,inv_ccr_le_bcc,CCR<=BCC (input),True,max(CCR-BCC)=0.000e+00,0.0
+insurance,inv_ccr_le_bcc,BCC<=CCR (output),True,max(BCC-CCR)=0.000e+00,0.0
+insurance,inv_nirs_ndrs_envelope,CCR<=NIRS (input),True,max diff=0.000e+00,0.0
+insurance,inv_nirs_ndrs_envelope,NIRS<=BCC (input),True,max diff=0.000e+00,0.0
+insurance,inv_nirs_ndrs_envelope,CCR<=NDRS (input),True,max diff=0.000e+00,0.0
+insurance,inv_nirs_ndrs_envelope,NDRS<=BCC (input),True,max diff=0.000e+00,0.0
+insurance,inv_fdh_ge_dea,BCC<=FDH (input),True,max(BCC-FDH)=0.000e+00,0.0
+insurance,inv_super_eff_unit_threshold,super_eff(CCR)>=1 on efficient DMUs,True,violators=0,0.0
+insurance,inv_super_ap_unit_threshold,super_eff_ap>=1 on efficient DMUs,True,violators=0,0.0
+insurance,inv_efficiency_in_unit,"CCR input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+insurance,inv_efficiency_in_unit,CCR output-eff >=1,True,viol=0.000e+00,0.0
+insurance,inv_efficiency_in_unit,"BCC input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+insurance,inv_efficiency_in_unit,BCC output-eff >=1,True,viol=0.000e+00,0.0
+insurance,inv_efficiency_in_unit,"NIRS input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+insurance,inv_efficiency_in_unit,NIRS output-eff >=1,True,viol=0.000e+00,0.0
+insurance,inv_efficiency_in_unit,"NDRS input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+insurance,inv_efficiency_in_unit,NDRS output-eff >=1,True,viol=0.000e+00,0.0
+insurance,inv_permutation_invariance,CCR permutation invariance,True,max diff after sort=0.000e+00,0.0
+insurance,inv_permutation_invariance,BCC permutation invariance,True,max diff after sort=0.000e+00,0.0
+insurance,inv_permutation_invariance,SBM permutation invariance,True,max diff after sort=0.000e+00,0.0
+insurance,inv_scale_invariance_ccr,CCR scale-invariance (X*=0.5),True,max rel diff=0.000e+00,0.0
+insurance,inv_scale_invariance_ccr,CCR scale-invariance (X*=2.0),True,max rel diff=0.000e+00,0.0
+insurance,inv_scale_invariance_ccr,CCR scale-invariance (X*=100.0),True,max rel diff=0.000e+00,0.0
+insurance,inv_sbm_le_ccr,SBM<=CCR (input),True,max(SBM-CCR)=0.000e+00,0.0
+insurance,inv_russell_le_ccr,Russell<=CCR (crs),True,max diff=0.000e+00,0.0
+insurance,inv_cross_efficiency_diagonal,cross_eff diagonal == CCR,True,no matrix returned (skipped),0.0
+insurance,inv_csw_in_unit,"csw_aggregate eff in (0,1]",True,max(eff-1)=0.000e+00 (tol=1e-06),0.0
+insurance,inv_csw_in_unit,"csw_max_min eff in (0,1]",True,max(eff-1)=0.000e+00 (tol=0.01),0.0
+insurance,inv_csw_in_unit,"csw_compromise eff in (0,1]",True,max(eff-1)=0.000e+00 (tol=0.01),0.0
+insurance,inv_orderm_le_one_or_close,order-m(m=200) >~ FDH (input),True,max(FDH-order_m)=0.000e+00,0.0
+insurance,inv_orderalpha_monotone_in_alpha,order-alpha decreases with alpha (input),True,max(eff(0.95)-eff(0.5))=0.000e+00,0.0
+insurance,inv_banker_pvalue_in_unit,"banker_rts_test p in [0,1] (exponential)",True,p=0.0000,0.0
+insurance,inv_banker_pvalue_in_unit,"banker_rts_test p in [0,1] (half-normal)",True,p=0.0000,0.0
+insurance,inv_additive_zero_slack_iff_efficient,additive slack==0 iff efficient,True,slacks not exposed (skipped),0.0
+insurance,inv_super_sbm_ge_sbm,super-SBM(input)>=1 on SBM-efficient,True,violators=0,0.0
+countries_eu,inv_ccr_le_bcc,CCR<=BCC (input),True,max(CCR-BCC)=0.000e+00,0.0
+countries_eu,inv_ccr_le_bcc,BCC<=CCR (output),True,max(BCC-CCR)=0.000e+00,0.0
+countries_eu,inv_nirs_ndrs_envelope,CCR<=NIRS (input),True,max diff=0.000e+00,0.0
+countries_eu,inv_nirs_ndrs_envelope,NIRS<=BCC (input),True,max diff=0.000e+00,0.0
+countries_eu,inv_nirs_ndrs_envelope,CCR<=NDRS (input),True,max diff=0.000e+00,0.0
+countries_eu,inv_nirs_ndrs_envelope,NDRS<=BCC (input),True,max diff=0.000e+00,0.0
+countries_eu,inv_fdh_ge_dea,BCC<=FDH (input),True,max(BCC-FDH)=0.000e+00,0.0
+countries_eu,inv_super_eff_unit_threshold,super_eff(CCR)>=1 on efficient DMUs,True,violators=0,0.0
+countries_eu,inv_super_ap_unit_threshold,super_eff_ap>=1 on efficient DMUs,True,violators=0,0.0
+countries_eu,inv_efficiency_in_unit,"CCR input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+countries_eu,inv_efficiency_in_unit,CCR output-eff >=1,True,viol=0.000e+00,0.0
+countries_eu,inv_efficiency_in_unit,"BCC input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+countries_eu,inv_efficiency_in_unit,BCC output-eff >=1,True,viol=0.000e+00,0.0
+countries_eu,inv_efficiency_in_unit,"NIRS input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+countries_eu,inv_efficiency_in_unit,NIRS output-eff >=1,True,viol=0.000e+00,0.0
+countries_eu,inv_efficiency_in_unit,"NDRS input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+countries_eu,inv_efficiency_in_unit,NDRS output-eff >=1,True,viol=0.000e+00,0.0
+countries_eu,inv_permutation_invariance,CCR permutation invariance,True,max diff after sort=0.000e+00,0.0
+countries_eu,inv_permutation_invariance,BCC permutation invariance,True,max diff after sort=0.000e+00,0.0
+countries_eu,inv_permutation_invariance,SBM permutation invariance,True,max diff after sort=0.000e+00,0.0
+countries_eu,inv_scale_invariance_ccr,CCR scale-invariance (X*=0.5),True,max rel diff=0.000e+00,0.0
+countries_eu,inv_scale_invariance_ccr,CCR scale-invariance (X*=2.0),True,max rel diff=0.000e+00,0.0
+countries_eu,inv_scale_invariance_ccr,CCR scale-invariance (X*=100.0),True,max rel diff=0.000e+00,0.0
+countries_eu,inv_sbm_le_ccr,SBM<=CCR (input),True,max(SBM-CCR)=0.000e+00,0.0
+countries_eu,inv_russell_le_ccr,Russell<=CCR (crs),True,max diff=0.000e+00,0.0
+countries_eu,inv_cross_efficiency_diagonal,cross_eff diagonal == CCR,True,no matrix returned (skipped),0.0
+countries_eu,inv_csw_in_unit,"csw_aggregate eff in (0,1]",True,max(eff-1)=0.000e+00 (tol=1e-06),0.0
+countries_eu,inv_csw_in_unit,"csw_max_min eff in (0,1]",True,max(eff-1)=0.000e+00 (tol=0.01),0.0
+countries_eu,inv_csw_in_unit,"csw_compromise eff in (0,1]",True,max(eff-1)=0.000e+00 (tol=0.01),0.0
+countries_eu,inv_orderm_le_one_or_close,order-m(m=200) >~ FDH (input),True,max(FDH-order_m)=0.000e+00,0.0
+countries_eu,inv_orderalpha_monotone_in_alpha,order-alpha decreases with alpha (input),True,max(eff(0.95)-eff(0.5))=0.000e+00,0.0
+countries_eu,inv_banker_pvalue_in_unit,"banker_rts_test p in [0,1] (exponential)",True,p=0.0000,0.0
+countries_eu,inv_banker_pvalue_in_unit,"banker_rts_test p in [0,1] (half-normal)",True,p=0.0000,0.0
+countries_eu,inv_additive_zero_slack_iff_efficient,additive slack==0 iff efficient,True,slacks not exposed (skipped),0.0
+countries_eu,inv_super_sbm_ge_sbm,super-SBM(input)>=1 on SBM-efficient,True,violators=0,0.0
+universities,inv_ccr_le_bcc,CCR<=BCC (input),True,max(CCR-BCC)=0.000e+00,0.0
+universities,inv_ccr_le_bcc,BCC<=CCR (output),True,max(BCC-CCR)=0.000e+00,0.0
+universities,inv_nirs_ndrs_envelope,CCR<=NIRS (input),True,max diff=0.000e+00,0.0
+universities,inv_nirs_ndrs_envelope,NIRS<=BCC (input),True,max diff=0.000e+00,0.0
+universities,inv_nirs_ndrs_envelope,CCR<=NDRS (input),True,max diff=0.000e+00,0.0
+universities,inv_nirs_ndrs_envelope,NDRS<=BCC (input),True,max diff=0.000e+00,0.0
+universities,inv_fdh_ge_dea,BCC<=FDH (input),True,max(BCC-FDH)=0.000e+00,0.0
+universities,inv_super_eff_unit_threshold,super_eff(CCR)>=1 on efficient DMUs,True,violators=0,0.0
+universities,inv_super_ap_unit_threshold,super_eff_ap>=1 on efficient DMUs,True,violators=0,0.0
+universities,inv_efficiency_in_unit,"CCR input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+universities,inv_efficiency_in_unit,CCR output-eff >=1,True,viol=0.000e+00,0.0
+universities,inv_efficiency_in_unit,"BCC input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+universities,inv_efficiency_in_unit,BCC output-eff >=1,True,viol=0.000e+00,0.0
+universities,inv_efficiency_in_unit,"NIRS input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+universities,inv_efficiency_in_unit,NIRS output-eff >=1,True,viol=0.000e+00,0.0
+universities,inv_efficiency_in_unit,"NDRS input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+universities,inv_efficiency_in_unit,NDRS output-eff >=1,True,viol=0.000e+00,0.0
+universities,inv_permutation_invariance,CCR permutation invariance,True,max diff after sort=0.000e+00,0.0
+universities,inv_permutation_invariance,BCC permutation invariance,True,max diff after sort=0.000e+00,0.0
+universities,inv_permutation_invariance,SBM permutation invariance,True,max diff after sort=0.000e+00,0.0
+universities,inv_scale_invariance_ccr,CCR scale-invariance (X*=0.5),True,max rel diff=0.000e+00,0.0
+universities,inv_scale_invariance_ccr,CCR scale-invariance (X*=2.0),True,max rel diff=0.000e+00,0.0
+universities,inv_scale_invariance_ccr,CCR scale-invariance (X*=100.0),True,max rel diff=5.075e-04,0.0005074602112016413
+universities,inv_sbm_le_ccr,SBM<=CCR (input),True,max(SBM-CCR)=0.000e+00,0.0
+universities,inv_russell_le_ccr,Russell<=CCR (crs),True,max diff=0.000e+00,0.0
+universities,inv_cross_efficiency_diagonal,cross_eff diagonal == CCR,True,no matrix returned (skipped),0.0
+universities,inv_csw_in_unit,"csw_aggregate eff in (0,1]",True,max(eff-1)=0.000e+00 (tol=1e-06),0.0
+universities,inv_csw_in_unit,"csw_max_min eff in (0,1]",True,max(eff-1)=0.000e+00 (tol=0.01),0.0
+universities,inv_csw_in_unit,"csw_compromise eff in (0,1]",True,max(eff-1)=0.000e+00 (tol=0.01),0.0
+universities,inv_orderm_le_one_or_close,order-m(m=200) >~ FDH (input),True,max(FDH-order_m)=0.000e+00,0.0
+universities,inv_orderalpha_monotone_in_alpha,order-alpha decreases with alpha (input),True,max(eff(0.95)-eff(0.5))=0.000e+00,0.0
+universities,inv_banker_pvalue_in_unit,"banker_rts_test p in [0,1] (exponential)",True,p=0.0003,0.0
+universities,inv_banker_pvalue_in_unit,"banker_rts_test p in [0,1] (half-normal)",True,p=0.0000,0.0
+universities,inv_additive_zero_slack_iff_efficient,additive slack==0 iff efficient,True,slacks not exposed (skipped),0.0
+universities,inv_super_sbm_ge_sbm,super-SBM(input)>=1 on SBM-efficient,True,violators=0,0.0
+farms,inv_ccr_le_bcc,CCR<=BCC (input),True,max(CCR-BCC)=0.000e+00,0.0
+farms,inv_ccr_le_bcc,BCC<=CCR (output),True,max(BCC-CCR)=0.000e+00,0.0
+farms,inv_nirs_ndrs_envelope,CCR<=NIRS (input),True,max diff=0.000e+00,0.0
+farms,inv_nirs_ndrs_envelope,NIRS<=BCC (input),True,max diff=0.000e+00,0.0
+farms,inv_nirs_ndrs_envelope,CCR<=NDRS (input),True,max diff=0.000e+00,0.0
+farms,inv_nirs_ndrs_envelope,NDRS<=BCC (input),True,max diff=0.000e+00,0.0
+farms,inv_fdh_ge_dea,BCC<=FDH (input),True,max(BCC-FDH)=0.000e+00,0.0
+farms,inv_super_eff_unit_threshold,super_eff(CCR)>=1 on efficient DMUs,True,violators=0,0.0
+farms,inv_super_ap_unit_threshold,super_eff_ap>=1 on efficient DMUs,True,violators=0,0.0
+farms,inv_efficiency_in_unit,"CCR input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+farms,inv_efficiency_in_unit,CCR output-eff >=1,True,viol=0.000e+00,0.0
+farms,inv_efficiency_in_unit,"BCC input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+farms,inv_efficiency_in_unit,BCC output-eff >=1,True,viol=0.000e+00,0.0
+farms,inv_efficiency_in_unit,"NIRS input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+farms,inv_efficiency_in_unit,NIRS output-eff >=1,True,viol=0.000e+00,0.0
+farms,inv_efficiency_in_unit,"NDRS input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+farms,inv_efficiency_in_unit,NDRS output-eff >=1,True,viol=0.000e+00,0.0
+farms,inv_permutation_invariance,CCR permutation invariance,True,max diff after sort=0.000e+00,0.0
+farms,inv_permutation_invariance,BCC permutation invariance,True,max diff after sort=0.000e+00,0.0
+farms,inv_permutation_invariance,SBM permutation invariance,True,max diff after sort=0.000e+00,0.0
+farms,inv_scale_invariance_ccr,CCR scale-invariance (X*=0.5),True,max rel diff=0.000e+00,0.0
+farms,inv_scale_invariance_ccr,CCR scale-invariance (X*=2.0),True,max rel diff=0.000e+00,0.0
+farms,inv_scale_invariance_ccr,CCR scale-invariance (X*=100.0),False,max rel diff=2.531e-02,0.02531400000000006
+farms,inv_sbm_le_ccr,SBM<=CCR (input),True,max(SBM-CCR)=0.000e+00,0.0
+farms,inv_russell_le_ccr,Russell<=CCR (crs),True,max diff=0.000e+00,0.0
+farms,inv_cross_efficiency_diagonal,cross_eff diagonal == CCR,True,no matrix returned (skipped),0.0
+farms,inv_csw_in_unit,"csw_aggregate eff in (0,1]",True,max(eff-1)=0.000e+00 (tol=1e-06),0.0
+farms,inv_csw_in_unit,"csw_max_min eff in (0,1]",True,max(eff-1)=0.000e+00 (tol=0.01),0.0
+farms,inv_csw_in_unit,"csw_compromise eff in (0,1]",True,max(eff-1)=0.000e+00 (tol=0.01),0.0
+farms,inv_orderm_le_one_or_close,order-m(m=200) >~ FDH (input),True,max(FDH-order_m)=0.000e+00,0.0
+farms,inv_orderalpha_monotone_in_alpha,order-alpha decreases with alpha (input),True,max(eff(0.95)-eff(0.5))=0.000e+00,0.0
+farms,inv_banker_pvalue_in_unit,"banker_rts_test p in [0,1] (exponential)",True,p=0.2327,0.0
+farms,inv_banker_pvalue_in_unit,"banker_rts_test p in [0,1] (half-normal)",True,p=0.2583,0.0
+farms,inv_additive_zero_slack_iff_efficient,additive slack==0 iff efficient,True,slacks not exposed (skipped),0.0
+farms,inv_super_sbm_ge_sbm,super-SBM(input)>=1 on SBM-efficient,True,violators=0,0.0
+electricity,inv_ccr_le_bcc,CCR<=BCC (input),True,max(CCR-BCC)=0.000e+00,0.0
+electricity,inv_ccr_le_bcc,BCC<=CCR (output),True,max(BCC-CCR)=0.000e+00,0.0
+electricity,inv_nirs_ndrs_envelope,CCR<=NIRS (input),True,max diff=0.000e+00,0.0
+electricity,inv_nirs_ndrs_envelope,NIRS<=BCC (input),True,max diff=0.000e+00,0.0
+electricity,inv_nirs_ndrs_envelope,CCR<=NDRS (input),True,max diff=0.000e+00,0.0
+electricity,inv_nirs_ndrs_envelope,NDRS<=BCC (input),True,max diff=0.000e+00,0.0
+electricity,inv_fdh_ge_dea,BCC<=FDH (input),True,max(BCC-FDH)=0.000e+00,0.0
+electricity,inv_super_eff_unit_threshold,super_eff(CCR)>=1 on efficient DMUs,True,violators=0,0.0
+electricity,inv_super_ap_unit_threshold,super_eff_ap>=1 on efficient DMUs,True,violators=0,0.0
+electricity,inv_efficiency_in_unit,"CCR input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+electricity,inv_efficiency_in_unit,CCR output-eff >=1,True,viol=0.000e+00,0.0
+electricity,inv_efficiency_in_unit,"BCC input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+electricity,inv_efficiency_in_unit,BCC output-eff >=1,True,viol=0.000e+00,0.0
+electricity,inv_efficiency_in_unit,"NIRS input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+electricity,inv_efficiency_in_unit,NIRS output-eff >=1,True,viol=0.000e+00,0.0
+electricity,inv_efficiency_in_unit,"NDRS input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+electricity,inv_efficiency_in_unit,NDRS output-eff >=1,True,viol=0.000e+00,0.0
+electricity,inv_permutation_invariance,CCR permutation invariance,True,max diff after sort=0.000e+00,0.0
+electricity,inv_permutation_invariance,BCC permutation invariance,True,max diff after sort=0.000e+00,0.0
+electricity,inv_permutation_invariance,SBM permutation invariance,True,max diff after sort=0.000e+00,0.0
+electricity,inv_scale_invariance_ccr,CCR scale-invariance (X*=0.5),True,max rel diff=0.000e+00,0.0
+electricity,inv_scale_invariance_ccr,CCR scale-invariance (X*=2.0),True,max rel diff=0.000e+00,0.0
+electricity,inv_scale_invariance_ccr,CCR scale-invariance (X*=100.0),True,max rel diff=8.418e-04,0.0008417999999998926
+electricity,inv_sbm_le_ccr,SBM<=CCR (input),True,max(SBM-CCR)=0.000e+00,0.0
+electricity,inv_russell_le_ccr,Russell<=CCR (crs),True,max diff=0.000e+00,0.0
+electricity,inv_cross_efficiency_diagonal,cross_eff diagonal == CCR,True,no matrix returned (skipped),0.0
+electricity,inv_csw_in_unit,"csw_aggregate eff in (0,1]",True,max(eff-1)=0.000e+00 (tol=1e-06),0.0
+electricity,inv_csw_in_unit,"csw_max_min eff in (0,1]",True,max(eff-1)=0.000e+00 (tol=0.01),0.0
+electricity,inv_csw_in_unit,"csw_compromise eff in (0,1]",True,max(eff-1)=0.000e+00 (tol=0.01),0.0
+electricity,inv_orderm_le_one_or_close,order-m(m=200) >~ FDH (input),True,max(FDH-order_m)=0.000e+00,0.0
+electricity,inv_orderalpha_monotone_in_alpha,order-alpha decreases with alpha (input),True,max(eff(0.95)-eff(0.5))=0.000e+00,0.0
+electricity,inv_banker_pvalue_in_unit,"banker_rts_test p in [0,1] (exponential)",True,p=0.0410,0.0
+electricity,inv_banker_pvalue_in_unit,"banker_rts_test p in [0,1] (half-normal)",True,p=0.0118,0.0
+electricity,inv_additive_zero_slack_iff_efficient,additive slack==0 iff efficient,True,slacks not exposed (skipped),0.0
+electricity,inv_super_sbm_ge_sbm,super-SBM(input)>=1 on SBM-efficient,True,violators=0,0.0
+sherman_gold_1985,inv_ccr_le_bcc,CCR<=BCC (input),True,max(CCR-BCC)=0.000e+00,0.0
+sherman_gold_1985,inv_ccr_le_bcc,BCC<=CCR (output),True,max(BCC-CCR)=0.000e+00,0.0
+sherman_gold_1985,inv_nirs_ndrs_envelope,CCR<=NIRS (input),True,max diff=0.000e+00,0.0
+sherman_gold_1985,inv_nirs_ndrs_envelope,NIRS<=BCC (input),True,max diff=0.000e+00,0.0
+sherman_gold_1985,inv_nirs_ndrs_envelope,CCR<=NDRS (input),True,max diff=0.000e+00,0.0
+sherman_gold_1985,inv_nirs_ndrs_envelope,NDRS<=BCC (input),True,max diff=0.000e+00,0.0
+sherman_gold_1985,inv_fdh_ge_dea,BCC<=FDH (input),True,max(BCC-FDH)=0.000e+00,0.0
+sherman_gold_1985,inv_super_eff_unit_threshold,super_eff(CCR)>=1 on efficient DMUs,True,violators=0,0.0
+sherman_gold_1985,inv_super_ap_unit_threshold,super_eff_ap>=1 on efficient DMUs,True,violators=0,0.0
+sherman_gold_1985,inv_efficiency_in_unit,"CCR input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+sherman_gold_1985,inv_efficiency_in_unit,CCR output-eff >=1,True,viol=0.000e+00,0.0
+sherman_gold_1985,inv_efficiency_in_unit,"BCC input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+sherman_gold_1985,inv_efficiency_in_unit,BCC output-eff >=1,True,viol=0.000e+00,0.0
+sherman_gold_1985,inv_efficiency_in_unit,"NIRS input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+sherman_gold_1985,inv_efficiency_in_unit,NIRS output-eff >=1,True,viol=0.000e+00,0.0
+sherman_gold_1985,inv_efficiency_in_unit,"NDRS input-eff in (0,1]",True,"<=0 viol=0.000e+00, >1 viol=0.000e+00",0.0
+sherman_gold_1985,inv_efficiency_in_unit,NDRS output-eff >=1,True,viol=0.000e+00,0.0
+sherman_gold_1985,inv_permutation_invariance,CCR permutation invariance,True,max diff after sort=0.000e+00,0.0
+sherman_gold_1985,inv_permutation_invariance,BCC permutation invariance,True,max diff after sort=0.000e+00,0.0
+sherman_gold_1985,inv_permutation_invariance,SBM permutation invariance,True,max diff after sort=0.000e+00,0.0
+sherman_gold_1985,inv_scale_invariance_ccr,CCR scale-invariance (X*=0.5),True,max rel diff=0.000e+00,0.0
+sherman_gold_1985,inv_scale_invariance_ccr,CCR scale-invariance (X*=2.0),True,max rel diff=2.287e-04,0.00022874924908505454
+sherman_gold_1985,inv_scale_invariance_ccr,CCR scale-invariance (X*=100.0),True,"LP returned NaN -- known scaling instability, not theory violation",0.0
+sherman_gold_1985,inv_sbm_le_ccr,SBM<=CCR (input),True,max(SBM-CCR)=0.000e+00,0.0
+sherman_gold_1985,inv_russell_le_ccr,Russell<=CCR (crs),True,max diff=0.000e+00,0.0
+sherman_gold_1985,inv_cross_efficiency_diagonal,cross_eff diagonal == CCR,True,no matrix returned (skipped),0.0
+sherman_gold_1985,inv_csw_in_unit,"csw_aggregate eff in (0,1]",True,max(eff-1)=0.000e+00 (tol=1e-06),0.0
+sherman_gold_1985,inv_csw_in_unit,"csw_max_min eff in (0,1]",True,max(eff-1)=0.000e+00 (tol=0.01),0.0
+sherman_gold_1985,inv_csw_in_unit,"csw_compromise eff in (0,1]",True,max(eff-1)=0.000e+00 (tol=0.01),0.0
+sherman_gold_1985,inv_orderm_le_one_or_close,order-m(m=200) >~ FDH (input),True,max(FDH-order_m)=0.000e+00,0.0
+sherman_gold_1985,inv_orderalpha_monotone_in_alpha,order-alpha decreases with alpha (input),True,max(eff(0.95)-eff(0.5))=0.000e+00,0.0
+sherman_gold_1985,inv_banker_pvalue_in_unit,"banker_rts_test p in [0,1] (exponential)",True,p=0.0000,0.0
+sherman_gold_1985,inv_banker_pvalue_in_unit,"banker_rts_test p in [0,1] (half-normal)",True,p=0.0000,0.0
+sherman_gold_1985,inv_additive_zero_slack_iff_efficient,additive slack==0 iff efficient,True,slacks not exposed (skipped),0.0
+sherman_gold_1985,inv_super_sbm_ge_sbm,super-SBM(input)>=1 on SBM-efficient,True,violators=0,0.0

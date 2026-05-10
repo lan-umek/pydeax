@@ -1,0 +1,74 @@
+{
+  "config_hash": "44875fd548bc6a092066837d755dd63e6b3b20431fb271fc1f767060ead9a969",
+  "data_hash": "6a770ceefda7cd9cbf47d7d24b0910c0477ac3391fe757d30e43d021a88807ce",
+  "dataset": "banks",
+  "model_spec": {
+    "name": "csw_aggregate"
+  },
+  "raw": {
+    "agg_efficiency": 0.9229691520000001,
+    "dmu_names": [
+      "Bank01",
+      "Bank02",
+      "Bank03",
+      "Bank04",
+      "Bank05",
+      "Bank06",
+      "Bank07",
+      "Bank08",
+      "Bank09",
+      "Bank10",
+      "Bank11",
+      "Bank12"
+    ],
+    "efficiency": [
+      0.9086536817153005,
+      0.8946746704474547,
+      0.9692305938296538,
+      0.948160528940827,
+      0.8615385360865658,
+      0.9502256686782107,
+      0.9182182634002417,
+      0.9398601754742192,
+      0.784615872274551,
+      0.9153842048641674,
+      0.9061907621900285,
+      1.0
+    ],
+    "feasible": true,
+    "model": "CSW (aggregate / Liu-Peng)",
+    "rank": [
+      8,
+      10,
+      2,
+      4,
+      11,
+      3,
+      6,
+      5,
+      12,
+      7,
+      9,
+      1
+    ],
+    "status": "Optimal",
+    "weights_input": [
+      7.485963817841547e-10,
+      0.0009328246231343284
+    ],
+    "weights_output": [
+      0.0007534442057142858
+    ]
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 0.9163960798251017,
+    "min_efficiency": 0.784615872274551,
+    "model": "csw_aggregate",
+    "n_dmus": 12,
+    "n_efficient": 1,
+    "n_inputs": 2,
+    "n_outputs": 1
+  },
+  "version": "0.1.0"
+}

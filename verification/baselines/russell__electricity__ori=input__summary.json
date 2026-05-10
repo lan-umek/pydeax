@@ -1,0 +1,20 @@
+{
+  "config_hash": "cde833ce1175f5905869f0758b75013f207458c51983c0b0aee95d8f344d1825",
+  "data_hash": "efca6a31bd89a8d83629747921de917242bea945a611329522560fec7e0ed117",
+  "dataset": "electricity",
+  "model_spec": {
+    "name": "russell",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 0.9866206119999998,
+    "min_efficiency": 0.9617637566666666,
+    "model": "russell",
+    "n_dmus": 15,
+    "n_efficient": 5,
+    "n_inputs": 3,
+    "n_outputs": 2
+  },
+  "version": "0.1.0"
+}

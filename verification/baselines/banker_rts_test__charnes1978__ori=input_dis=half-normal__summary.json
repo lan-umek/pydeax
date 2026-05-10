@@ -1,0 +1,30 @@
+{
+  "config_hash": "2a77cc483bb8d78a5d7de8e04ad24690f86f07a857b6b4d249823ee4e08d0da9",
+  "data_hash": "6a4d1760733c1e018c9000f5bb8220d382af17841b0f81ef7148dce3df2e1244",
+  "dataset": "charnes1978",
+  "model_spec": {
+    "distribution": "half-normal",
+    "name": "banker_rts_test",
+    "orientation": "input"
+  },
+  "raw": {
+    "H0": "CRS",
+    "H1": "VRS",
+    "df_den": 6,
+    "df_num": 6,
+    "mean_eff_crs": 0.9147869683333333,
+    "mean_eff_vrs": 0.9147869683333333,
+    "n": 6,
+    "p_value": 0.5,
+    "reject_at_5pct": false,
+    "statistic": 1.0,
+    "test": "Banker (1996) RTS F-test (half-normal)"
+  },
+  "summary": {
+    "model": "banker_rts_test",
+    "n_dmus": 6,
+    "n_inputs": 2,
+    "n_outputs": 1
+  },
+  "version": "0.1.0"
+}

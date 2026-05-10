@@ -1,0 +1,22 @@
+{
+  "config_hash": "eb734fdc564fa875971197935592059160a2fa66e5a70741286e342ef0513ceb",
+  "data_hash": "85b9dc8151badb8a947ead77c248fe8d0ac6a72210186bae62d12ee8e344c90a",
+  "dataset": "farms",
+  "model_spec": {
+    "B": 200,
+    "name": "simar_wilson_bootstrap",
+    "orientation": "input",
+    "random_state": 0
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 0.9842027718749999,
+    "min_efficiency": 0.95043093,
+    "model": "simar_wilson_bootstrap",
+    "n_dmus": 16,
+    "n_efficient": 6,
+    "n_inputs": 4,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

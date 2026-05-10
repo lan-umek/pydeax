@@ -1,0 +1,21 @@
+name: panel_hospitals_malmquist
+description: |
+  Malmquist productivity index across 4 periods on the panel_hospitals
+  dataset. Demonstrates the panel-mode YAML schema with a roles.time
+  field.
+
+data:
+  source: builtin
+  name: panel_hospitals
+
+roles:
+  dmu: DMU
+  time: Time
+  inputs:  [x_doctors, x_beds]
+  outputs: [y_outpatients, y_inpatients]
+
+model:
+  name: malmquist
+
+output:
+  path: results/panel_hospitals_malmquist.csv

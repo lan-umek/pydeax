@@ -1,0 +1,20 @@
+{
+  "config_hash": "46af6fc27032eef5b1488a9a77fb4a7e5509eded8825ed056cc882e74fcfbaf8",
+  "data_hash": "38b5f8d7c60cf1f9db1d8aaa83c48a0574412f7e242be1088726b71343c22d37",
+  "dataset": "countries_eu",
+  "model_spec": {
+    "name": "ccr",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 0.8438445962962962,
+    "min_efficiency": 0.57966407,
+    "model": "ccr",
+    "n_dmus": 27,
+    "n_efficient": 6,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

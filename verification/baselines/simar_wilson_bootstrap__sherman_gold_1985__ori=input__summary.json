@@ -1,0 +1,22 @@
+{
+  "config_hash": "38b3f3449f9d0cec3039661c44729933e86f4f214d6eb448cb98e88072070541",
+  "data_hash": "9ef1e7298f5f8a31882f45461529317b6bd7b4d1285c166fd606f8af1a11762d",
+  "dataset": "sherman_gold_1985",
+  "model_spec": {
+    "B": 20,
+    "name": "simar_wilson_bootstrap",
+    "orientation": "input",
+    "random_state": 0
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 0.9815183671428571,
+    "min_efficiency": 0.92932212,
+    "model": "simar_wilson_bootstrap",
+    "n_dmus": 14,
+    "n_efficient": 6,
+    "n_inputs": 4,
+    "n_outputs": 4
+  },
+  "version": "0.1.0"
+}

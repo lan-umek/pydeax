@@ -1,0 +1,20 @@
+{
+  "config_hash": "d7a58518055221c6b2fbcbb56542f0f6649f829fe6248a1e63241aaa2f5dfb4b",
+  "data_hash": "bb05a47c73dd8e5e9f7bf0178aac3c19658621ead138b597b65e072b034397ec",
+  "dataset": "insurance",
+  "model_spec": {
+    "name": "sbm",
+    "orientation": "non-oriented"
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 0.8932058895738273,
+    "min_efficiency": 0.8051047551648352,
+    "model": "sbm",
+    "n_dmus": 16,
+    "n_efficient": 1,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

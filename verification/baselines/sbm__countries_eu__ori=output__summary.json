@@ -1,0 +1,20 @@
+{
+  "config_hash": "01b828f08e4f1b4f70c9a08f5b10c1a449a6db37e6ec21be8f2b18d986dae302",
+  "data_hash": "38b5f8d7c60cf1f9db1d8aaa83c48a0574412f7e242be1088726b71343c22d37",
+  "dataset": "countries_eu",
+  "model_spec": {
+    "name": "sbm",
+    "orientation": "output"
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 0.5642358581481481,
+    "min_efficiency": 0.24615047,
+    "model": "sbm",
+    "n_dmus": 27,
+    "n_efficient": 6,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

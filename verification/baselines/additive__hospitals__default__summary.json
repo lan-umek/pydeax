@@ -1,0 +1,19 @@
+{
+  "config_hash": "51861fff8f062cfefd4a40a5eda477760dea31f98b161d59b1b0ed9b9725a0b5",
+  "data_hash": "161664225a5d38a5be439fa2fff536237204314ff03ad103e991423637010c4f",
+  "dataset": "hospitals",
+  "model_spec": {
+    "name": "additive"
+  },
+  "summary": {
+    "max_efficiency": 84.146597,
+    "mean_efficiency": 34.03665583026487,
+    "min_efficiency": 0.0,
+    "model": "additive",
+    "n_dmus": 16,
+    "n_efficient": 10,
+    "n_inputs": 2,
+    "n_outputs": 2
+  },
+  "version": "0.1.0"
+}

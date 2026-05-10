@@ -1,0 +1,22 @@
+{
+  "config_hash": "fb81de109383043cd48fda8a0e342b140178ce94ac112887e8f15e1885aec56c",
+  "data_hash": "1f4ed90d526f54af6cfe4f2ab7fac0a363f5cafa8a673abe17cdd10a8865794c",
+  "dataset": "airlines",
+  "model_spec": {
+    "B": 200,
+    "name": "simar_wilson_bootstrap",
+    "orientation": "input",
+    "random_state": 0
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 0.9863098893333333,
+    "min_efficiency": 0.97340645,
+    "model": "simar_wilson_bootstrap",
+    "n_dmus": 15,
+    "n_efficient": 3,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

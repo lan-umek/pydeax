@@ -1,0 +1,20 @@
+{
+  "config_hash": "f0916532058d2fa86cc198d3d4dd6a82781a6c4e1d7b54aef5c72d7d1bdfdaa9",
+  "data_hash": "cdc82d48261b50b0aa7dc759acd3629fd35e9f061ac54ce1b44431489273f24c",
+  "dataset": "charnes1981",
+  "model_spec": {
+    "name": "russell",
+    "orientation": "output"
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 0.9630408010000001,
+    "min_efficiency": 0.8540549680000001,
+    "model": "russell",
+    "n_dmus": 12,
+    "n_efficient": 7,
+    "n_inputs": 5,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

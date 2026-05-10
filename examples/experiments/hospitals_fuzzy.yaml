@@ -1,0 +1,23 @@
+name: hospitals_fuzzy_5pct
+description: |
+  Fuzzy alpha-cut DEA on hospitals. Treats every input/output as a
+  triangular fuzzy number with +- 5% spread; alpha=0.5 takes the
+  intermediate cut.
+
+data:
+  source: builtin
+  name: hospitals
+
+roles:
+  dmu: DMU
+  inputs:  [x_doctors, x_beds]
+  outputs: [y_outpatients, y_inpatients]
+
+model:
+  name: fuzzy_alpha_cut
+  orientation: input
+  alpha: 0.5
+  uncertainty_pct: 5      # generates triangular [x*(1-pct), x, x*(1+pct)]
+
+output:
+  path: results/hospitals_fuzzy.csv

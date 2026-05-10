@@ -1,0 +1,19 @@
+{
+  "config_hash": "18796273206b34cb5a71901a478ada92f42c55487d452862b682df2ef150972e",
+  "data_hash": "835d675921d164af6c26fea4f76766ac6668dc99fada17026f62435e0aa4b873",
+  "dataset": "universities",
+  "model_spec": {
+    "name": "additive"
+  },
+  "summary": {
+    "max_efficiency": 155.23728771,
+    "mean_efficiency": 32.094905476266995,
+    "min_efficiency": 0.0,
+    "model": "additive",
+    "n_dmus": 16,
+    "n_efficient": 6,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

@@ -1,0 +1,20 @@
+{
+  "config_hash": "64a6cc93157f16992e9e1f4d056e388334e2cc32b03f03a9df9e0d9dfdc2e9ff",
+  "data_hash": "835d675921d164af6c26fea4f76766ac6668dc99fada17026f62435e0aa4b873",
+  "dataset": "universities",
+  "model_spec": {
+    "name": "fdh",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 1.0,
+    "min_efficiency": 1.0,
+    "model": "fdh",
+    "n_dmus": 16,
+    "n_efficient": 16,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

@@ -1,0 +1,22 @@
+{
+  "config_hash": "a66120e581cf54ce2773df4017845562cec592cbe52c9329c944758aaabe144a",
+  "data_hash": "cdc82d48261b50b0aa7dc759acd3629fd35e9f061ac54ce1b44431489273f24c",
+  "dataset": "charnes1981",
+  "model_spec": {
+    "B": 200,
+    "name": "simar_wilson_bootstrap",
+    "orientation": "input",
+    "random_state": 0
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 0.9870691800000001,
+    "min_efficiency": 0.94053576,
+    "model": "simar_wilson_bootstrap",
+    "n_dmus": 12,
+    "n_efficient": 7,
+    "n_inputs": 5,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

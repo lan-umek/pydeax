@@ -1,0 +1,31 @@
+{
+  "config_hash": "ac93bcb8a687adcfa9b6f07ac9ce03ea6f5b9ad845974d4e94c511309da2136f",
+  "data_hash": "efca6a31bd89a8d83629747921de917242bea945a611329522560fec7e0ed117",
+  "dataset": "electricity",
+  "model_spec": {
+    "V_input": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0
+      ]
+    ],
+    "V_output": null,
+    "name": "cone_ratio_ccr",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 1.000000028,
+    "mean_efficiency": 0.9931129089106668,
+    "min_efficiency": 0.9756379785,
+    "model": "cone_ratio_ccr",
+    "n_dmus": 15,
+    "n_efficient": 5,
+    "n_inputs": 3,
+    "n_outputs": 2
+  },
+  "version": "0.1.0"
+}

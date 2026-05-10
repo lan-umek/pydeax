@@ -1,0 +1,22 @@
+{
+  "config_hash": "9bab52cf74b3227e4ab05a140e73edf30476f7b255306ad77e95c1025842443e",
+  "data_hash": "38b5f8d7c60cf1f9db1d8aaa83c48a0574412f7e242be1088726b71343c22d37",
+  "dataset": "countries_eu",
+  "model_spec": {
+    "alpha": 0.5,
+    "name": "fuzzy_alpha_cut",
+    "orientation": "input",
+    "uncertainty_pct": 5
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 0.8383040051851851,
+    "min_efficiency": 0.58256602,
+    "model": "fuzzy_alpha_cut",
+    "n_dmus": 27,
+    "n_efficient": 3,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

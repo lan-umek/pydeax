@@ -1,0 +1,19 @@
+{
+  "config_hash": "30c05bca9c806882b58a1b60b7cae1ae4852903efa15d21552c142575b64f7ce",
+  "data_hash": "6a770ceefda7cd9cbf47d7d24b0910c0477ac3391fe757d30e43d021a88807ce",
+  "dataset": "banks",
+  "model_spec": {
+    "name": "additive"
+  },
+  "summary": {
+    "max_efficiency": 132.75862379999998,
+    "mean_efficiency": 66.13218407250798,
+    "min_efficiency": 0.0,
+    "model": "additive",
+    "n_dmus": 12,
+    "n_efficient": 9,
+    "n_inputs": 2,
+    "n_outputs": 1
+  },
+  "version": "0.1.0"
+}

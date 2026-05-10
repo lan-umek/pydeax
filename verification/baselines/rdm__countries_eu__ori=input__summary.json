@@ -1,0 +1,20 @@
+{
+  "config_hash": "b966b7ad23d714af456b378a3dac4fd9e01958ccf70722a3c577e63425cbdb7a",
+  "data_hash": "38b5f8d7c60cf1f9db1d8aaa83c48a0574412f7e242be1088726b71343c22d37",
+  "dataset": "countries_eu",
+  "model_spec": {
+    "name": "rdm",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 0.9999999999988879,
+    "mean_efficiency": 0.894109523366969,
+    "min_efficiency": 0.60547818,
+    "model": "rdm",
+    "n_dmus": 27,
+    "n_efficient": 11,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

@@ -1,0 +1,20 @@
+{
+  "config_hash": "7135d0d51c16bb3f195bd83c3811fd7239ba46011d215b847b5f20c5027bd4d1",
+  "data_hash": "c86de1666f89ab0b1419459434b707a9d85bdb7bf73b19f97fa938602a1b5b51",
+  "dataset": "banker1984",
+  "model_spec": {
+    "name": "super_sbm",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 1.25,
+    "mean_efficiency": 1.025,
+    "min_efficiency": 1.0,
+    "model": "super_sbm",
+    "n_dmus": 10,
+    "n_efficient": 10,
+    "n_inputs": 1,
+    "n_outputs": 1
+  },
+  "version": "0.1.0"
+}

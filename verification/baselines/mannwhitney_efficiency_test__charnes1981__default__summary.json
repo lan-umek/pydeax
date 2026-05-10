@@ -1,0 +1,33 @@
+{
+  "config_hash": "b63f5fff467950d3089c10fbd1683353abadb6106eecd240fb952705436fd6d4",
+  "data_hash": "cdc82d48261b50b0aa7dc759acd3629fd35e9f061ac54ce1b44431489273f24c",
+  "dataset": "charnes1981",
+  "model_spec": {
+    "name": "mannwhitney_efficiency_test"
+  },
+  "raw": {
+    "groups": [
+      "NFT",
+      "PFT"
+    ],
+    "mean_eff": {
+      "NFT": 0.9927624700000001,
+      "PFT": 0.9994996516666667
+    },
+    "n": {
+      "NFT": 6,
+      "PFT": 6
+    },
+    "p_value": 0.25295112287384824,
+    "reject_at_5pct": false,
+    "statistic": 11.5,
+    "test": "Mann-Whitney U (efficiency)"
+  },
+  "summary": {
+    "model": "mannwhitney_efficiency_test",
+    "n_dmus": 12,
+    "n_inputs": 5,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

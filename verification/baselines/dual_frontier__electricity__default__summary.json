@@ -1,0 +1,19 @@
+{
+  "config_hash": "f933daa31a625184f9acc08a7de2f529344d7211a579fb44707ab91ed73bb1fe",
+  "data_hash": "efca6a31bd89a8d83629747921de917242bea945a611329522560fec7e0ed117",
+  "dataset": "electricity",
+  "model_spec": {
+    "name": "dual_frontier"
+  },
+  "summary": {
+    "max_efficiency": 1.0255889,
+    "mean_efficiency": 1.0104352933333334,
+    "min_efficiency": 1.0,
+    "model": "dual_frontier",
+    "n_dmus": 15,
+    "n_efficient": 15,
+    "n_inputs": 3,
+    "n_outputs": 2
+  },
+  "version": "0.1.0"
+}

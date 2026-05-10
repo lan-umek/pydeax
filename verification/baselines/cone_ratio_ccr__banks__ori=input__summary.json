@@ -1,0 +1,31 @@
+{
+  "config_hash": "de0b5eb0da9a46d31a942bcb021eb2f3a434cffd85c0bc7a513ebe30c989d7d9",
+  "data_hash": "6a770ceefda7cd9cbf47d7d24b0910c0477ac3391fe757d30e43d021a88807ce",
+  "dataset": "banks",
+  "model_spec": {
+    "V_input": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0
+      ]
+    ],
+    "V_output": null,
+    "name": "cone_ratio_ccr",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 1.0000000009999999,
+    "mean_efficiency": 0.9213304818000001,
+    "min_efficiency": 0.8273125480000001,
+    "model": "cone_ratio_ccr",
+    "n_dmus": 12,
+    "n_efficient": 1,
+    "n_inputs": 2,
+    "n_outputs": 1
+  },
+  "version": "0.1.0"
+}

@@ -1,0 +1,30 @@
+{
+  "config_hash": "42584a1bafcfc64f1ecd916254739d859342f652b13eeb76f2019df93532d992",
+  "data_hash": "85b9dc8151badb8a947ead77c248fe8d0ac6a72210186bae62d12ee8e344c90a",
+  "dataset": "farms",
+  "model_spec": {
+    "distribution": "exponential",
+    "name": "banker_rts_test",
+    "orientation": "input"
+  },
+  "raw": {
+    "H0": "CRS",
+    "H1": "VRS",
+    "df_den": 32,
+    "df_num": 32,
+    "mean_eff_crs": 0.9842027718749999,
+    "mean_eff_vrs": 0.987825440625,
+    "n": 16,
+    "p_value": 0.2326914945838315,
+    "reject_at_5pct": false,
+    "statistic": 1.2975605636636347,
+    "test": "Banker (1996) RTS F-test (exponential)"
+  },
+  "summary": {
+    "model": "banker_rts_test",
+    "n_dmus": 16,
+    "n_inputs": 4,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

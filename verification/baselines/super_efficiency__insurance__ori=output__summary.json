@@ -1,0 +1,20 @@
+{
+  "config_hash": "6323ac54a47ab7a1582d4f12b6e7ea231325d696d1c07a60e21a1b171a279cbd",
+  "data_hash": "bb05a47c73dd8e5e9f7bf0178aac3c19658621ead138b597b65e072b034397ec",
+  "dataset": "insurance",
+  "model_spec": {
+    "name": "super_efficiency",
+    "orientation": "output"
+  },
+  "summary": {
+    "max_efficiency": 1.1322581,
+    "mean_efficiency": 1.06314527875,
+    "min_efficiency": 0.96012286,
+    "model": "super_efficiency",
+    "n_dmus": 16,
+    "n_efficient": 15,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

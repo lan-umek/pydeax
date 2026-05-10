@@ -1,0 +1,21 @@
+name: banks_two_stage_kao_hwang
+description: |
+  Two-stage relational DEA on the 12-bank dataset. Stage 1 turns
+  deposits + labour into loans (intermediate); stage 2 turns loans
+  into revenue.
+
+data:
+  source: builtin
+  name: banks
+
+roles:
+  dmu: DMU
+  inputs:        [x_deposits, x_labour]
+  outputs:       [y_revenue]
+  intermediates: [z_loans]
+
+model:
+  name: two_stage_relational
+
+output:
+  path: results/banks_two_stage.csv

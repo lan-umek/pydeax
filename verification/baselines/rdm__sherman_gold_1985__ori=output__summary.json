@@ -1,0 +1,20 @@
+{
+  "config_hash": "2d74d45316e3c5464f6c9c935c59cd184cb909100e5f193ce51777efaac51f15",
+  "data_hash": "9ef1e7298f5f8a31882f45461529317b6bd7b4d1285c166fd606f8af1a11762d",
+  "dataset": "sherman_gold_1985",
+  "model_spec": {
+    "name": "rdm",
+    "orientation": "output"
+  },
+  "summary": {
+    "max_efficiency": 0.9999999999992005,
+    "mean_efficiency": 0.999233630567193,
+    "min_efficiency": 0.989270828,
+    "model": "rdm",
+    "n_dmus": 14,
+    "n_efficient": 13,
+    "n_inputs": 4,
+    "n_outputs": 4
+  },
+  "version": "0.1.0"
+}

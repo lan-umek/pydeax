@@ -1,0 +1,19 @@
+{
+  "config_hash": "637b967cb3b31894ef05960b283d9d8118732c9be033a3ebf95f7847214cf0a5",
+  "data_hash": "efca6a31bd89a8d83629747921de917242bea945a611329522560fec7e0ed117",
+  "dataset": "electricity",
+  "model_spec": {
+    "name": "additive"
+  },
+  "summary": {
+    "max_efficiency": 63.4868413,
+    "mean_efficiency": 22.65393541472141,
+    "min_efficiency": 0.0,
+    "model": "additive",
+    "n_dmus": 15,
+    "n_efficient": 8,
+    "n_inputs": 3,
+    "n_outputs": 2
+  },
+  "version": "0.1.0"
+}

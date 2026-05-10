@@ -1,0 +1,30 @@
+{
+  "config_hash": "6e08752ae04ac3eef609772ab8bb633f67b81b929f1e76c7024b90e290bc5681",
+  "data_hash": "efca6a31bd89a8d83629747921de917242bea945a611329522560fec7e0ed117",
+  "dataset": "electricity",
+  "model_spec": {
+    "distribution": "half-normal",
+    "name": "banker_rts_test",
+    "orientation": "input"
+  },
+  "raw": {
+    "H0": "CRS",
+    "H1": "VRS",
+    "df_den": 15,
+    "df_num": 15,
+    "mean_eff_crs": 0.993120746,
+    "mean_eff_vrs": 0.9963928946666668,
+    "n": 15,
+    "p_value": 0.01176143726775303,
+    "reject_at_5pct": true,
+    "statistic": 3.4003189166052734,
+    "test": "Banker (1996) RTS F-test (half-normal)"
+  },
+  "summary": {
+    "model": "banker_rts_test",
+    "n_dmus": 15,
+    "n_inputs": 3,
+    "n_outputs": 2
+  },
+  "version": "0.1.0"
+}

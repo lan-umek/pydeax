@@ -1,0 +1,23 @@
+{
+  "config_hash": "4790cbc3d5f7cf8de21f5fbbd5189ca574d15672522e9a9b91ef9a8c900d1669",
+  "data_hash": "bb05a47c73dd8e5e9f7bf0178aac3c19658621ead138b597b65e072b034397ec",
+  "dataset": "insurance",
+  "model_spec": {
+    "B": 200,
+    "m": 25,
+    "name": "order_m",
+    "orientation": "output",
+    "random_state": 0
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 0.9905683354431309,
+    "min_efficiency": 0.9652710843373495,
+    "model": "order_m",
+    "n_dmus": 16,
+    "n_efficient": 5,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

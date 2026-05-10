@@ -1,0 +1,20 @@
+{
+  "config_hash": "74980d006dd28f339763c72bda113bb4383f36a118192dfff59c872dfd7f6e4f",
+  "data_hash": "38b5f8d7c60cf1f9db1d8aaa83c48a0574412f7e242be1088726b71343c22d37",
+  "dataset": "countries_eu",
+  "model_spec": {
+    "name": "bcc",
+    "orientation": "output"
+  },
+  "summary": {
+    "max_efficiency": 1.6942688,
+    "mean_efficiency": 1.1639758592592593,
+    "min_efficiency": 1.0,
+    "model": "bcc",
+    "n_dmus": 27,
+    "n_efficient": 27,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

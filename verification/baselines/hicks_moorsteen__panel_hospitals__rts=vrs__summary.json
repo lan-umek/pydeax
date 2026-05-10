@@ -1,0 +1,20 @@
+{
+  "config_hash": "295aec7c8e6e02bc4a3e4071a42e658a290bc94f6e0c53d53e30a110c6af8bf9",
+  "data_hash": "7b9ad052dc7ebf25744c199d280cdf9b24044c1aef11530e6b777a7a01392409",
+  "dataset": "panel_hospitals",
+  "model_spec": {
+    "name": "hicks_moorsteen",
+    "rts": "vrs"
+  },
+  "summary": {
+    "max_efficiency": 1.0726097594690505,
+    "mean_efficiency": 1.0597764521668853,
+    "min_efficiency": 1.0473740023031668,
+    "model": "hicks_moorsteen",
+    "n_dmus": 48,
+    "n_efficient": 12,
+    "n_inputs": 2,
+    "n_outputs": 2
+  },
+  "version": "0.1.0"
+}

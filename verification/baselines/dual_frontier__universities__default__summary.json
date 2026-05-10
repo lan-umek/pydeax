@@ -1,0 +1,19 @@
+{
+  "config_hash": "75e290615d48d25aecedd73281f39d7ec3af248ac6f545d1f4e16c5ad7f979f4",
+  "data_hash": "835d675921d164af6c26fea4f76766ac6668dc99fada17026f62435e0aa4b873",
+  "dataset": "universities",
+  "model_spec": {
+    "name": "dual_frontier"
+  },
+  "summary": {
+    "max_efficiency": 1.0555026,
+    "mean_efficiency": 1.02321481875,
+    "min_efficiency": 1.0,
+    "model": "dual_frontier",
+    "n_dmus": 16,
+    "n_efficient": 16,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

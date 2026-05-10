@@ -1,0 +1,20 @@
+{
+  "config_hash": "fed6539e32f26858d9d4288449631806737a94b164e3997601645b1a6cdced3c",
+  "data_hash": "cdc82d48261b50b0aa7dc759acd3629fd35e9f061ac54ce1b44431489273f24c",
+  "dataset": "charnes1981",
+  "model_spec": {
+    "name": "sbm",
+    "orientation": "non-oriented"
+  },
+  "summary": {
+    "max_efficiency": 1.0000000000000615,
+    "mean_efficiency": 0.9426649383500597,
+    "min_efficiency": 0.8028339931285265,
+    "model": "sbm",
+    "n_dmus": 12,
+    "n_efficient": 7,
+    "n_inputs": 5,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

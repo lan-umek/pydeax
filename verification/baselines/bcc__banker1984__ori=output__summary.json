@@ -1,0 +1,20 @@
+{
+  "config_hash": "7923ccf02e47f457591e80bb5c6c163c58376374ed345a7ee46d1beb1a698c90",
+  "data_hash": "c86de1666f89ab0b1419459434b707a9d85bdb7bf73b19f97fa938602a1b5b51",
+  "dataset": "banker1984",
+  "model_spec": {
+    "name": "bcc",
+    "orientation": "output"
+  },
+  "summary": {
+    "max_efficiency": 2.0,
+    "mean_efficiency": 1.29444445,
+    "min_efficiency": 1.0,
+    "model": "bcc",
+    "n_dmus": 10,
+    "n_efficient": 10,
+    "n_inputs": 1,
+    "n_outputs": 1
+  },
+  "version": "0.1.0"
+}

@@ -1,0 +1,19 @@
+{
+  "config_hash": "7d23fc048a209d9206cde9330c4b9eb778997846ae7ecc166f903592d6c6db16",
+  "data_hash": "6a770ceefda7cd9cbf47d7d24b0910c0477ac3391fe757d30e43d021a88807ce",
+  "dataset": "banks",
+  "model_spec": {
+    "name": "dual_frontier"
+  },
+  "summary": {
+    "max_efficiency": 1.2087287,
+    "mean_efficiency": 1.0943669249999999,
+    "min_efficiency": 1.0,
+    "model": "dual_frontier",
+    "n_dmus": 12,
+    "n_efficient": 12,
+    "n_inputs": 2,
+    "n_outputs": 1
+  },
+  "version": "0.1.0"
+}

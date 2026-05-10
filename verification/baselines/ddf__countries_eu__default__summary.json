@@ -1,0 +1,19 @@
+{
+  "config_hash": "a9127a70c3e8dc68f7b44f9dde2f72362dc6e5a666b6f5f42f936c11a7ce1aac",
+  "data_hash": "38b5f8d7c60cf1f9db1d8aaa83c48a0574412f7e242be1088726b71343c22d37",
+  "dataset": "countries_eu",
+  "model_spec": {
+    "name": "ddf"
+  },
+  "summary": {
+    "max_efficiency": 0.26609197,
+    "mean_efficiency": 0.09118246114814815,
+    "min_efficiency": 0.0,
+    "model": "ddf",
+    "n_dmus": 27,
+    "n_efficient": 0,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

@@ -1,0 +1,23 @@
+name: hospitals_gp_target_350_outpatients
+description: |
+  Target-driven planning: every hospital should treat at least 350
+  outpatients and 150 inpatients without exceeding its current input.
+  Find the closest feasible production point.
+
+data:
+  source: builtin
+  name: hospitals
+roles:
+  dmu: DMU
+  inputs:  [x_doctors, x_beds]
+  outputs: [y_outpatients, y_inpatients]
+model:
+  name: goal_programming_dea
+  target_outputs: [350, 150]
+  input_penalty:  over        # don't use more input than current
+  output_penalty: under       # don't produce less than target
+  rts: vrs
+
+output:
+  format: json
+  path: results/hospitals_gp.json

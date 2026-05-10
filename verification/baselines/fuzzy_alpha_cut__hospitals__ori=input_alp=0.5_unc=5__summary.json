@@ -1,0 +1,22 @@
+{
+  "config_hash": "7456c801a50fcad4e8fb038151d0d0811362382bab73690f8a1f6d379a24206b",
+  "data_hash": "161664225a5d38a5be439fa2fff536237204314ff03ad103e991423637010c4f",
+  "dataset": "hospitals",
+  "model_spec": {
+    "alpha": 0.5,
+    "name": "fuzzy_alpha_cut",
+    "orientation": "input",
+    "uncertainty_pct": 5
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 0.90382303375,
+    "min_efficiency": 0.76668604,
+    "model": "fuzzy_alpha_cut",
+    "n_dmus": 16,
+    "n_efficient": 2,
+    "n_inputs": 2,
+    "n_outputs": 2
+  },
+  "version": "0.1.0"
+}

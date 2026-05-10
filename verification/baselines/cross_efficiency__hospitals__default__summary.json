@@ -1,0 +1,19 @@
+{
+  "config_hash": "2872c1b120dd70400d502171f3372ed75a612d666c830a8eccd3095f982c08d5",
+  "data_hash": "161664225a5d38a5be439fa2fff536237204314ff03ad103e991423637010c4f",
+  "dataset": "hospitals",
+  "model_spec": {
+    "name": "cross_efficiency"
+  },
+  "summary": {
+    "max_efficiency": 0.997908313761929,
+    "mean_efficiency": 0.8598290060569236,
+    "min_efficiency": 0.7227222524039045,
+    "model": "cross_efficiency",
+    "n_dmus": 16,
+    "n_efficient": 0,
+    "n_inputs": 2,
+    "n_outputs": 2
+  },
+  "version": "0.1.0"
+}

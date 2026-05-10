@@ -1,0 +1,68 @@
+{
+  "config_hash": "eb1a01ed49ce2cfd73fca115dfbbc477563a09308c6cbfd89922fd3e2cb6a745",
+  "data_hash": "c86de1666f89ab0b1419459434b707a9d85bdb7bf73b19f97fa938602a1b5b51",
+  "dataset": "banker1984",
+  "model_spec": {
+    "name": "csw_max_min"
+  },
+  "raw": {
+    "alpha": 0.3333282470703125,
+    "dmu_names": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J"
+    ],
+    "efficiency": [
+      0.49999237404255287,
+      0.9999847480851057,
+      0.6666564987234038,
+      0.7499885610638293,
+      0.7999877984680845,
+      0.39999389923404227,
+      0.49999237404255287,
+      0.5714198560486318,
+      0.6249904675531911,
+      0.3333282493617019
+    ],
+    "feasible": true,
+    "min_efficiency": 0.3333282493617019,
+    "model": "CSW (Roll-Cook-Golany maxmin)",
+    "rank": [
+      8,
+      1,
+      4,
+      3,
+      2,
+      9,
+      7,
+      6,
+      5,
+      10
+    ],
+    "status": "Optimal",
+    "weights_input": [
+      0.01219519
+    ],
+    "weights_output": [
+      0.012195004
+    ]
+  },
+  "summary": {
+    "max_efficiency": 0.9999847480851057,
+    "mean_efficiency": 0.6146334826623095,
+    "min_efficiency": 0.3333282493617019,
+    "model": "csw_max_min",
+    "n_dmus": 10,
+    "n_efficient": 1,
+    "n_inputs": 1,
+    "n_outputs": 1
+  },
+  "version": "0.1.0"
+}

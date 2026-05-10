@@ -1,0 +1,30 @@
+{
+  "config_hash": "bbfa0ff7c4ca68b25dbb5e79d641a5dc47783ecb1a5eed7c8c56aa049e648510",
+  "data_hash": "161664225a5d38a5be439fa2fff536237204314ff03ad103e991423637010c4f",
+  "dataset": "hospitals",
+  "model_spec": {
+    "distribution": "exponential",
+    "name": "banker_rts_test",
+    "orientation": "input"
+  },
+  "raw": {
+    "H0": "CRS",
+    "H1": "VRS",
+    "df_den": 32,
+    "df_num": 32,
+    "mean_eff_crs": 0.9128292975000001,
+    "mean_eff_vrs": 0.935691303125,
+    "n": 16,
+    "p_value": 0.19710306668381508,
+    "reject_at_5pct": false,
+    "statistic": 1.3555041034250126,
+    "test": "Banker (1996) RTS F-test (exponential)"
+  },
+  "summary": {
+    "model": "banker_rts_test",
+    "n_dmus": 16,
+    "n_inputs": 2,
+    "n_outputs": 2
+  },
+  "version": "0.1.0"
+}

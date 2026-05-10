@@ -1,0 +1,20 @@
+{
+  "config_hash": "f4bf772a733a3ae69d3152a78aed983b3c2675122dc48d1572b44c0523eddc64",
+  "data_hash": "835d675921d164af6c26fea4f76766ac6668dc99fada17026f62435e0aa4b873",
+  "dataset": "universities",
+  "model_spec": {
+    "name": "nirs",
+    "orientation": "output"
+  },
+  "summary": {
+    "max_efficiency": 1.0675335,
+    "mean_efficiency": 1.01378610625,
+    "min_efficiency": 1.0,
+    "model": "nirs",
+    "n_dmus": 16,
+    "n_efficient": 16,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

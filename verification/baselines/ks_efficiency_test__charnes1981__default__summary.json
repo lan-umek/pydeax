@@ -1,0 +1,33 @@
+{
+  "config_hash": "a685f8d6f5db2656fe107b42a8045da5708550bb87eec495c2dfbfae1c66ad70",
+  "data_hash": "cdc82d48261b50b0aa7dc759acd3629fd35e9f061ac54ce1b44431489273f24c",
+  "dataset": "charnes1981",
+  "model_spec": {
+    "name": "ks_efficiency_test"
+  },
+  "raw": {
+    "groups": [
+      "NFT",
+      "PFT"
+    ],
+    "mean_eff": {
+      "NFT": 0.9927624700000001,
+      "PFT": 0.9994996516666667
+    },
+    "n": {
+      "NFT": 6,
+      "PFT": 6
+    },
+    "p_value": 0.9307359307359307,
+    "reject_at_5pct": false,
+    "statistic": 0.3333333333333333,
+    "test": "Kolmogorov-Smirnov 2-sample (efficiency)"
+  },
+  "summary": {
+    "model": "ks_efficiency_test",
+    "n_dmus": 12,
+    "n_inputs": 5,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

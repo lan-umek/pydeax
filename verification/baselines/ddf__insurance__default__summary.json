@@ -1,0 +1,19 @@
+{
+  "config_hash": "47a2e0477f6252882fff35a37ccb73b7eda793ff5494e940872be514d0ac8ad6",
+  "data_hash": "bb05a47c73dd8e5e9f7bf0178aac3c19658621ead138b597b65e072b034397ec",
+  "dataset": "insurance",
+  "model_spec": {
+    "name": "ddf"
+  },
+  "summary": {
+    "max_efficiency": 0.062027231,
+    "mean_efficiency": 0.03140760225,
+    "min_efficiency": 0.0,
+    "model": "ddf",
+    "n_dmus": 16,
+    "n_efficient": 0,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

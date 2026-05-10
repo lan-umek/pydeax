@@ -1,0 +1,19 @@
+{
+  "config_hash": "bab40739eb3d7bb912d0d9eb3afa67c466bbb1475e39e2f42d88bbd3c2d5688a",
+  "data_hash": "6a770ceefda7cd9cbf47d7d24b0910c0477ac3391fe757d30e43d021a88807ce",
+  "dataset": "banks",
+  "model_spec": {
+    "name": "ddf"
+  },
+  "summary": {
+    "max_efficiency": 0.094501718,
+    "mean_efficiency": 0.04147892758333333,
+    "min_efficiency": 0.0,
+    "model": "ddf",
+    "n_dmus": 12,
+    "n_efficient": 0,
+    "n_inputs": 2,
+    "n_outputs": 1
+  },
+  "version": "0.1.0"
+}

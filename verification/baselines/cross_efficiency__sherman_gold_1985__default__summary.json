@@ -1,0 +1,19 @@
+{
+  "config_hash": "08991e841f5b94d91c8a70fd83ef2416f5a52070bf950f4746ab6ceceae09a1a",
+  "data_hash": "9ef1e7298f5f8a31882f45461529317b6bd7b4d1285c166fd606f8af1a11762d",
+  "dataset": "sherman_gold_1985",
+  "model_spec": {
+    "name": "cross_efficiency"
+  },
+  "summary": {
+    "max_efficiency": 0.9994705923596606,
+    "mean_efficiency": 0.9491486283100741,
+    "min_efficiency": 0.8697642744431872,
+    "model": "cross_efficiency",
+    "n_dmus": 14,
+    "n_efficient": 1,
+    "n_inputs": 4,
+    "n_outputs": 4
+  },
+  "version": "0.1.0"
+}

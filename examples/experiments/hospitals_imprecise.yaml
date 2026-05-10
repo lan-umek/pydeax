@@ -1,0 +1,21 @@
+name: hospitals_imprecise_10pct
+description: |
+  Treat every input/output as known only within +- 10%. Report the
+  best-case and worst-case efficiency per DMU.
+
+data:
+  source: builtin
+  name: hospitals
+roles:
+  dmu: DMU
+  inputs:  [x_doctors, x_beds]
+  outputs: [y_outpatients, y_inpatients]
+model:
+  name: imprecise_dea
+  uncertainty_pct: 10
+  rts: crs
+  orientation: input
+
+output:
+  format: json
+  path: results/hospitals_imprecise.json

@@ -1,0 +1,19 @@
+{
+  "config_hash": "5edd6d42c6fd22a7f645c4d63b402a9b6b6423ad6b70cff4a1fb151c636a4e65",
+  "data_hash": "cdc82d48261b50b0aa7dc759acd3629fd35e9f061ac54ce1b44431489273f24c",
+  "dataset": "charnes1981",
+  "model_spec": {
+    "name": "dual_frontier"
+  },
+  "summary": {
+    "max_efficiency": 1.0799008,
+    "mean_efficiency": 1.0150315416666669,
+    "min_efficiency": 1.0,
+    "model": "dual_frontier",
+    "n_dmus": 12,
+    "n_efficient": 12,
+    "n_inputs": 5,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

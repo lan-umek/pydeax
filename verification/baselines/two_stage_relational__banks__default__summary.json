@@ -1,0 +1,19 @@
+{
+  "config_hash": "9083d9489d09b0d62db686568b84eb794bcd7849bb3251c50189e260baad8bc0",
+  "data_hash": "6a770ceefda7cd9cbf47d7d24b0910c0477ac3391fe757d30e43d021a88807ce",
+  "dataset": "banks",
+  "model_spec": {
+    "name": "two_stage_relational"
+  },
+  "summary": {
+    "max_efficiency": 0.982740837,
+    "mean_efficiency": 0.9015029675666666,
+    "min_efficiency": 0.8060669680000001,
+    "model": "two_stage_relational",
+    "n_dmus": 12,
+    "n_efficient": 0,
+    "n_inputs": 2,
+    "n_outputs": 1
+  },
+  "version": "0.1.0"
+}

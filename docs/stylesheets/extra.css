@@ -1,0 +1,34 @@
+/* pydeax docs accent colour matches the desktop GUI's "Light blue" palette */
+:root {
+  --md-primary-fg-color:        #4A90D2;
+  --md-primary-fg-color--light: #5BA8E0;
+  --md-primary-fg-color--dark:  #2C6FA8;
+  --md-accent-fg-color:         #3A82C2;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color:        #5BA8E0;
+  --md-accent-fg-color:         #9CCDD9;
+}
+
+/* Tighter table padding for model lists */
+.md-typeset table:not([class]) td,
+.md-typeset table:not([class]) th {
+  padding: 0.55em 0.85em;
+}
+
+/* Logo size in header */
+.md-header__button.md-logo img {
+  height: 28px;
+}
+
+/* Code block corners match app */
+.md-typeset .highlight pre {
+  border-radius: 8px;
+}
+
+/* Admonition rounding */
+.md-typeset .admonition,
+.md-typeset details {
+  border-radius: 8px;
+}

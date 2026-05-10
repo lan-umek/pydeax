@@ -1,0 +1,19 @@
+{
+  "config_hash": "68e494a3680849e7d3d0b230e1fdd6b85a3df2b7673fb21329301503da5aa0c8",
+  "data_hash": "1f4ed90d526f54af6cfe4f2ab7fac0a363f5cafa8a673abe17cdd10a8865794c",
+  "dataset": "airlines",
+  "model_spec": {
+    "name": "ddf"
+  },
+  "summary": {
+    "max_efficiency": 0.013475963,
+    "mean_efficiency": 0.006914835746666667,
+    "min_efficiency": 0.0,
+    "model": "ddf",
+    "n_dmus": 15,
+    "n_efficient": 0,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

@@ -1,0 +1,20 @@
+{
+  "config_hash": "9d1950e6b5cd226317d277d0c230b42b74b3434db2be083933d4116d9f67053f",
+  "data_hash": "7b9ad052dc7ebf25744c199d280cdf9b24044c1aef11530e6b777a7a01392409",
+  "dataset": "panel_hospitals",
+  "model_spec": {
+    "name": "fare_primont",
+    "rts": "vrs"
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 0.9204510490915605,
+    "min_efficiency": 0.7235827666460224,
+    "model": "fare_primont",
+    "n_dmus": 48,
+    "n_efficient": 1,
+    "n_inputs": 2,
+    "n_outputs": 2
+  },
+  "version": "0.1.0"
+}

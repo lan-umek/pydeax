@@ -1,0 +1,20 @@
+{
+  "config_hash": "8a9c1419c4a50bf162bf4a4dc10d1a1a84fe7ad9ba4dd6242db84618ebe793ca",
+  "data_hash": "c86de1666f89ab0b1419459434b707a9d85bdb7bf73b19f97fa938602a1b5b51",
+  "dataset": "banker1984",
+  "model_spec": {
+    "name": "russell",
+    "orientation": "output"
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 0.6146428570000001,
+    "min_efficiency": 0.33333333,
+    "model": "russell",
+    "n_dmus": 10,
+    "n_efficient": 1,
+    "n_inputs": 1,
+    "n_outputs": 1
+  },
+  "version": "0.1.0"
+}

@@ -1,0 +1,20 @@
+{
+  "config_hash": "dd62a7e93b35ea326040ee51133081b419f0c79564fcc37e504c936b826cb6f4",
+  "data_hash": "1f4ed90d526f54af6cfe4f2ab7fac0a363f5cafa8a673abe17cdd10a8865794c",
+  "dataset": "airlines",
+  "model_spec": {
+    "name": "super_sbm",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 1.0482165165236108,
+    "mean_efficiency": 1.003671626794709,
+    "min_efficiency": 1.0,
+    "model": "super_sbm",
+    "n_dmus": 15,
+    "n_efficient": 15,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

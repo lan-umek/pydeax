@@ -1,0 +1,56 @@
+{
+  "config_hash": "a6ef8efe02d5bfb4fbf6a7fd9bb280fdbbdb2ce8556b763f6c97e07fbb032150",
+  "data_hash": "6a4d1760733c1e018c9000f5bb8220d382af17841b0f81ef7148dce3df2e1244",
+  "dataset": "charnes1978",
+  "model_spec": {
+    "name": "csw_aggregate"
+  },
+  "raw": {
+    "agg_efficiency": 0.7912087800000001,
+    "dmu_names": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "efficiency": [
+      0.7500000037375001,
+      0.6315789487656509,
+      0.9999999952333332,
+      1.0,
+      0.6666666721555556,
+      0.8571428521020407
+    ],
+    "feasible": true,
+    "model": "CSW (aggregate / Liu-Peng)",
+    "rank": [
+      4,
+      6,
+      2,
+      1,
+      5,
+      3
+    ],
+    "status": "Optimal",
+    "weights_input": [
+      0.010989010971428572,
+      0.04395604285714286
+    ],
+    "weights_output": [
+      0.13186813
+    ]
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 0.8175647453323468,
+    "min_efficiency": 0.6315789487656509,
+    "model": "csw_aggregate",
+    "n_dmus": 6,
+    "n_efficient": 2,
+    "n_inputs": 2,
+    "n_outputs": 1
+  },
+  "version": "0.1.0"
+}

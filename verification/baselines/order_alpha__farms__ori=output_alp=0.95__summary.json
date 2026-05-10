@@ -1,0 +1,21 @@
+{
+  "config_hash": "334eca4e78563879e0fb233722715dcd312e3bcb8b29243a0e305b09b72e25b3",
+  "data_hash": "85b9dc8151badb8a947ead77c248fe8d0ac6a72210186bae62d12ee8e344c90a",
+  "dataset": "farms",
+  "model_spec": {
+    "alpha": 0.95,
+    "name": "order_alpha",
+    "orientation": "output"
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 0.9666768982931807,
+    "min_efficiency": 0.8806122448979591,
+    "model": "order_alpha",
+    "n_dmus": 16,
+    "n_efficient": 1,
+    "n_inputs": 4,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

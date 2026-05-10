@@ -1,0 +1,30 @@
+{
+  "config_hash": "41560af36439e0bb999674386aa8172e865b769b7343a0a312eba0085d1d4581",
+  "data_hash": "c86de1666f89ab0b1419459434b707a9d85bdb7bf73b19f97fa938602a1b5b51",
+  "dataset": "banker1984",
+  "model_spec": {
+    "B": 200,
+    "name": "simar_wilson_rts_test",
+    "orientation": "input",
+    "random_state": 0
+  },
+  "raw": {
+    "H0": "CRS",
+    "H1": "VRS",
+    "bootstrap_mean": 0.8393129117353744,
+    "bootstrap_std": 0.05738514312368289,
+    "n_bootstrap": 200,
+    "n_finite": 200,
+    "p_value": 0.455,
+    "reject_at_5pct": false,
+    "statistic": 0.832500001,
+    "test": "Simar-Wilson 2002 bootstrap RTS test"
+  },
+  "summary": {
+    "model": "simar_wilson_rts_test",
+    "n_dmus": 10,
+    "n_inputs": 1,
+    "n_outputs": 1
+  },
+  "version": "0.1.0"
+}

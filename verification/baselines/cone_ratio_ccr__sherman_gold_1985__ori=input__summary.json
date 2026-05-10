@@ -1,0 +1,31 @@
+{
+  "config_hash": "a91b95b8f75702c014a90ceb9f8f89a40e844efe9c0ac6bd431ef255dc1aef2c",
+  "data_hash": "9ef1e7298f5f8a31882f45461529317b6bd7b4d1285c166fd606f8af1a11762d",
+  "dataset": "sherman_gold_1985",
+  "model_spec": {
+    "V_input": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0
+      ]
+    ],
+    "V_output": null,
+    "name": "cone_ratio_ccr",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 1.000000004,
+    "mean_efficiency": 0.9796032263857143,
+    "min_efficiency": 0.9273791681,
+    "model": "cone_ratio_ccr",
+    "n_dmus": 14,
+    "n_efficient": 6,
+    "n_inputs": 4,
+    "n_outputs": 4
+  },
+  "version": "0.1.0"
+}

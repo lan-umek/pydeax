@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" width="720" height="280" font-family="-apple-system, system-ui, Segoe UI, sans-serif">
+  <defs>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1a7f1a"/>
+      <stop offset="100%" stop-color="#2ea043"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="280" fill="#fafbfc" stroke="#d0d7de" stroke-width="1" rx="6"/>
+
+  <text x="20" y="32" font-size="18" font-weight="700" fill="#1f2328">
+    Four-layer verification harness
+  </text>
+  <text x="20" y="52" font-size="12" fill="#656d76">
+    Every shipped DEA model is validated four independent ways. All 873 verification tests pass.
+  </text>
+
+  <!-- V1 -->
+  <g transform="translate(20 80)">
+    <rect width="160" height="170" fill="white" stroke="#d0d7de" rx="4"/>
+    <rect width="160" height="6" fill="url(#green)" rx="4"/>
+    <text x="80" y="36" text-anchor="middle" font-size="13" font-weight="600" fill="#1f2328">V1 Baselines</text>
+    <text x="80" y="78" text-anchor="middle" font-size="32" font-weight="700" fill="#1a7f1a">557</text>
+    <text x="80" y="98" text-anchor="middle" font-size="11" fill="#656d76">model x dataset x params</text>
+    <text x="80" y="128" text-anchor="middle" font-size="10" fill="#656d76">regressed against</text>
+    <text x="80" y="142" text-anchor="middle" font-size="10" fill="#656d76">17-digit baselines</text>
+    <text x="80" y="160" text-anchor="middle" font-size="11" font-weight="600" fill="#1a7f1a">tolerance: 1e-9</text>
+  </g>
+
+  <!-- V2 -->
+  <g transform="translate(195 80)">
+    <rect width="160" height="170" fill="white" stroke="#d0d7de" rx="4"/>
+    <rect width="160" height="6" fill="url(#green)" rx="4"/>
+    <text x="80" y="36" text-anchor="middle" font-size="13" font-weight="600" fill="#1f2328">V2 Invariants</text>
+    <text x="80" y="78" text-anchor="middle" font-size="32" font-weight="700" fill="#1a7f1a">204</text>
+    <text x="80" y="98" text-anchor="middle" font-size="11" fill="#656d76">12 datasets x 17 theorems</text>
+    <text x="80" y="128" text-anchor="middle" font-size="10" fill="#656d76">CCR<=BCC, super-eff>=1,</text>
+    <text x="80" y="142" text-anchor="middle" font-size="10" fill="#656d76">scale invariance, ...</text>
+    <text x="80" y="160" text-anchor="middle" font-size="11" font-weight="600" fill="#1a7f1a">all theorems hold</text>
+  </g>
+
+  <!-- V3 -->
+  <g transform="translate(370 80)">
+    <rect width="160" height="170" fill="white" stroke="#d0d7de" rx="4"/>
+    <rect width="160" height="6" fill="url(#green)" rx="4"/>
+    <text x="80" y="36" text-anchor="middle" font-size="13" font-weight="600" fill="#1f2328">V3 Cross-solver</text>
+    <text x="80" y="78" text-anchor="middle" font-size="32" font-weight="700" fill="#1a7f1a">104</text>
+    <text x="80" y="98" text-anchor="middle" font-size="11" fill="#656d76">vs scipy HiGHS-IPM,</text>
+    <text x="80" y="128" text-anchor="middle" font-size="10" fill="#656d76">HiGHS-DS,</text>
+    <text x="80" y="142" text-anchor="middle" font-size="10" fill="#656d76">R Benchmarking</text>
+    <text x="80" y="160" text-anchor="middle" font-size="11" font-weight="600" fill="#1a7f1a">all solvers agree</text>
+  </g>
+
+  <!-- V4 -->
+  <g transform="translate(545 80)">
+    <rect width="160" height="170" fill="white" stroke="#d0d7de" rx="4"/>
+    <rect width="160" height="6" fill="url(#green)" rx="4"/>
+    <text x="80" y="36" text-anchor="middle" font-size="13" font-weight="600" fill="#1f2328">V4 Paper replication</text>
+    <text x="80" y="78" text-anchor="middle" font-size="32" font-weight="700" fill="#1a7f1a">8</text>
+    <text x="80" y="98" text-anchor="middle" font-size="11" fill="#656d76">exact published values</text>
+    <text x="80" y="120" text-anchor="middle" font-size="10" fill="#656d76">CCR'78 (6/7, 12/19),</text>
+    <text x="80" y="134" text-anchor="middle" font-size="10" fill="#656d76">BCC'84 (5/6, 5/7, 1/3),</text>
+    <text x="80" y="148" text-anchor="middle" font-size="10" fill="#656d76">Sherman-Gold'85 (14 banks)</text>
+    <text x="80" y="166" text-anchor="middle" font-size="11" font-weight="600" fill="#1a7f1a">matches literature</text>
+  </g>
+</svg>

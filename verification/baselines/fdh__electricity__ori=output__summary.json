@@ -1,0 +1,20 @@
+{
+  "config_hash": "23af7508ad7e28d38cb664e2e2c6df4ae706307a0d119a69b98d035a177d0b80",
+  "data_hash": "efca6a31bd89a8d83629747921de917242bea945a611329522560fec7e0ed117",
+  "dataset": "electricity",
+  "model_spec": {
+    "name": "fdh",
+    "orientation": "output"
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 1.0,
+    "min_efficiency": 1.0,
+    "model": "fdh",
+    "n_dmus": 15,
+    "n_efficient": 15,
+    "n_inputs": 3,
+    "n_outputs": 2
+  },
+  "version": "0.1.0"
+}

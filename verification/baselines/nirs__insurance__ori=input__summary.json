@@ -1,0 +1,20 @@
+{
+  "config_hash": "eeae10fba70f7d923acc28ab0f9685954370fe6d9a7356bf0959767062de19f8",
+  "data_hash": "bb05a47c73dd8e5e9f7bf0178aac3c19658621ead138b597b65e072b034397ec",
+  "dataset": "insurance",
+  "model_spec": {
+    "name": "nirs",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 0.939745713125,
+    "min_efficiency": 0.88319088,
+    "model": "nirs",
+    "n_dmus": 16,
+    "n_efficient": 1,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

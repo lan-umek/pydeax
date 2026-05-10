@@ -1,0 +1,20 @@
+{
+  "config_hash": "26d79e47bdeb8aeafcaa1804251a21fa64da3d78f35c8f07fbb8b18ae24fdacf",
+  "data_hash": "85b9dc8151badb8a947ead77c248fe8d0ac6a72210186bae62d12ee8e344c90a",
+  "dataset": "farms",
+  "model_spec": {
+    "name": "fdh",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 1.0,
+    "min_efficiency": 1.0,
+    "model": "fdh",
+    "n_dmus": 16,
+    "n_efficient": 16,
+    "n_inputs": 4,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

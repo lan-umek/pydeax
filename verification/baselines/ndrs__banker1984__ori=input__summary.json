@@ -1,0 +1,20 @@
+{
+  "config_hash": "4baa25140cc5ea3406568306211d54ef9380dbd841fd0af63af1e3ddd8ad6afe",
+  "data_hash": "c86de1666f89ab0b1419459434b707a9d85bdb7bf73b19f97fa938602a1b5b51",
+  "dataset": "banker1984",
+  "model_spec": {
+    "name": "ndrs",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 0.6913095229999999,
+    "min_efficiency": 0.33333333,
+    "model": "ndrs",
+    "n_dmus": 10,
+    "n_efficient": 2,
+    "n_inputs": 1,
+    "n_outputs": 1
+  },
+  "version": "0.1.0"
+}

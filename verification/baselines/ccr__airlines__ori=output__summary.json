@@ -1,0 +1,20 @@
+{
+  "config_hash": "b8a957f0f71f285b4ae164332594bb1f7404615135f439d137bf1343c1ea208a",
+  "data_hash": "1f4ed90d526f54af6cfe4f2ab7fac0a363f5cafa8a673abe17cdd10a8865794c",
+  "dataset": "airlines",
+  "model_spec": {
+    "name": "ccr",
+    "orientation": "output"
+  },
+  "summary": {
+    "max_efficiency": 1.0273201,
+    "mean_efficiency": 1.0139723666666667,
+    "min_efficiency": 1.0,
+    "model": "ccr",
+    "n_dmus": 15,
+    "n_efficient": 15,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

@@ -1,0 +1,20 @@
+{
+  "config_hash": "3f24b96e9a2b6d40a09f66e7f7461b51897e190e405ab3384763aaba5a7f7ca2",
+  "data_hash": "161664225a5d38a5be439fa2fff536237204314ff03ad103e991423637010c4f",
+  "dataset": "hospitals",
+  "model_spec": {
+    "name": "bcc",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 0.935691303125,
+    "min_efficiency": 0.79459767,
+    "model": "bcc",
+    "n_dmus": 16,
+    "n_efficient": 6,
+    "n_inputs": 2,
+    "n_outputs": 2
+  },
+  "version": "0.1.0"
+}

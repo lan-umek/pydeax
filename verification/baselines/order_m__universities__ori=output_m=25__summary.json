@@ -1,0 +1,23 @@
+{
+  "config_hash": "6d115e11a9dc0b117b7e30fc39993b35771450b0685a184b4a8fc91678c246aa",
+  "data_hash": "835d675921d164af6c26fea4f76766ac6668dc99fada17026f62435e0aa4b873",
+  "dataset": "universities",
+  "model_spec": {
+    "B": 200,
+    "m": 25,
+    "name": "order_m",
+    "orientation": "output",
+    "random_state": 0
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 0.9910859749271013,
+    "min_efficiency": 0.9679411764705883,
+    "model": "order_m",
+    "n_dmus": 16,
+    "n_efficient": 6,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

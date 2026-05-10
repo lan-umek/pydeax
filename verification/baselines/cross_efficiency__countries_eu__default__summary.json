@@ -1,0 +1,19 @@
+{
+  "config_hash": "28cf4a83359cf7b279d3ec01865875779a31a52885b00503327c07149deb74c9",
+  "data_hash": "38b5f8d7c60cf1f9db1d8aaa83c48a0574412f7e242be1088726b71343c22d37",
+  "dataset": "countries_eu",
+  "model_spec": {
+    "name": "cross_efficiency"
+  },
+  "summary": {
+    "max_efficiency": 0.9667082018937712,
+    "mean_efficiency": 0.7034411979714003,
+    "min_efficiency": 0.511001043871156,
+    "model": "cross_efficiency",
+    "n_dmus": 27,
+    "n_efficient": 0,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

@@ -1,0 +1,19 @@
+{
+  "config_hash": "569e2c0cc4c37761c43753aa95a3453ff2e35d2bd4ec7321eb1342b98aac238f",
+  "data_hash": "161664225a5d38a5be439fa2fff536237204314ff03ad103e991423637010c4f",
+  "dataset": "hospitals",
+  "model_spec": {
+    "name": "modified_sbm"
+  },
+  "summary": {
+    "max_efficiency": 1.0000000000028237,
+    "mean_efficiency": 0.7657832784349375,
+    "min_efficiency": 0.2011997811111112,
+    "model": "modified_sbm",
+    "n_dmus": 16,
+    "n_efficient": 6,
+    "n_inputs": 2,
+    "n_outputs": 2
+  },
+  "version": "0.1.0"
+}

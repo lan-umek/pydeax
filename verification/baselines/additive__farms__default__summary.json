@@ -1,0 +1,19 @@
+{
+  "config_hash": "da32f62b30c841ca1623c9927614bccf02b36b2bfef422b3ecaa70cf0d383ce1",
+  "data_hash": "85b9dc8151badb8a947ead77c248fe8d0ac6a72210186bae62d12ee8e344c90a",
+  "dataset": "farms",
+  "model_spec": {
+    "name": "additive"
+  },
+  "summary": {
+    "max_efficiency": 279.1461876,
+    "mean_efficiency": 96.74939633181702,
+    "min_efficiency": 0.0,
+    "model": "additive",
+    "n_dmus": 16,
+    "n_efficient": 8,
+    "n_inputs": 4,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

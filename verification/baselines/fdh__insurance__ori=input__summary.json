@@ -1,0 +1,20 @@
+{
+  "config_hash": "5cd8796727fcd135e6b043ff35daea48355e4cf4adf34813e66f4b84ef101aab",
+  "data_hash": "bb05a47c73dd8e5e9f7bf0178aac3c19658621ead138b597b65e072b034397ec",
+  "dataset": "insurance",
+  "model_spec": {
+    "name": "fdh",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 1.0,
+    "min_efficiency": 1.0,
+    "model": "fdh",
+    "n_dmus": 16,
+    "n_efficient": 16,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

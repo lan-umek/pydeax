@@ -1,0 +1,20 @@
+{
+  "config_hash": "665f7af6d4905a89b004119d57f134ed58196e9b7b419d7d5cf6a09b30c36786",
+  "data_hash": "161664225a5d38a5be439fa2fff536237204314ff03ad103e991423637010c4f",
+  "dataset": "hospitals",
+  "model_spec": {
+    "name": "super_efficiency",
+    "orientation": "output"
+  },
+  "summary": {
+    "max_efficiency": 1.3108446,
+    "mean_efficiency": 1.07182953625,
+    "min_efficiency": 0.70999171,
+    "model": "super_efficiency",
+    "n_dmus": 16,
+    "n_efficient": 12,
+    "n_inputs": 2,
+    "n_outputs": 2
+  },
+  "version": "0.1.0"
+}

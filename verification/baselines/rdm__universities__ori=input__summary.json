@@ -1,0 +1,20 @@
+{
+  "config_hash": "57f282d79e012f1d16b7ed8f6dcec6055a8b69e6dd7e20431f1a37fe070d5b6e",
+  "data_hash": "835d675921d164af6c26fea4f76766ac6668dc99fada17026f62435e0aa4b873",
+  "dataset": "universities",
+  "model_spec": {
+    "name": "rdm",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 0.9999999999995405,
+    "mean_efficiency": 0.9972094998025273,
+    "min_efficiency": 0.98264386,
+    "model": "rdm",
+    "n_dmus": 16,
+    "n_efficient": 11,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

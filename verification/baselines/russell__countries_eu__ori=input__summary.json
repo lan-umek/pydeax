@@ -1,0 +1,20 @@
+{
+  "config_hash": "2f5ee2769ad1a97db6a486afdcf2fdde67d455197f28b7e037655306cdec585e",
+  "data_hash": "38b5f8d7c60cf1f9db1d8aaa83c48a0574412f7e242be1088726b71343c22d37",
+  "dataset": "countries_eu",
+  "model_spec": {
+    "name": "russell",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 0.7830860086419754,
+    "min_efficiency": 0.5112511866666667,
+    "model": "russell",
+    "n_dmus": 27,
+    "n_efficient": 6,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

@@ -1,0 +1,128 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+*.egg-info/
+*.egg
+.eggs/
+build/
+dist/
+pip-wheel-metadata/
+.tox/
+.hypothesis/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.spyderproject
+.spyproject
+.ropeproject
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Documentation builds
+docs/_build/
+docs/_autosummary/
+site/
+
+# pydeax-specific
+report_*.docx
+report_*.pdf
+report_*.html
+report_*.pptx
+report_*.tex
+*.pydeax-project
+results/
+pytest-cache-files-*
+
+# Cross-validation working files (keep references but not reports)
+cross_validation/cross_validate_report.csv
+cross_validation/multi_solver_report.csv
+cross_validation/agreement_matrix.csv
+cross_validation/agreement_matrix.html
+cross_validation/pydea_reference/
+
+# Verification working files (keep baselines, ignore working artifacts)
+verification/baselines/_records.jsonl
+verification/baselines/_failures.log
+
+# Temporary files
+*.log
+*.tmp
+.scratch/
+
+# OneDrive sync artifacts (pomembno: te zelo ne želiš pushati)
+*-Conflict-*
+*-Konflikt-*
+*conflict*.py
+*conflict*.md
+*-Copy.*
+* (1).*
+* (2).*
+* (3).*
+*.bak
+*.orig
+~$*
+
+# Local AI / API credentials (če bi se kdaj zapisalo v fajl)
+.env
+.env.local
+.api_keys
+*_secret*
+
+# mkdocs build (lokalni preview)
+site/
+docs/site/
+
+# PyInstaller artefakti (kasneje, ko boš pakiral exe)
+*.spec.bak
+pydeax-app.dist/
+pydeax-app.build/
+__pyinstaller__/
+
+# Build artefakti (poleg že obstoječih dist/, build/)
+*.whl
+*.tar.gz
+
+# Pytest / coverage extras
+.benchmarks/
+test-results/
+coverage.xml
+junit.xml
+
+# Type checkers
+.mypy_cache/
+.dmypy.json
+.pyre/
+.pytype/
+.ruff_cache/
+
+# Local notebooks scratch (ohrani notebooks/, ignoriraj scratch)
+notebooks/_scratch/
+notebooks/.ipynb_checkpoints/
+
+# Lokalne odpadne aplikacijske datoteke
+*.qmlc
+*.jsc

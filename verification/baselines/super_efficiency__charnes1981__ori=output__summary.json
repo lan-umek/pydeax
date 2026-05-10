@@ -1,0 +1,20 @@
+{
+  "config_hash": "5fb5210aab71ca9d3a68a2b69d8b5cb47061688eca9ed8d4895ffdc685d4a47a",
+  "data_hash": "cdc82d48261b50b0aa7dc759acd3629fd35e9f061ac54ce1b44431489273f24c",
+  "dataset": "charnes1981",
+  "model_spec": {
+    "name": "super_efficiency",
+    "orientation": "output"
+  },
+  "summary": {
+    "max_efficiency": 1.0632238,
+    "mean_efficiency": 0.9870489349999999,
+    "min_efficiency": 0.8364078,
+    "model": "super_efficiency",
+    "n_dmus": 12,
+    "n_efficient": 5,
+    "n_inputs": 5,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

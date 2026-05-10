@@ -1,0 +1,20 @@
+{
+  "config_hash": "42ba8ee2f2f10314c723adb1f8b715f3f52d9de1b27fb064411015608d092674",
+  "data_hash": "cdc82d48261b50b0aa7dc759acd3629fd35e9f061ac54ce1b44431489273f24c",
+  "dataset": "charnes1981",
+  "model_spec": {
+    "name": "rdm",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 0.9999999999989553,
+    "mean_efficiency": 0.965805235247533,
+    "min_efficiency": 0.76523299,
+    "model": "rdm",
+    "n_dmus": 12,
+    "n_efficient": 8,
+    "n_inputs": 5,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

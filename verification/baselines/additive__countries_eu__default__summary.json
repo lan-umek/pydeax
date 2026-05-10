@@ -1,0 +1,19 @@
+{
+  "config_hash": "3331e8ba2c3ed2cd8ecda6d5783eaab434f36f180f13a90df05c00736e2208c4",
+  "data_hash": "38b5f8d7c60cf1f9db1d8aaa83c48a0574412f7e242be1088726b71343c22d37",
+  "dataset": "countries_eu",
+  "model_spec": {
+    "name": "additive"
+  },
+  "summary": {
+    "max_efficiency": 248.77000000000004,
+    "mean_efficiency": 95.16615507897168,
+    "min_efficiency": 0.0,
+    "model": "additive",
+    "n_dmus": 27,
+    "n_efficient": 16,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

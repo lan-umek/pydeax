@@ -1,0 +1,19 @@
+{
+  "config_hash": "936b4737e3ccd005ccee7ddc4b0663f56aafea64290d78d7a21fbfcbbe5d30b6",
+  "data_hash": "9ef1e7298f5f8a31882f45461529317b6bd7b4d1285c166fd606f8af1a11762d",
+  "dataset": "sherman_gold_1985",
+  "model_spec": {
+    "name": "dual_frontier"
+  },
+  "summary": {
+    "max_efficiency": 1.0760532,
+    "mean_efficiency": 1.029533042857143,
+    "min_efficiency": 1.0,
+    "model": "dual_frontier",
+    "n_dmus": 14,
+    "n_efficient": 14,
+    "n_inputs": 4,
+    "n_outputs": 4
+  },
+  "version": "0.1.0"
+}

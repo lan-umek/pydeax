@@ -1,0 +1,22 @@
+{
+  "config_hash": "30cd4e51a698dda0d75ed16cfd5f31b8d00a7dd2032ccd851a4c2733ca6c62e1",
+  "data_hash": "835d675921d164af6c26fea4f76766ac6668dc99fada17026f62435e0aa4b873",
+  "dataset": "universities",
+  "model_spec": {
+    "alpha": 0.5,
+    "name": "fuzzy_alpha_cut",
+    "orientation": "input",
+    "uncertainty_pct": 5
+  },
+  "summary": {
+    "max_efficiency": 0.97475048,
+    "mean_efficiency": 0.9488921309375,
+    "min_efficiency": 0.92378931,
+    "model": "fuzzy_alpha_cut",
+    "n_dmus": 16,
+    "n_efficient": 0,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

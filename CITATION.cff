@@ -1,0 +1,75 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "pydeax: Data Envelopment Analysis for Python"
+authors:
+  - family-names: Umek
+    given-names: Lan
+    affiliation: University of Ljubljana, Faculty of Public Administration
+    email: lan.umek@gmail.com
+abstract: >
+  pydeax is a comprehensive Python implementation of 49+ Data Envelopment
+  Analysis (DEA) models, ranging from classic Charnes-Cooper-Rhodes (1978)
+  CCR through Banker (1984) BCC, slack-based and additive measures,
+  super-efficiency, cross-efficiency, common-set-of-weights variants,
+  partial frontiers (order-m, order-alpha), Malmquist and Hicks-Moorsteen
+  productivity indices, dynamic SBM with carry-overs, network/two-stage
+  models, fuzzy and stochastic DEA, Simar-Wilson bootstrap, hypothesis
+  tests, inverse DEA, and centralized resource allocation. It bundles
+  13 academically-cited datasets, live data loaders for OECD/Eurostat/
+  World Bank/IMF/WHO/ILO/FAO/ECB/SURS, a PySide6 desktop application,
+  multi-format reporting (docx/pdf/pptx/html/md/LaTeX/xlsx), and a
+  four-layer verification harness (golden baselines, mathematical
+  invariants, cross-solver consistency, and exact replication of values
+  from peer-reviewed papers).
+keywords:
+  - data envelopment analysis
+  - DEA
+  - efficiency analysis
+  - productivity
+  - linear programming
+  - benchmarking
+  - frontier analysis
+  - Malmquist
+  - super-efficiency
+  - cross-efficiency
+  - operations research
+  - Python
+license: MIT
+version: 0.1.0
+date-released: "2026-05-05"
+url: "https://github.com/lan-umek/pydeax"
+repository-code: "https://github.com/lan-umek/pydeax"
+type: software
+references:
+  - type: article
+    authors:
+      - family-names: Charnes
+        given-names: Abraham
+      - family-names: Cooper
+        given-names: William W.
+      - family-names: Rhodes
+        given-names: Edwardo
+    title: "Measuring the efficiency of decision making units"
+    journal: "European Journal of Operational Research"
+    year: 1978
+    volume: 2
+    issue: 6
+    start: 429
+    end: 444
+    doi: "10.1016/0377-2217(78)90138-8"
+  - type: article
+    authors:
+      - family-names: Banker
+        given-names: Rajiv D.
+      - family-names: Charnes
+        given-names: Abraham
+      - family-names: Cooper
+        given-names: William W.
+    title: "Some models for estimating technical and scale inefficiencies in data envelopment analysis"
+    journal: "Management Science"
+    year: 1984
+    volume: 30
+    issue: 9
+    start: 1078
+    end: 1092
+    doi: "10.1287/mnsc.30.9.1078"

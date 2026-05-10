@@ -1,0 +1,20 @@
+{
+  "config_hash": "635e7b99c03b8add82b64f835de79838a5898bc586b634e05a11dce2d5186921",
+  "data_hash": "6a4d1760733c1e018c9000f5bb8220d382af17841b0f81ef7148dce3df2e1244",
+  "dataset": "charnes1978",
+  "model_spec": {
+    "name": "bcc",
+    "orientation": "output"
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 1.0,
+    "min_efficiency": 1.0,
+    "model": "bcc",
+    "n_dmus": 6,
+    "n_efficient": 6,
+    "n_inputs": 2,
+    "n_outputs": 1
+  },
+  "version": "0.1.0"
+}

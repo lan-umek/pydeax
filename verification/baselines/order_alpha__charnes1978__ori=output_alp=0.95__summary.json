@@ -1,0 +1,21 @@
+{
+  "config_hash": "c9f1ed575be17366af5e0975ef3319e0d72dd538346859245fc7a8896cd31f15",
+  "data_hash": "6a4d1760733c1e018c9000f5bb8220d382af17841b0f81ef7148dce3df2e1244",
+  "dataset": "charnes1978",
+  "model_spec": {
+    "alpha": 0.95,
+    "name": "order_alpha",
+    "orientation": "output"
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 1.0,
+    "min_efficiency": 1.0,
+    "model": "order_alpha",
+    "n_dmus": 6,
+    "n_efficient": 6,
+    "n_inputs": 2,
+    "n_outputs": 1
+  },
+  "version": "0.1.0"
+}

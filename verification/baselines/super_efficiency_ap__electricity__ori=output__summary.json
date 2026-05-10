@@ -1,0 +1,20 @@
+{
+  "config_hash": "daffbe8bca543ae6f4ee54453683a78e9f591c0c00916022fc3933f5410d035e",
+  "data_hash": "efca6a31bd89a8d83629747921de917242bea945a611329522560fec7e0ed117",
+  "dataset": "electricity",
+  "model_spec": {
+    "name": "super_efficiency_ap",
+    "orientation": "output"
+  },
+  "summary": {
+    "max_efficiency": 1.0249527,
+    "mean_efficiency": 1.004862148,
+    "min_efficiency": 0.98442368,
+    "model": "super_efficiency_ap",
+    "n_dmus": 15,
+    "n_efficient": 11,
+    "n_inputs": 3,
+    "n_outputs": 2
+  },
+  "version": "0.1.0"
+}

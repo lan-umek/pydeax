@@ -1,0 +1,107 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+  workflow_dispatch:
+
+jobs:
+  test:
+    name: Test (Python ${{ matrix.python-version }} on ${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        python-version: ["3.10", "3.11", "3.12"]
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+
+      - name: Install package + dev extras
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dev]"
+
+      - name: Quick smoke tests (radial, datasets, experiment)
+        run: |
+          pytest tests/test_radial.py tests/test_other_models.py \
+                 tests/test_experiment.py tests/test_published_values.py \
+                 -v --tb=short
+
+      - name: Verification suite (V1 baselines + V2 invariants + V4 paper)
+        run: |
+          pytest tests/test_baseline_matrix.py \
+                 tests/test_invariants.py \
+                 tests/test_published_values.py \
+                 -v --tb=short
+
+      - name: Cross-solver consistency (V3)
+        run: |
+          pytest tests/test_multi_solver.py tests/test_cross_validation.py \
+                 -v --tb=short
+
+      - name: Full test suite
+        run: pytest --tb=short
+
+  lint:
+    name: Lint & format check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Install lint tools
+        run: pip install ruff
+      - name: Ruff (lint)
+        run: ruff check src tests verification cross_validation || true
+      - name: Ruff (format check)
+        run: ruff format --check src tests verification cross_validation || true
+
+  build:
+    name: Build distribution
+    runs-on: ubuntu-latest
+    needs: test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Install build tools
+        run: pip install build twine
+      - name: Build sdist + wheel
+        run: python -m build
+      - name: Check distribution
+        run: twine check dist/*
+      - name: Upload artefacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: pydeax-dist
+          path: dist/
+
+  verification-report:
+    name: Generate cross-validation agreement report
+    runs-on: ubuntu-latest
+    needs: test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Install
+        run: pip install -e ".[dev]"
+      - name: Generate scipy reference + agreement matrix
+        run: |
+          python cross_validation/independent_solver.py
+          python cross_validation/agreement_report.py
+      - name: Upload HTML agreement report
+        uses: actions/upload-artifact@v4
+        with:
+          name: agreement-matrix-html
+          path: cross_validation/agreement_matrix.html

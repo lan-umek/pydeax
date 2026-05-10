@@ -1,0 +1,20 @@
+name: hospitals_simar_wilson_rts
+description: |
+  Test H0: technology is CRS  vs  H1: VRS  using Simar & Wilson's
+  bootstrap (B=200). Reports a p-value.
+
+data:
+  source: builtin
+  name: hospitals
+roles:
+  dmu: DMU
+  inputs:  [x_doctors, x_beds]
+  outputs: [y_outpatients, y_inpatients]
+model:
+  name: simar_wilson_rts_test
+  B: 200
+  orientation: input
+
+output:
+  format: json
+  path: results/hospitals_rts_test.json

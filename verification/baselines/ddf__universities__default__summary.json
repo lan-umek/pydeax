@@ -1,0 +1,19 @@
+{
+  "config_hash": "204f6506f6cdea3384b6db9c3eba8c5c63596e207f35b56976f927f6dc289ae3",
+  "data_hash": "835d675921d164af6c26fea4f76766ac6668dc99fada17026f62435e0aa4b873",
+  "dataset": "universities",
+  "model_spec": {
+    "name": "ddf"
+  },
+  "summary": {
+    "max_efficiency": 0.032663795,
+    "mean_efficiency": 0.00675241064,
+    "min_efficiency": 0.0,
+    "model": "ddf",
+    "n_dmus": 16,
+    "n_efficient": 0,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

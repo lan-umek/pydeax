@@ -1,0 +1,30 @@
+{
+  "config_hash": "3c7bca72b703725b40f2262ac3e77196bc4d464da61101adbffdb997ef5c6ca5",
+  "data_hash": "161664225a5d38a5be439fa2fff536237204314ff03ad103e991423637010c4f",
+  "dataset": "hospitals",
+  "model_spec": {
+    "distribution": "half-normal",
+    "name": "banker_rts_test",
+    "orientation": "input"
+  },
+  "raw": {
+    "H0": "CRS",
+    "H1": "VRS",
+    "df_den": 16,
+    "df_num": 16,
+    "mean_eff_crs": 0.9128292975000001,
+    "mean_eff_vrs": 0.935691303125,
+    "n": 16,
+    "p_value": 0.23321037256660948,
+    "reject_at_5pct": false,
+    "statistic": 1.4490766179937895,
+    "test": "Banker (1996) RTS F-test (half-normal)"
+  },
+  "summary": {
+    "model": "banker_rts_test",
+    "n_dmus": 16,
+    "n_inputs": 2,
+    "n_outputs": 2
+  },
+  "version": "0.1.0"
+}

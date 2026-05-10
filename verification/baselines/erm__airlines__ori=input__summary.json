@@ -1,0 +1,20 @@
+{
+  "config_hash": "2c46fe77182e2d24beff5ccd795130f1681fc2b6b57a67b1afaff0a5a2f231fb",
+  "data_hash": "1f4ed90d526f54af6cfe4f2ab7fac0a363f5cafa8a673abe17cdd10a8865794c",
+  "dataset": "airlines",
+  "model_spec": {
+    "name": "erm",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 0.9173125403301635,
+    "min_efficiency": 0.8369307207118055,
+    "model": "erm",
+    "n_dmus": 15,
+    "n_efficient": 3,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

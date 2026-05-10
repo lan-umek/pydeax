@@ -1,0 +1,21 @@
+{
+  "config_hash": "ebdda6f7b9956a5124ae3f02f13a4e01787dfb7d02e7e7fe4677dcfef754b83e",
+  "data_hash": "9ef1e7298f5f8a31882f45461529317b6bd7b4d1285c166fd606f8af1a11762d",
+  "dataset": "sherman_gold_1985",
+  "model_spec": {
+    "alpha": 0.95,
+    "name": "order_alpha",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 1.0686440677966103,
+    "mean_efficiency": 1.0291154046897126,
+    "min_efficiency": 1.0,
+    "model": "order_alpha",
+    "n_dmus": 14,
+    "n_efficient": 14,
+    "n_inputs": 4,
+    "n_outputs": 4
+  },
+  "version": "0.1.0"
+}

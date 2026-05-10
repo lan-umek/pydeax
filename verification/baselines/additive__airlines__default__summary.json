@@ -1,0 +1,19 @@
+{
+  "config_hash": "2c9e03f18ea55958f7ddacbfdc0e4af534720a68e2fa4ab383aa309ffc4e3713",
+  "data_hash": "1f4ed90d526f54af6cfe4f2ab7fac0a363f5cafa8a673abe17cdd10a8865794c",
+  "dataset": "airlines",
+  "model_spec": {
+    "name": "additive"
+  },
+  "summary": {
+    "max_efficiency": 188.139375,
+    "mean_efficiency": 82.66044237946745,
+    "min_efficiency": 0.0,
+    "model": "additive",
+    "n_dmus": 15,
+    "n_efficient": 11,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

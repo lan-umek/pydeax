@@ -1,0 +1,20 @@
+{
+  "config_hash": "0c87a37b8da1ca4882dffc0fc4adccf8cd70b157511b8f8136607d338c004218",
+  "data_hash": "6a4d1760733c1e018c9000f5bb8220d382af17841b0f81ef7148dce3df2e1244",
+  "dataset": "charnes1978",
+  "model_spec": {
+    "name": "ndrs",
+    "orientation": "output"
+  },
+  "summary": {
+    "max_efficiency": 1.5833333,
+    "mean_efficiency": 1.125,
+    "min_efficiency": 1.0,
+    "model": "ndrs",
+    "n_dmus": 6,
+    "n_efficient": 6,
+    "n_inputs": 2,
+    "n_outputs": 1
+  },
+  "version": "0.1.0"
+}

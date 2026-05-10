@@ -1,0 +1,23 @@
+{
+  "config_hash": "f7a8452324af5b8e1e7ebeeb0d8432e14d828e4fe0dbfba00737b2e7b67fe1fb",
+  "data_hash": "161664225a5d38a5be439fa2fff536237204314ff03ad103e991423637010c4f",
+  "dataset": "hospitals",
+  "model_spec": {
+    "B": 200,
+    "m": 25,
+    "name": "order_m",
+    "orientation": "output",
+    "random_state": 0
+  },
+  "summary": {
+    "max_efficiency": 1.0638297872340423,
+    "mean_efficiency": 0.9959171892314167,
+    "min_efficiency": 0.9402777777777778,
+    "model": "order_m",
+    "n_dmus": 16,
+    "n_efficient": 6,
+    "n_inputs": 2,
+    "n_outputs": 2
+  },
+  "version": "0.1.0"
+}

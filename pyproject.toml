@@ -1,0 +1,98 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pydeax"
+version = "0.1.0"
+description = "Comprehensive Data Envelopment Analysis for Python: 49+ DEA models, 13 academic datasets, public-data APIs (OECD, Eurostat, World Bank, …), PySide6 desktop GUI, multi-format reporting, and a four-layer verification harness (regression baselines, mathematical invariants, cross-solver consistency, exact replication of published values)."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10,<3.14"
+authors = [
+    { name = "Lan Umek", email = "lan.umek@gmail.com" }
+]
+keywords = [
+    "DEA", "data envelopment analysis", "efficiency", "frontier analysis",
+    "productivity", "Malmquist", "SBM", "Charnes-Cooper-Rhodes",
+    "Banker-Charnes-Cooper", "linear programming", "benchmarking",
+    "operations research", "fuzzy DEA", "network DEA", "super-efficiency",
+    "cross-efficiency", "Simar-Wilson", "bootstrap"
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Education",
+    "Intended Audience :: Financial and Insurance Industry",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Scientific/Engineering :: Mathematics",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+    "Topic :: Scientific/Engineering :: Visualization",
+    "Topic :: Office/Business :: Financial",
+    "Typing :: Typed",
+]
+dependencies = [
+    "numpy>=1.23",
+    "pandas>=1.5",
+    "scipy>=1.10",
+    "pulp>=2.7",
+    "matplotlib>=3.6",
+    "requests>=2.28",
+    "statsmodels>=0.14",
+    "scikit-learn>=1.2",
+    "tabulate>=0.9",
+    "openpyxl>=3.1",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+gui = ["PySide6>=6.5"]
+api = ["eurostat>=1.0"]
+dev = ["pytest>=7", "pytest-cov", "ruff", "build"]
+docs = ["mkdocs-material>=9.5", "mkdocstrings[python]>=0.24", "pymdown-extensions>=10.7"]
+report = ["python-docx>=1.0", "reportlab>=4.0", "python-pptx>=0.6.21"]
+viz  = ["plotly>=5.18"]
+io   = ["pyreadstat>=1.2", "sqlalchemy>=2.0"]
+all  = ["PySide6>=6.5", "python-docx>=1.0", "reportlab>=4.0",
+        "plotly>=5.18", "python-pptx>=0.6.21",
+        "pyreadstat>=1.2", "sqlalchemy>=2.0"]
+
+[project.scripts]
+pydeax-app = "pydeax.app.main:main"
+
+[project.urls]
+Homepage = "https://github.com/lan-umek/pydeax"
+Documentation = "https://github.com/lan-umek/pydeax#readme"
+Repository = "https://github.com/lan-umek/pydeax"
+Issues = "https://github.com/lan-umek/pydeax/issues"
+Changelog = "https://github.com/lan-umek/pydeax/blob/main/CHANGELOG.md"
+"Verification" = "https://github.com/lan-umek/pydeax/blob/main/verification/README.md"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"pydeax.datasets" = ["data/*.csv"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+exclude = ["build", "dist", ".venv", "venv", "__pycache__", "verification/baselines"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E501"]  # let forma

@@ -1,0 +1,20 @@
+{
+  "config_hash": "8dd9ada6610e408eeef24a2894251d3f60c5aa5d1c3165edc7943cf4fd439d5c",
+  "data_hash": "6a770ceefda7cd9cbf47d7d24b0910c0477ac3391fe757d30e43d021a88807ce",
+  "dataset": "banks",
+  "model_spec": {
+    "name": "ccr",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 0.9213523683333333,
+    "min_efficiency": 0.82731554,
+    "model": "ccr",
+    "n_dmus": 12,
+    "n_efficient": 1,
+    "n_inputs": 2,
+    "n_outputs": 1
+  },
+  "version": "0.1.0"
+}

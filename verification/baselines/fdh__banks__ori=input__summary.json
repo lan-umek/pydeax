@@ -1,0 +1,20 @@
+{
+  "config_hash": "8ceed72d97e678256ee9ad3c930ac691afed83d3518c302109415091efb3caa1",
+  "data_hash": "6a770ceefda7cd9cbf47d7d24b0910c0477ac3391fe757d30e43d021a88807ce",
+  "dataset": "banks",
+  "model_spec": {
+    "name": "fdh",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 0.9938481565465693,
+    "min_efficiency": 0.9567901234567902,
+    "model": "fdh",
+    "n_dmus": 12,
+    "n_efficient": 10,
+    "n_inputs": 2,
+    "n_outputs": 1
+  },
+  "version": "0.1.0"
+}

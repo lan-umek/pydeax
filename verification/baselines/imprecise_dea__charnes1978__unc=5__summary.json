@@ -1,0 +1,60 @@
+{
+  "config_hash": "715f377ff06f6c4e749a20f300711a1397ddbd4a3757ef0e3f9bc2533db1854d",
+  "data_hash": "6a4d1760733c1e018c9000f5bb8220d382af17841b0f81ef7148dce3df2e1244",
+  "dataset": "charnes1978",
+  "model_spec": {
+    "name": "imprecise_dea",
+    "uncertainty_pct": 5
+  },
+  "raw": {
+    "dmu_names": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "efficiency_high": [
+      1.0,
+      0.77154104,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "efficiency_low": [
+      0.70165209,
+      0.5170068,
+      0.93553612,
+      1.0,
+      1.0,
+      0.8185941
+    ],
+    "efficiency_mid": [
+      0.850826045,
+      0.64427392,
+      0.96776806,
+      1.0,
+      1.0,
+      0.9092970499999999
+    ],
+    "efficiency_range": [
+      0.29834791000000005,
+      0.25453424,
+      0.06446388000000003,
+      0.0,
+      0.0,
+      0.1814059
+    ],
+    "orientation": "input",
+    "rts": "crs"
+  },
+  "summary": {
+    "model": "imprecise_dea",
+    "n_dmus": 6,
+    "n_inputs": 2,
+    "n_outputs": 1
+  },
+  "version": "0.1.0"
+}

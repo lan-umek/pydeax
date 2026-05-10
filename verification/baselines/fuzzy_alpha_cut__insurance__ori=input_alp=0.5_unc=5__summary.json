@@ -1,0 +1,22 @@
+{
+  "config_hash": "9658af964502e648dff3049ac7c64052e7f87e437c4e69a7deaaadbeb553243a",
+  "data_hash": "bb05a47c73dd8e5e9f7bf0178aac3c19658621ead138b597b65e072b034397ec",
+  "dataset": "insurance",
+  "model_spec": {
+    "alpha": 0.5,
+    "name": "fuzzy_alpha_cut",
+    "orientation": "input",
+    "uncertainty_pct": 5
+  },
+  "summary": {
+    "max_efficiency": 0.9711993649999999,
+    "mean_efficiency": 0.924877128125,
+    "min_efficiency": 0.88761236,
+    "model": "fuzzy_alpha_cut",
+    "n_dmus": 16,
+    "n_efficient": 0,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

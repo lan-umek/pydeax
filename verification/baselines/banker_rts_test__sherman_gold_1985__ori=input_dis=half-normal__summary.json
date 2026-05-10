@@ -1,0 +1,30 @@
+{
+  "config_hash": "0f5d30e6546b5e15cce65bc062719ac8780660db8dd4788b2ce4c8d8b74b7f3c",
+  "data_hash": "9ef1e7298f5f8a31882f45461529317b6bd7b4d1285c166fd606f8af1a11762d",
+  "dataset": "sherman_gold_1985",
+  "model_spec": {
+    "distribution": "half-normal",
+    "name": "banker_rts_test",
+    "orientation": "input"
+  },
+  "raw": {
+    "H0": "CRS",
+    "H1": "VRS",
+    "df_den": 14,
+    "df_num": 14,
+    "mean_eff_crs": 0.9815183671428571,
+    "mean_eff_vrs": 0.9994776642857143,
+    "n": 14,
+    "p_value": 6.132961005414998e-14,
+    "reject_at_5pct": true,
+    "statistic": 221.88742513050906,
+    "test": "Banker (1996) RTS F-test (half-normal)"
+  },
+  "summary": {
+    "model": "banker_rts_test",
+    "n_dmus": 14,
+    "n_inputs": 4,
+    "n_outputs": 4
+  },
+  "version": "0.1.0"
+}

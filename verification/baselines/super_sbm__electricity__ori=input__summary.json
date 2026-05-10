@@ -1,0 +1,20 @@
+{
+  "config_hash": "5a490a4d3fb9310c7d48277811c095f0a2a4f18311bf737bfd17faa1645d91cd",
+  "data_hash": "efca6a31bd89a8d83629747921de917242bea945a611329522560fec7e0ed117",
+  "dataset": "electricity",
+  "model_spec": {
+    "name": "super_sbm",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 1.0106633152578415,
+    "mean_efficiency": 1.0012243418852924,
+    "min_efficiency": 1.0,
+    "model": "super_sbm",
+    "n_dmus": 15,
+    "n_efficient": 15,
+    "n_inputs": 3,
+    "n_outputs": 2
+  },
+  "version": "0.1.0"
+}

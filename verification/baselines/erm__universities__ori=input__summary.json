@@ -1,0 +1,20 @@
+{
+  "config_hash": "ae9762397e637d07f4f94fc57f1a6c27727ca93f99dd4eadafa133b713f0c1bc",
+  "data_hash": "835d675921d164af6c26fea4f76766ac6668dc99fada17026f62435e0aa4b873",
+  "dataset": "universities",
+  "model_spec": {
+    "name": "erm",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 1.0000000000000135,
+    "mean_efficiency": 0.9369138479571835,
+    "min_efficiency": 0.6857246350527891,
+    "model": "erm",
+    "n_dmus": 16,
+    "n_efficient": 7,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

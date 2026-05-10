@@ -1,0 +1,47 @@
+{
+  "config_hash": "f730a298a14fe71014c1151e4baa98e43e2dfe7f5b608d7514264025fd239d40",
+  "data_hash": "cdc82d48261b50b0aa7dc759acd3629fd35e9f061ac54ce1b44431489273f24c",
+  "dataset": "charnes1981",
+  "model_spec": {
+    "name": "banker_group_test"
+  },
+  "raw": {
+    "H0": "groups share the same DEA frontier",
+    "H1": "frontiers differ",
+    "groups": {
+      "NFT": {
+        "df": [
+          12,
+          12
+        ],
+        "mean_own_eff": 0.9991185483333332,
+        "mean_pool_eff": 0.9927624700000001,
+        "n": 6,
+        "p_value": 0.00046525716801055323,
+        "reject_at_5pct": true,
+        "statistic": 8.21092099827545
+      },
+      "PFT": {
+        "df": [
+          12,
+          12
+        ],
+        "mean_own_eff": 1.0,
+        "mean_pool_eff": 0.9994996516666667,
+        "n": 6,
+        "p_value": 6.31102246339922e-55,
+        "reject_at_5pct": true,
+        "statistic": 3002090000.9999576
+      }
+    },
+    "reject_at_5pct": true,
+    "test": "Banker group F-test (exponential)"
+  },
+  "summary": {
+    "model": "banker_group_test",
+    "n_dmus": 12,
+    "n_inputs": 5,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

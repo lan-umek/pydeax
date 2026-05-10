@@ -1,0 +1,20 @@
+{
+  "config_hash": "2bb5ce0985054a2814dec16056e7fa0c0cf00df865fab4e040f002da6f3ea7f5",
+  "data_hash": "161664225a5d38a5be439fa2fff536237204314ff03ad103e991423637010c4f",
+  "dataset": "hospitals",
+  "model_spec": {
+    "name": "ccr",
+    "orientation": "output"
+  },
+  "summary": {
+    "max_efficiency": 1.3108446,
+    "mean_efficiency": 1.10413919375,
+    "min_efficiency": 1.0,
+    "model": "ccr",
+    "n_dmus": 16,
+    "n_efficient": 16,
+    "n_inputs": 2,
+    "n_outputs": 2
+  },
+  "version": "0.1.0"
+}

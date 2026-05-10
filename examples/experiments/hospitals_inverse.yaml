@@ -1,0 +1,22 @@
+name: hospitals_inverse_h05_capacity
+description: |
+  Capacity planning question: hospital H05 wants to handle +50
+  outpatients while preserving its current efficiency. How many more
+  doctors and beds does it need?
+
+data:
+  source: builtin
+  name: hospitals
+roles:
+  dmu: DMU
+  inputs:  [x_doctors, x_beds]
+  outputs: [y_outpatients, y_inpatients]
+model:
+  name: inverse_input_change
+  dmu: H05                    # can be DMU name OR integer index
+  delta_outputs: [50, 0]      # +50 outpatients, +0 inpatients
+  rts: vrs
+
+output:
+  format: json                # rich result, save as JSON
+  path: results/hospitals_inverse.json

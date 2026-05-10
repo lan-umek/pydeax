@@ -1,0 +1,20 @@
+{
+  "config_hash": "476c7d83d52bc873b1d3973ac06a7e894236a84ee3930caccdd2d87741dd6e84",
+  "data_hash": "85b9dc8151badb8a947ead77c248fe8d0ac6a72210186bae62d12ee8e344c90a",
+  "dataset": "farms",
+  "model_spec": {
+    "name": "sbm",
+    "orientation": "non-oriented"
+  },
+  "summary": {
+    "max_efficiency": 1.0000000000000175,
+    "mean_efficiency": 0.9621930549010743,
+    "min_efficiency": 0.9001744455077031,
+    "model": "sbm",
+    "n_dmus": 16,
+    "n_efficient": 6,
+    "n_inputs": 4,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

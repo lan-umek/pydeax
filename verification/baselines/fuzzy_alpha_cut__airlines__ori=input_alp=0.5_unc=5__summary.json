@@ -1,0 +1,22 @@
+{
+  "config_hash": "32f5336e8af0d3209e6e650593e2a78271986886bf3ed1635f337dcd483f1d29",
+  "data_hash": "1f4ed90d526f54af6cfe4f2ab7fac0a363f5cafa8a673abe17cdd10a8865794c",
+  "dataset": "airlines",
+  "model_spec": {
+    "alpha": 0.5,
+    "name": "fuzzy_alpha_cut",
+    "orientation": "input",
+    "uncertainty_pct": 5
+  },
+  "summary": {
+    "max_efficiency": 0.9758306,
+    "mean_efficiency": 0.9482996996666666,
+    "min_efficiency": 0.9403781099999999,
+    "model": "fuzzy_alpha_cut",
+    "n_dmus": 15,
+    "n_efficient": 0,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

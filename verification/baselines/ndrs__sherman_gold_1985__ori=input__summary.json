@@ -1,0 +1,20 @@
+{
+  "config_hash": "5d635d1b904e565f17798ddfb70ad0ffe6dc16a2177922da3dec4f4e7162fd07",
+  "data_hash": "9ef1e7298f5f8a31882f45461529317b6bd7b4d1285c166fd606f8af1a11762d",
+  "dataset": "sherman_gold_1985",
+  "model_spec": {
+    "name": "ndrs",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 0.9994776642857143,
+    "min_efficiency": 0.9926873,
+    "model": "ndrs",
+    "n_dmus": 14,
+    "n_efficient": 13,
+    "n_inputs": 4,
+    "n_outputs": 4
+  },
+  "version": "0.1.0"
+}

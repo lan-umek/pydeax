@@ -1,0 +1,20 @@
+{
+  "config_hash": "57ba8afc3d7dd2b13d38d337df18eecb00ccf3441c2a20037f6e6143d438be5e",
+  "data_hash": "bb05a47c73dd8e5e9f7bf0178aac3c19658621ead138b597b65e072b034397ec",
+  "dataset": "insurance",
+  "model_spec": {
+    "name": "bcc",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 0.98965495125,
+    "min_efficiency": 0.97700216,
+    "model": "bcc",
+    "n_dmus": 16,
+    "n_efficient": 5,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

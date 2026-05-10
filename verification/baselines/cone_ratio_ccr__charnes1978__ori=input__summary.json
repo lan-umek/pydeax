@@ -1,0 +1,31 @@
+{
+  "config_hash": "20dc3f5d1bc0bc376f988678e3f55896e57934637cdf0f66cc4a5baf34aa0010",
+  "data_hash": "6a4d1760733c1e018c9000f5bb8220d382af17841b0f81ef7148dce3df2e1244",
+  "dataset": "charnes1978",
+  "model_spec": {
+    "V_input": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0
+      ]
+    ],
+    "V_output": null,
+    "name": "cone_ratio_ccr",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 0.9147866349999999,
+    "min_efficiency": 0.63157895,
+    "model": "cone_ratio_ccr",
+    "n_dmus": 6,
+    "n_efficient": 4,
+    "n_inputs": 2,
+    "n_outputs": 1
+  },
+  "version": "0.1.0"
+}

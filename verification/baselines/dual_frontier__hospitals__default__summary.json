@@ -1,0 +1,19 @@
+{
+  "config_hash": "95a26023a05c556448bd3d9738d4c2357a35b3f7a16491bd31a47c5288f94430",
+  "data_hash": "161664225a5d38a5be439fa2fff536237204314ff03ad103e991423637010c4f",
+  "dataset": "hospitals",
+  "model_spec": {
+    "name": "dual_frontier"
+  },
+  "summary": {
+    "max_efficiency": 1.227309,
+    "mean_efficiency": 1.094410525,
+    "min_efficiency": 1.0,
+    "model": "dual_frontier",
+    "n_dmus": 16,
+    "n_efficient": 16,
+    "n_inputs": 2,
+    "n_outputs": 2
+  },
+  "version": "0.1.0"
+}

@@ -1,0 +1,20 @@
+{
+  "config_hash": "276ece4c76c3dd9e077068950f4cae373e6017bce171e7689351ac1e78f1d066",
+  "data_hash": "161664225a5d38a5be439fa2fff536237204314ff03ad103e991423637010c4f",
+  "dataset": "hospitals",
+  "model_spec": {
+    "name": "fdh",
+    "orientation": "output"
+  },
+  "summary": {
+    "max_efficiency": 1.0638297872340425,
+    "mean_efficiency": 1.0046206748334408,
+    "min_efficiency": 1.0,
+    "model": "fdh",
+    "n_dmus": 16,
+    "n_efficient": 16,
+    "n_inputs": 2,
+    "n_outputs": 2
+  },
+  "version": "0.1.0"
+}

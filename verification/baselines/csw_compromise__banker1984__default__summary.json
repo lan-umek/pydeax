@@ -1,0 +1,77 @@
+{
+  "config_hash": "f29d43f5240b87a678d93861d4caf9d782c4337c060cdb4b766128f546ca5a89",
+  "data_hash": "c86de1666f89ab0b1419459434b707a9d85bdb7bf73b19f97fa938602a1b5b51",
+  "dataset": "banker1984",
+  "model_spec": {
+    "name": "csw_compromise"
+  },
+  "raw": {
+    "dmu_names": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J"
+    ],
+    "efficiency": [
+      0.5,
+      1.0,
+      0.6666666666666666,
+      0.75,
+      0.7999999999999999,
+      0.39999999999999997,
+      0.5,
+      0.5714285714285715,
+      0.625,
+      0.3333333333333333
+    ],
+    "feasible": true,
+    "ideal": [
+      0.5,
+      1.0,
+      0.66666667,
+      0.75,
+      0.8,
+      0.4,
+      0.5,
+      0.57142857,
+      0.625,
+      0.33333333
+    ],
+    "model": "CSW-compromise (p=2.0)",
+    "rank": [
+      8,
+      1,
+      4,
+      3,
+      2,
+      9,
+      7,
+      6,
+      5,
+      10
+    ],
+    "weights_input": [
+      0.019230769
+    ],
+    "weights_output": [
+      0.019230769
+    ]
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 0.6146428571428572,
+    "min_efficiency": 0.3333333333333333,
+    "model": "csw_compromise",
+    "n_dmus": 10,
+    "n_efficient": 1,
+    "n_inputs": 1,
+    "n_outputs": 1
+  },
+  "version": "0.1.0"
+}

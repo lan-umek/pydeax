@@ -1,0 +1,20 @@
+{
+  "config_hash": "36d567673d46cc20ac09b9cc57c0e9f6785bf5c16ae212f471d87e713e3c3b29",
+  "data_hash": "bb05a47c73dd8e5e9f7bf0178aac3c19658621ead138b597b65e072b034397ec",
+  "dataset": "insurance",
+  "model_spec": {
+    "name": "erm",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 0.8932058895738273,
+    "min_efficiency": 0.8051047551648352,
+    "model": "erm",
+    "n_dmus": 16,
+    "n_efficient": 1,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

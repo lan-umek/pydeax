@@ -1,0 +1,20 @@
+{
+  "config_hash": "8bf187113cd2e11489efa975545e6692aaeab3f41263a6594384879b6956797c",
+  "data_hash": "1f4ed90d526f54af6cfe4f2ab7fac0a363f5cafa8a673abe17cdd10a8865794c",
+  "dataset": "airlines",
+  "model_spec": {
+    "name": "russell",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 0.9749960066666666,
+    "min_efficiency": 0.93535575,
+    "model": "russell",
+    "n_dmus": 15,
+    "n_efficient": 3,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

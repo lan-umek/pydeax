@@ -1,0 +1,18 @@
+# Binder build for pydeax. Provides a pure-Python environment with
+# every optional extra so notebooks can use API loaders, report
+# generators, statistics, and the AI describe module.
+numpy
+pandas
+scipy
+pulp
+matplotlib
+statsmodels
+scikit-learn
+tabulate
+openpyxl
+requests
+pyyaml
+python-docx
+reportlab
+jupyterlab
+ipywidgets

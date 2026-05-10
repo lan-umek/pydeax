@@ -1,0 +1,19 @@
+{
+  "config_hash": "31ba22c9ee7a960cdf00f607df69690b69b08a73cfc5d227688467ed6a91f12f",
+  "data_hash": "efca6a31bd89a8d83629747921de917242bea945a611329522560fec7e0ed117",
+  "dataset": "electricity",
+  "model_spec": {
+    "name": "cross_efficiency"
+  },
+  "summary": {
+    "max_efficiency": 0.997424877204885,
+    "mean_efficiency": 0.9808597285713372,
+    "min_efficiency": 0.9617558671146061,
+    "model": "cross_efficiency",
+    "n_dmus": 15,
+    "n_efficient": 0,
+    "n_inputs": 3,
+    "n_outputs": 2
+  },
+  "version": "0.1.0"
+}

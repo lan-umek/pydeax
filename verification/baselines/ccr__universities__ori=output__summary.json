@@ -1,0 +1,20 @@
+{
+  "config_hash": "1881c4de4e03405fa92dcf39df09a17441c7b806dd61a2eeb2590a35c145ebee",
+  "data_hash": "835d675921d164af6c26fea4f76766ac6668dc99fada17026f62435e0aa4b873",
+  "dataset": "universities",
+  "model_spec": {
+    "name": "ccr",
+    "orientation": "output"
+  },
+  "summary": {
+    "max_efficiency": 1.0675335,
+    "mean_efficiency": 1.0137885562499998,
+    "min_efficiency": 1.0,
+    "model": "ccr",
+    "n_dmus": 16,
+    "n_efficient": 16,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

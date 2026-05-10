@@ -1,0 +1,20 @@
+{
+  "config_hash": "71d232d7410e7883604e0f8e16f3e4dfe3438177033bd76dc11a165a5ae334ac",
+  "data_hash": "835d675921d164af6c26fea4f76766ac6668dc99fada17026f62435e0aa4b873",
+  "dataset": "universities",
+  "model_spec": {
+    "name": "sbm",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 0.9793887196611991,
+    "min_efficiency": 0.8930014305332077,
+    "model": "sbm",
+    "n_dmus": 16,
+    "n_efficient": 7,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

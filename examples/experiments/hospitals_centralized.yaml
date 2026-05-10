@@ -1,0 +1,20 @@
+name: hospitals_centralized_input
+description: |
+  Lozano-Villa centralized resource allocation: with the same total
+  output, what's the smallest aggregate input the 16 hospitals could
+  collectively use?
+
+data:
+  source: builtin
+  name: hospitals
+roles:
+  dmu: DMU
+  inputs:  [x_doctors, x_beds]
+  outputs: [y_outpatients, y_inpatients]
+model:
+  name: centralized_input
+  rts: vrs
+
+output:
+  format: json
+  path: results/hospitals_centralized.json

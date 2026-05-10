@@ -1,0 +1,22 @@
+{
+  "config_hash": "f9639bae4d81626fabc654c2fbf7e3a5e1a42483faf6fda61a2b46823085942e",
+  "data_hash": "6a770ceefda7cd9cbf47d7d24b0910c0477ac3391fe757d30e43d021a88807ce",
+  "dataset": "banks",
+  "model_spec": {
+    "alpha": 0.5,
+    "name": "fuzzy_alpha_cut",
+    "orientation": "input",
+    "uncertainty_pct": 5
+  },
+  "summary": {
+    "max_efficiency": 0.97430005,
+    "mean_efficiency": 0.9132940795833333,
+    "min_efficiency": 0.8314572950000001,
+    "model": "fuzzy_alpha_cut",
+    "n_dmus": 12,
+    "n_efficient": 0,
+    "n_inputs": 2,
+    "n_outputs": 1
+  },
+  "version": "0.1.0"
+}

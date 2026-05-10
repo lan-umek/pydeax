@@ -1,0 +1,20 @@
+{
+  "config_hash": "8ccc08d14fa6230581e8072536e5b3649de9d8d9d461907b0423a89596cab60f",
+  "data_hash": "cdc82d48261b50b0aa7dc759acd3629fd35e9f061ac54ce1b44431489273f24c",
+  "dataset": "charnes1981",
+  "model_spec": {
+    "name": "ccr",
+    "orientation": "output"
+  },
+  "summary": {
+    "max_efficiency": 1.0632238,
+    "mean_efficiency": 1.0134915333333334,
+    "min_efficiency": 1.0,
+    "model": "ccr",
+    "n_dmus": 12,
+    "n_efficient": 12,
+    "n_inputs": 5,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

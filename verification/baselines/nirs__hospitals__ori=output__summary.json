@@ -1,0 +1,20 @@
+{
+  "config_hash": "621b0e87eee42cafa047b4bd78c831c7ec9188defc6f29cc3734d1da6b14f29f",
+  "data_hash": "161664225a5d38a5be439fa2fff536237204314ff03ad103e991423637010c4f",
+  "dataset": "hospitals",
+  "model_spec": {
+    "name": "nirs",
+    "orientation": "output"
+  },
+  "summary": {
+    "max_efficiency": 1.3106492,
+    "mean_efficiency": 1.08508725625,
+    "min_efficiency": 1.0,
+    "model": "nirs",
+    "n_dmus": 16,
+    "n_efficient": 16,
+    "n_inputs": 2,
+    "n_outputs": 2
+  },
+  "version": "0.1.0"
+}

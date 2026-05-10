@@ -1,0 +1,20 @@
+{
+  "config_hash": "d3ade924f52214388bc168d7b995cacae2f3fc7776d6efd1eec9e396170e3928",
+  "data_hash": "9ef1e7298f5f8a31882f45461529317b6bd7b4d1285c166fd606f8af1a11762d",
+  "dataset": "sherman_gold_1985",
+  "model_spec": {
+    "name": "sbm",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 0.957781513566232,
+    "min_efficiency": 0.8744161612955536,
+    "model": "sbm",
+    "n_dmus": 14,
+    "n_efficient": 6,
+    "n_inputs": 4,
+    "n_outputs": 4
+  },
+  "version": "0.1.0"
+}

@@ -1,0 +1,23 @@
+{
+  "config_hash": "d79b3b1e540567f6c3650371fcb952ffd9311183493b5da8fde7cfe52def4cea",
+  "data_hash": "c86de1666f89ab0b1419459434b707a9d85bdb7bf73b19f97fa938602a1b5b51",
+  "dataset": "banker1984",
+  "model_spec": {
+    "B": 200,
+    "m": 25,
+    "name": "order_m",
+    "orientation": "input",
+    "random_state": 0
+  },
+  "summary": {
+    "max_efficiency": 1.02,
+    "mean_efficiency": 0.7929730158730158,
+    "min_efficiency": 0.33611111111111114,
+    "model": "order_m",
+    "n_dmus": 10,
+    "n_efficient": 5,
+    "n_inputs": 1,
+    "n_outputs": 1
+  },
+  "version": "0.1.0"
+}

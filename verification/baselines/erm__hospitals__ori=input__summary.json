@@ -1,0 +1,20 @@
+{
+  "config_hash": "700fb844b7878c7f68806ece54e5a74ea70b8bb8d3412527e1dfeb819329dc5d",
+  "data_hash": "161664225a5d38a5be439fa2fff536237204314ff03ad103e991423637010c4f",
+  "dataset": "hospitals",
+  "model_spec": {
+    "name": "erm",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 1.000000000000712,
+    "mean_efficiency": 0.8735337766660758,
+    "min_efficiency": 0.6882808054545455,
+    "model": "erm",
+    "n_dmus": 16,
+    "n_efficient": 4,
+    "n_inputs": 2,
+    "n_outputs": 2
+  },
+  "version": "0.1.0"
+}

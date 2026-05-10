@@ -1,0 +1,22 @@
+{
+  "config_hash": "211b7781b995bdf50d63f3d6e70315d269ba25d197b749650d5e6ff57ecaad5b",
+  "data_hash": "161664225a5d38a5be439fa2fff536237204314ff03ad103e991423637010c4f",
+  "dataset": "hospitals",
+  "model_spec": {
+    "B": 200,
+    "name": "simar_wilson_bootstrap",
+    "orientation": "input",
+    "random_state": 0
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 0.9128292975000001,
+    "min_efficiency": 0.76286693,
+    "model": "simar_wilson_bootstrap",
+    "n_dmus": 16,
+    "n_efficient": 4,
+    "n_inputs": 2,
+    "n_outputs": 2
+  },
+  "version": "0.1.0"
+}

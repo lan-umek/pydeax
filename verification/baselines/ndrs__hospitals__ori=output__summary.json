@@ -1,0 +1,20 @@
+{
+  "config_hash": "8e98f4f5ee2ec11843dab2fbb1585e1feee082ebbf2908d4596cd34cfbbac446",
+  "data_hash": "161664225a5d38a5be439fa2fff536237204314ff03ad103e991423637010c4f",
+  "dataset": "hospitals",
+  "model_spec": {
+    "name": "ndrs",
+    "orientation": "output"
+  },
+  "summary": {
+    "max_efficiency": 1.3108446,
+    "mean_efficiency": 1.10400744375,
+    "min_efficiency": 1.0,
+    "model": "ndrs",
+    "n_dmus": 16,
+    "n_efficient": 16,
+    "n_inputs": 2,
+    "n_outputs": 2
+  },
+  "version": "0.1.0"
+}

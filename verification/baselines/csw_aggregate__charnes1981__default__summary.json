@@ -1,0 +1,79 @@
+{
+  "config_hash": "551c952f5449fec6a6da26f2c690bd06c58384f6430d815511a455e1f41d5082",
+  "data_hash": "cdc82d48261b50b0aa7dc759acd3629fd35e9f061ac54ce1b44431489273f24c",
+  "dataset": "charnes1981",
+  "model_spec": {
+    "name": "csw_aggregate"
+  },
+  "raw": {
+    "agg_efficiency": 0.9545423759999998,
+    "dmu_names": [
+      "School01",
+      "School02",
+      "School03",
+      "School04",
+      "School05",
+      "School06",
+      "School07",
+      "School08",
+      "School09",
+      "School10",
+      "School11",
+      "School12"
+    ],
+    "efficiency": [
+      1.0,
+      0.9765510062713744,
+      0.9142725959815962,
+      0.9298234172384167,
+      0.997168822947897,
+      0.9821768334245772,
+      1.0,
+      0.9100777461845868,
+      0.8867890905910708,
+      0.9298343802055563,
+      1.0,
+      0.9320043778032923
+    ],
+    "feasible": true,
+    "model": "CSW (aggregate / Liu-Peng)",
+    "rank": [
+      1,
+      6,
+      10,
+      9,
+      4,
+      5,
+      2,
+      11,
+      12,
+      8,
+      3,
+      7
+    ],
+    "status": "Optimal",
+    "weights_input": [
+      0.00017536136931762554,
+      1.029459705231371e-08,
+      2.309197726979704e-09,
+      0.0004890261578084757,
+      0.00023157807692307696
+    ],
+    "weights_output": [
+      1.0726736390453204e-07,
+      6.764374295377677e-07,
+      0.018126061071021642
+    ]
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 0.9548915225540305,
+    "min_efficiency": 0.8867890905910708,
+    "model": "csw_aggregate",
+    "n_dmus": 12,
+    "n_efficient": 3,
+    "n_inputs": 5,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

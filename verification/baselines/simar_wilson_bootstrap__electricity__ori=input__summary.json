@@ -1,0 +1,22 @@
+{
+  "config_hash": "3dc144441f60d7291e2a653dacf7df694cbc3cc8f37fa60a8a16ec10f36e10a0",
+  "data_hash": "efca6a31bd89a8d83629747921de917242bea945a611329522560fec7e0ed117",
+  "dataset": "electricity",
+  "model_spec": {
+    "B": 200,
+    "name": "simar_wilson_bootstrap",
+    "orientation": "input",
+    "random_state": 0
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 0.993120746,
+    "min_efficiency": 0.97565476,
+    "model": "simar_wilson_bootstrap",
+    "n_dmus": 15,
+    "n_efficient": 5,
+    "n_inputs": 3,
+    "n_outputs": 2
+  },
+  "version": "0.1.0"
+}

@@ -1,0 +1,20 @@
+{
+  "config_hash": "1aa444ac2b06b346a97e945b777d2dc6c06679514ed48654bd16f5bf9a80d9d4",
+  "data_hash": "bb05a47c73dd8e5e9f7bf0178aac3c19658621ead138b597b65e072b034397ec",
+  "dataset": "insurance",
+  "model_spec": {
+    "name": "super_sbm",
+    "orientation": "output"
+  },
+  "summary": {
+    "max_efficiency": 0.975628807535303,
+    "mean_efficiency": 0.9059055822189676,
+    "min_efficiency": 0.8275266513309387,
+    "model": "super_sbm",
+    "n_dmus": 16,
+    "n_efficient": 0,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

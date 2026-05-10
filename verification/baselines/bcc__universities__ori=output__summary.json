@@ -1,0 +1,20 @@
+{
+  "config_hash": "be81c5d8d44b884de251c2a5ae15f760ba31b14b12f98be6cf0cacf373672bac",
+  "data_hash": "835d675921d164af6c26fea4f76766ac6668dc99fada17026f62435e0aa4b873",
+  "dataset": "universities",
+  "model_spec": {
+    "name": "bcc",
+    "orientation": "output"
+  },
+  "summary": {
+    "max_efficiency": 1.0258313,
+    "mean_efficiency": 1.00438181875,
+    "min_efficiency": 1.0,
+    "model": "bcc",
+    "n_dmus": 16,
+    "n_efficient": 16,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

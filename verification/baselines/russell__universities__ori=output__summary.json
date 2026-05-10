@@ -1,0 +1,20 @@
+{
+  "config_hash": "f097c788ce2c5de09467c1dbb262b71f71ded0f14f0803f37a3c278b14cd3b18",
+  "data_hash": "835d675921d164af6c26fea4f76766ac6668dc99fada17026f62435e0aa4b873",
+  "dataset": "universities",
+  "model_spec": {
+    "name": "russell",
+    "orientation": "output"
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 0.97938872,
+    "min_efficiency": 0.89300143,
+    "model": "russell",
+    "n_dmus": 16,
+    "n_efficient": 7,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

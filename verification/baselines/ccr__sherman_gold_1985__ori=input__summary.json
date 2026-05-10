@@ -1,0 +1,20 @@
+{
+  "config_hash": "7e0fd5b4175714e07f72852ae5c5d634b17feafc39bb7cba3012f67301fae72e",
+  "data_hash": "9ef1e7298f5f8a31882f45461529317b6bd7b4d1285c166fd606f8af1a11762d",
+  "dataset": "sherman_gold_1985",
+  "model_spec": {
+    "name": "ccr",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 1.0,
+    "mean_efficiency": 0.9815183671428571,
+    "min_efficiency": 0.92932212,
+    "model": "ccr",
+    "n_dmus": 14,
+    "n_efficient": 6,
+    "n_inputs": 4,
+    "n_outputs": 4
+  },
+  "version": "0.1.0"
+}

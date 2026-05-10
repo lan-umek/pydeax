@@ -1,0 +1,80 @@
+{
+  "config_hash": "8e719d3d39556aff0b9209eaf93589966de6ec5c443ff8f4ca255c99129b2d32",
+  "data_hash": "cdc82d48261b50b0aa7dc759acd3629fd35e9f061ac54ce1b44431489273f24c",
+  "dataset": "charnes1981",
+  "model_spec": {
+    "name": "csw_max_min"
+  },
+  "raw": {
+    "alpha": 0.922760009765625,
+    "dmu_names": [
+      "School01",
+      "School02",
+      "School03",
+      "School04",
+      "School05",
+      "School06",
+      "School07",
+      "School08",
+      "School09",
+      "School10",
+      "School11",
+      "School12"
+    ],
+    "efficiency": [
+      0.9999999905979845,
+      0.9227600010027376,
+      0.9227600007147325,
+      0.9227600010844179,
+      0.9683663417281019,
+      0.9617213794177644,
+      0.9999999912759145,
+      0.9227682092158049,
+      0.9228286302361639,
+      0.9514049390712053,
+      0.9999999905415989,
+      0.9272339412615281
+    ],
+    "feasible": true,
+    "min_efficiency": 0.9227600007147325,
+    "model": "CSW (Roll-Cook-Golany maxmin)",
+    "rank": [
+      2,
+      11,
+      12,
+      10,
+      4,
+      5,
+      1,
+      9,
+      8,
+      6,
+      3,
+      7
+    ],
+    "status": "Optimal",
+    "weights_input": [
+      6.88275403844271e-06,
+      1.029459705231371e-08,
+      4.4825571285896e-05,
+      0.00011676263170217746,
+      0.00028471715880893305
+    ],
+    "weights_output": [
+      0.001449890050951998,
+      0.0014011616685456593,
+      0.00570662301557159
+    ]
+  },
+  "summary": {
+    "max_efficiency": 0.9999999912759145,
+    "mean_efficiency": 0.9518836180123297,
+    "min_efficiency": 0.9227600007147325,
+    "model": "csw_max_min",
+    "n_dmus": 12,
+    "n_efficient": 3,
+    "n_inputs": 5,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

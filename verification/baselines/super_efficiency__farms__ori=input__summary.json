@@ -1,0 +1,20 @@
+{
+  "config_hash": "eda57b8359d4e8230b7d9940dbf93b073cd979b4de32825f1703f6a920c34d78",
+  "data_hash": "85b9dc8151badb8a947ead77c248fe8d0ac6a72210186bae62d12ee8e344c90a",
+  "dataset": "farms",
+  "model_spec": {
+    "name": "super_efficiency",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 1.0337553,
+    "mean_efficiency": 0.9928983781249999,
+    "min_efficiency": 0.95043093,
+    "model": "super_efficiency",
+    "n_dmus": 16,
+    "n_efficient": 6,
+    "n_inputs": 4,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

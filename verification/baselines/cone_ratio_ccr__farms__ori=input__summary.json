@@ -1,0 +1,31 @@
+{
+  "config_hash": "3ec17768e0ddb90c070835e3ea235ba53de1e709100be5a43549adf02c52ac34",
+  "data_hash": "85b9dc8151badb8a947ead77c248fe8d0ac6a72210186bae62d12ee8e344c90a",
+  "dataset": "farms",
+  "model_spec": {
+    "V_input": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0
+      ]
+    ],
+    "V_output": null,
+    "name": "cone_ratio_ccr",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 1.0000000199999999,
+    "mean_efficiency": 0.984112706215625,
+    "min_efficiency": 0.9503735404999999,
+    "model": "cone_ratio_ccr",
+    "n_dmus": 16,
+    "n_efficient": 6,
+    "n_inputs": 4,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

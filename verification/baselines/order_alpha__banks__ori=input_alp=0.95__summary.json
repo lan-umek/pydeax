@@ -1,0 +1,21 @@
+{
+  "config_hash": "5efcc225d97febe9e2c0e7f30733c9d484478295242e577e9e1620fc5616d9a5",
+  "data_hash": "6a770ceefda7cd9cbf47d7d24b0910c0477ac3391fe757d30e43d021a88807ce",
+  "dataset": "banks",
+  "model_spec": {
+    "alpha": 0.95,
+    "name": "order_alpha",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 1.0789473684210527,
+    "mean_efficiency": 1.013422048177661,
+    "min_efficiency": 0.9611111111111111,
+    "model": "order_alpha",
+    "n_dmus": 12,
+    "n_efficient": 10,
+    "n_inputs": 2,
+    "n_outputs": 1
+  },
+  "version": "0.1.0"
+}

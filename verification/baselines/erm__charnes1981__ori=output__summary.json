@@ -1,0 +1,20 @@
+{
+  "config_hash": "4821372d3f50612a656793faa2e42bd37fdaf4a8c283b8c53a70cab4992b66f9",
+  "data_hash": "cdc82d48261b50b0aa7dc759acd3629fd35e9f061ac54ce1b44431489273f24c",
+  "dataset": "charnes1981",
+  "model_spec": {
+    "name": "erm",
+    "orientation": "output"
+  },
+  "summary": {
+    "max_efficiency": 1.0000000000000615,
+    "mean_efficiency": 0.9426649383500597,
+    "min_efficiency": 0.8028339931285265,
+    "model": "erm",
+    "n_dmus": 12,
+    "n_efficient": 7,
+    "n_inputs": 5,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

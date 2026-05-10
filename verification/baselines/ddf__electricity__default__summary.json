@@ -1,0 +1,19 @@
+{
+  "config_hash": "6d585908bfc893d29bafe0088bbd4221cb096f9a41b379d06a33bbf1d7f6c876",
+  "data_hash": "efca6a31bd89a8d83629747921de917242bea945a611329522560fec7e0ed117",
+  "dataset": "electricity",
+  "model_spec": {
+    "name": "ddf"
+  },
+  "summary": {
+    "max_efficiency": 0.012322618,
+    "mean_efficiency": 0.003465097498,
+    "min_efficiency": 0.0,
+    "model": "ddf",
+    "n_dmus": 15,
+    "n_efficient": 0,
+    "n_inputs": 3,
+    "n_outputs": 2
+  },
+  "version": "0.1.0"
+}

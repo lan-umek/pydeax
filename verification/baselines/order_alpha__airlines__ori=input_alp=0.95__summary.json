@@ -1,0 +1,21 @@
+{
+  "config_hash": "1db0602c62e134d96613d8f30c9a4a72da9dc1ae2165be342c6d173ae22813dd",
+  "data_hash": "1f4ed90d526f54af6cfe4f2ab7fac0a363f5cafa8a673abe17cdd10a8865794c",
+  "dataset": "airlines",
+  "model_spec": {
+    "alpha": 0.95,
+    "name": "order_alpha",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 1.1369565217391306,
+    "mean_efficiency": 1.0562594452225627,
+    "min_efficiency": 1.0,
+    "model": "order_alpha",
+    "n_dmus": 15,
+    "n_efficient": 15,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

@@ -1,0 +1,30 @@
+{
+  "config_hash": "e77c252d2123833c9f15351b69c8f1fd2e4cc4aedbc2527c05ddab0f1703f45a",
+  "data_hash": "1f4ed90d526f54af6cfe4f2ab7fac0a363f5cafa8a673abe17cdd10a8865794c",
+  "dataset": "airlines",
+  "model_spec": {
+    "distribution": "half-normal",
+    "name": "banker_rts_test",
+    "orientation": "input"
+  },
+  "raw": {
+    "H0": "CRS",
+    "H1": "VRS",
+    "df_den": 15,
+    "df_num": 15,
+    "mean_eff_crs": 0.9863098893333333,
+    "mean_eff_vrs": 0.9903647933333333,
+    "n": 15,
+    "p_value": 0.18320598300299765,
+    "reject_at_5pct": false,
+    "statistic": 1.6103274983455138,
+    "test": "Banker (1996) RTS F-test (half-normal)"
+  },
+  "summary": {
+    "model": "banker_rts_test",
+    "n_dmus": 15,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

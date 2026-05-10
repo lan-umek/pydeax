@@ -1,0 +1,31 @@
+{
+  "config_hash": "a80a657fe5ea5475fda2a2e05073ef3497cb6ada6eab7b6195899b6b6f47d59b",
+  "data_hash": "1f4ed90d526f54af6cfe4f2ab7fac0a363f5cafa8a673abe17cdd10a8865794c",
+  "dataset": "airlines",
+  "model_spec": {
+    "V_input": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0
+      ]
+    ],
+    "V_output": null,
+    "name": "cone_ratio_ccr",
+    "orientation": "input"
+  },
+  "summary": {
+    "max_efficiency": 1.0000000039999999,
+    "mean_efficiency": 0.9862840342843334,
+    "min_efficiency": 0.9734060221149998,
+    "model": "cone_ratio_ccr",
+    "n_dmus": 15,
+    "n_efficient": 3,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

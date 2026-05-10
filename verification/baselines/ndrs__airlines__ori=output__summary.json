@@ -1,0 +1,20 @@
+{
+  "config_hash": "5f4c04b67b2535a41f81f03449b38637b4b6b3f98ea29494624f1c868ae7ee1f",
+  "data_hash": "1f4ed90d526f54af6cfe4f2ab7fac0a363f5cafa8a673abe17cdd10a8865794c",
+  "dataset": "airlines",
+  "model_spec": {
+    "name": "ndrs",
+    "orientation": "output"
+  },
+  "summary": {
+    "max_efficiency": 1.0237538,
+    "mean_efficiency": 1.0100520866666665,
+    "min_efficiency": 1.0,
+    "model": "ndrs",
+    "n_dmus": 15,
+    "n_efficient": 15,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

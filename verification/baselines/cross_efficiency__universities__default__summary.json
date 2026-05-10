@@ -1,0 +1,19 @@
+{
+  "config_hash": "9c5f08b1841cc0845be843c539b2e6983e6954a69a9ff30a48b94ede2ab3022f",
+  "data_hash": "835d675921d164af6c26fea4f76766ac6668dc99fada17026f62435e0aa4b873",
+  "dataset": "universities",
+  "model_spec": {
+    "name": "cross_efficiency"
+  },
+  "summary": {
+    "max_efficiency": 0.9977004932505137,
+    "mean_efficiency": 0.9625837935296766,
+    "min_efficiency": 0.8809701052516246,
+    "model": "cross_efficiency",
+    "n_dmus": 16,
+    "n_efficient": 0,
+    "n_inputs": 3,
+    "n_outputs": 3
+  },
+  "version": "0.1.0"
+}

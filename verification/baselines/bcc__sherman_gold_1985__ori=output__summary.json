@@ -1,0 +1,20 @@
+{
+  "config_hash": "cb70f01a172aa9060fd680bc8c35729b7dd63b5182705835187de1eec4f9ab91",
+  "data_hash": "9ef1e7298f5f8a31882f45461529317b6bd7b4d1285c166fd606f8af1a11762d",
+  "dataset": "sherman_gold_1985",
+  "model_spec": {
+    "name": "bcc",
+    "orientation": "output"
+  },
+  "summary": {
+    "max_efficiency": 1.014197,
+    "mean_efficiency": 1.0010140714285714,
+    "min_efficiency": 1.0,
+    "model": "bcc",
+    "n_dmus": 14,
+    "n_efficient": 14,
+    "n_inputs": 4,
+    "n_outputs": 4
+  },
+  "version": "0.1.0"
+}

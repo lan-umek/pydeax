@@ -1,0 +1,19 @@
+{
+  "config_hash": "16e5609ffdf998d4bd49ac972196c46f89b2d3ffdc64b0bb0b6cb09360c43e3a",
+  "data_hash": "9ef1e7298f5f8a31882f45461529317b6bd7b4d1285c166fd606f8af1a11762d",
+  "dataset": "sherman_gold_1985",
+  "model_spec": {
+    "name": "additive"
+  },
+  "summary": {
+    "max_efficiency": 657.092670365,
+    "mean_efficiency": 46.93519097415735,
+    "min_efficiency": 0.0,
+    "model": "additive",
+    "n_dmus": 14,
+    "n_efficient": 1,
+    "n_inputs": 4,
+    "n_outputs": 4
+  },
+  "version": "0.1.0"
+}
